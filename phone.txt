@@ -1,19 +1,18 @@
 CRYPTO SCAN
-Sat 5:30 PM CT
-14 flagged · 0 buy signals
+Sat 5:35 PM CT
+15 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-HONEY  15m  +2.2%  1h  -2.9%
-   vol 0.4x · $333K · on CB
-ALIGN  15m  -2.3%  1h  -8.0%
-   vol 0.1x · $399K · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  +2.9%  1h  +0.4%
+   vol 0.1x · $332K · on CB
 
-👀 WATCH (12)
-  ELSA WCT XCN BLUR PUMP WLFI
-  FET SUI O SENT TAO MANTLE
+👀 WATCH (14)
+  OP ALIGN FARTCOIN WIF PUMP
+  BLUR ELSA PONS SENT PEPE FIL
+  FET XLM NEAR
 
 15m/1h = price change
 vol = volume vs normal
