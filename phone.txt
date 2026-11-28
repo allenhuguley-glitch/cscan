@@ -1,6 +1,6 @@
 CRYPTO SCAN
-Sat 1:10 PM CT
-31 flagged · 0 buy signals
+Sat 1:15 PM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
@@ -8,19 +8,15 @@ Sat 1:10 PM CT
 ⚪ THIN (low volume) (2)
 O      15m  -5.1%  1h -10.5%
    vol 0.8x · $1.5M · on CB
-ROBO   15m  -2.2%  1h  -5.2%
-   vol 0.4x · $731K · on CB
+ROBO   15m  -2.2%  1h  -4.0%
+   vol 1.1x · $736K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -2.1%  1h  +3.9%
-   vol 1.6x · $6.4M · on CB
-
-👀 WATCH (28)
-  SENT HIGH SKY HONEY BLUR CT
-  KAVA ELSA DRV ZRO KITE ZEC
-  LINK ADA ENA BCH PUMP MANTLE
-  SUI DOGE MON XRP BNB ARB
-  PENGU SOL QNT PAXG
+👀 WATCH (26)
+  HIGH SKY ELSA HONEY WLFI
+  PONS KAVA XCN KITE AVNT
+  USELESS PUMP FET MANTLE SUI
+  BNB ARB ATOM PENGU HYPE BCH
+  ZRO CRV RENDER QNT PAXG
 
 15m/1h = price change
 vol = volume vs normal
