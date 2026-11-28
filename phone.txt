@@ -1,18 +1,21 @@
 CRYPTO SCAN
-Sat 5:00 PM CT
-16 flagged · 0 buy signals
+Sat 5:05 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (2)
+HIGH   15m  +3.0%  1h  +4.3%
+   vol 4.9x · $439K · on CB
 ALIGN  15m  -3.7%  1h  -4.6%
    vol 0.0x · $409K · on CB
 
-👀 WATCH (15)
-  HONEY BLUR SENT WIF WLFI
-  ASTER PEARL PONS VVV HIGH O
-  CT QNT ARB HBAR
+👀 WATCH (19)
+  HONEY WCT ELSA BLUR O WLFI
+  ASTER PEARL PONS SENT QNT
+  SOL TAO BTC XRP AVAX ARB MON
+  DOGE
 
 15m/1h = price change
 vol = volume vs normal
