@@ -1,31 +1,26 @@
 CRYPTO SCAN
-Sat 12:55 PM CT
-24 flagged · 0 buy signals
+Sat 1:00 PM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (5)
-HONEY  15m  +2.6%  1h  +4.3%
-   vol 2.0x · $441K · on CB
-O      15m  -5.0%  1h  -7.6%
-   vol 1.8x · $1.6M · on CB
+🟡 AGAINST TREND / FADING (1)
+WLFI   15m  +4.5%  1h  +5.1%
+   vol 4.1x · $6.4M · on CB
+
+⚪ THIN (low volume) (3)
+HIGH   15m  +3.5%  1h  -3.1%
+   vol 3.1x · $318K · on CB
+O      15m  -4.4%  1h  -7.8%
+   vol 1.2x · $1.5M · on CB
 BLUR   15m  -2.4%  1h  -0.3%
-   vol 2.7x · $323K · on CB
-ICNT   15m  -2.3%  1h  +2.2%
-   vol 0.1x · $326K · on CB
-HIGH   15m  -2.3%  1h  -5.6%
-   vol 0.3x · $311K · on CB
+   vol 2.7x · $326K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +4.8%  1h  +4.4%
-   vol 1.0x · $6.3M · on CB
-
-👀 WATCH (18)
-  PEARL AURORA KAVA SENT DRV
-  INJ AVNT PONS LIGHTER FET
-  ELSA TRUMP KITE BCH CT ROBO
-  USELESS DOT
+👀 WATCH (14)
+  ROBO HONEY ICNT LIGHTER ELSA
+  TRUMP AVNT FARTCOIN AURORA
+  PEARL CT BCH ZEC XCN
 
 15m/1h = price change
 vol = volume vs normal
