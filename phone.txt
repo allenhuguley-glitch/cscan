@@ -1,5 +1,5 @@
 CRYPTO SCAN
-Sat 2:45 PM CT
+Sat 2:50 PM CT
 25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
@@ -9,16 +9,12 @@ Sat 2:45 PM CT
 O      15m  -3.9%  1h  -2.2%
    vol 1.1x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.5%  1h  +1.4%
-   vol 0.3x · $6.9M · on CB
-
-👀 WATCH (23)
-  BLUR PEARL AERO USELESS WIF
-  ICNT PENDLE FIL PONS INJ
-  FARTCOIN MON ELSA HBAR SENT
-  PUMP HYPE ATOM NEAR AVAX VVV
-  PEPE BCH
+👀 WATCH (24)
+  PONS ELSA ROBO BLUR PEPE
+  PEARL FET WLFI USELESS WIF
+  RENDER SENT ASTER MON PUMP
+  PENDLE ATOM INJ CT HYPE VVV
+  NEAR DOGE BCH
 
 15m/1h = price change
 vol = volume vs normal
