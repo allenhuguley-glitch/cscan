@@ -1,24 +1,21 @@
 CRYPTO SCAN
-Sat 8:55 AM CT
-21 flagged · 0 buy signals
+Sat 9:00 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-O      15m  +6.2%  1h +28.6%
-   vol 1.2x · $1.0M · on CB
-ELSA   15m  +2.2%  1h  +1.6%
-   vol 2.2x · $454K · on CB
+⚪ THIN (low volume) (2)
 HONEY  15m  -2.3%  1h  -4.1%
-   vol 0.3x · $559K · on CB
+   vol 0.3x · $560K · on CB
 ZRO    15m  -2.3%  1h  -1.0%
-   vol 23.4x · $471K · on CB
+   vol 23.4x · $470K · on CB
 
-👀 WATCH (17)
-  AURORA SENT ICNT ZEC SKY WIF
-  AERO COOKIE PENDLE ROBO APT
-  NEAR SEI XLM PUMP BCH KAVA
+👀 WATCH (21)
+  BLUR ELSA O AURORA ICNT WLFI
+  COOKIE WIF PEARL AERO SKY
+  ROBO PEPE NEAR CFG MANTLE
+  PUMP XCN BCH PENDLE SOL
 
 15m/1h = price change
 vol = volume vs normal
