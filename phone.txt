@@ -1,19 +1,18 @@
 CRYPTO SCAN
-Sat 2:30 PM CT
-23 flagged · 0 buy signals
+Sat 2:35 PM CT
+14 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-HONEY  15m  -3.4%  1h  +3.0%
-   vol 0.0x · $431K · on CB
+HONEY  15m  -2.5%  1h  -0.2%
+   vol 0.7x · $425K · on CB
 
-👀 WATCH (22)
-  O SENT ICNT PEARL PONS ELSA
-  ROBO FLR KAVA AERO WLFI SKY
-  DOGE ATOM LINK XLM NEAR AVAX
-  ETH XRP LTC HIGH
+👀 WATCH (13)
+  O PEARL SENT TRUMP KAVA VVV
+  ROBO AERO ELSA ATOM AVAX XRP
+  UNI
 
 15m/1h = price change
 vol = volume vs normal
