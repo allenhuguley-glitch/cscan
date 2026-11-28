@@ -1,22 +1,23 @@
 CRYPTO SCAN
-Sat 9:25 AM CT
-19 flagged · 0 buy signals
+Sat 9:30 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-HONEY  15m  +5.0%  1h  +3.3%
-   vol 0.4x · $639K · on CB
-ROBO   15m  +2.5%  1h  +4.5%
-   vol 1.9x · $641K · on CB
-O      15m  -3.3%  1h +14.7%
-   vol 1.0x · $1.2M · on CB
+HONEY  15m +10.5%  1h +11.4%
+   vol 2.5x · $624K · on CB
+ROBO   15m  +2.2%  1h  +2.5%
+   vol 1.9x · $648K · on CB
+HIGH   15m  -6.4%  1h  -6.8%
+   vol 3.0x · $304K · on CB
 
-👀 WATCH (16)
-  BLUR PONS AURORA VVV STX
-  ELSA HIGH COOKIE PUMP DRV
-  WIF FLR SENT RENDER PAXG ADA
+👀 WATCH (18)
+  PONS BLUR AURORA WLFI ICNT
+  ELSA COOKIE PEARL KAVA DRV
+  ASTER ALGO TON FLR ETH TAO
+  PAXG SENT
 
 15m/1h = price change
 vol = volume vs normal
