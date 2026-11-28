@@ -1,18 +1,22 @@
 CRYPTO SCAN
-Sat 12:30 PM CT
+Sat 12:35 PM CT
 16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (3)
 O      15m  +5.5%  1h -10.5%
    vol 0.4x · $1.6M · on CB
+HIGH   15m  -4.8%  1h  -5.3%
+   vol 2.6x · $300K · on CB
+HONEY  15m  -2.1%  1h  +0.2%
+   vol 2.4x · $458K · on CB
 
-👀 WATCH (15)
-  ICNT HONEY WLFI PONS TRUMP
-  HIGH TON ASTER ICP PEARL WIF
-  SEI FARTCOIN ROBO BCH
+👀 WATCH (13)
+  BLUR ICNT AURORA ROBO DRV
+  PUMP ASTER TON SEI LINK BCH
+  ADA AAVE
 
 15m/1h = price change
 vol = volume vs normal
