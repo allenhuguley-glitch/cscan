@@ -1,22 +1,23 @@
 CRYPTO SCAN
-Sat 1:45 PM CT
-14 flagged · 0 buy signals
+Sat 1:50 PM CT
+15 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-O      15m  -2.4%  1h -11.0%
-   vol 3.3x · $1.6M · on CB
+⚪ THIN (low volume) (2)
+HONEY  15m  +2.4%  1h  +0.4%
+   vol 0.5x · $434K · on CB
+HIGH   15m  -2.2%  1h  +2.5%
+   vol 1.1x · $322K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
 WLFI   15m  -2.1%  1h  +2.5%
-   vol 0.2x · $6.5M · on CB
+   vol 0.2x · $6.6M · on CB
 
 👀 WATCH (12)
-  HIGH HONEY BLUR PONS PEARL
-  ICNT CT PUMP ONDO DRV BNB
-  XLM
+  O ICNT ELSA PEARL BLUR DRV
+  ATOM FIL ADA LTC RENDER BTC
 
 15m/1h = price change
 vol = volume vs normal
