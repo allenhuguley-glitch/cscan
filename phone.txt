@@ -1,32 +1,24 @@
 CRYPTO SCAN
-Sat 9:35 AM CT
-31 flagged · 0 buy signals
+Sat 9:40 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-ZEC    15m  -1.2%  1h  -0.6%
-   vol 2.3x · $77M · on CB
-
-⚪ THIN (low volume) (3)
-HONEY  15m  +3.6%  1h  +5.1%
-   vol 0.3x · $599K · on CB
-ELSA   15m  +2.3%  1h  +3.3%
-   vol 9.3x · $480K · on CB
+⚪ THIN (low volume) (1)
 CT     15m  -2.1%  1h  -1.0%
-   vol 0.3x · $681K · on CB
+   vol 0.3x · $679K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.3%  1h  -2.3%
-   vol 0.9x · $5.3M · on CB
+WLFI   15m  -2.1%  1h  -1.9%
+   vol 1.0x · $5.3M · on CB
 
-👀 WATCH (26)
-  HIGH ROBO PONS CFG ZRO O
-  HYPE AURORA USELESS BLUR TON
-  ENA MON PEPE ICNT FIL PEARL
-  QNT VVV PENGU WIF ADA HBAR
-  KAVA ALGO RENDER
+👀 WATCH (28)
+  HIGH ROBO CFG ZRO SKY PONS O
+  ELSA ZEC ICNT HONEY AURORA
+  PUMP STX BLUR VVV ENA TON
+  USELESS HYPE PEPE ICP PENDLE
+  QNT PENGU AVAX FIL FET
 
 15m/1h = price change
 vol = volume vs normal
