@@ -6,15 +6,15 @@ Sat 2:50 PM CT
   none right now
 
 ⚪ THIN (low volume) (1)
-O      15m  -3.9%  1h  -2.2%
-   vol 1.1x · $1.6M · on CB
+O      15m  -2.8%  1h  -0.9%
+   vol 0.5x · $1.6M · on CB
 
 👀 WATCH (24)
-  PONS ELSA ROBO BLUR PEPE
-  PEARL FET WLFI USELESS WIF
-  RENDER SENT ASTER MON PUMP
-  PENDLE ATOM INJ CT HYPE VVV
-  NEAR DOGE BCH
+  BLUR ROBO PEPE PEARL ALGO
+  FET WLFI USELESS ELSA WIF
+  ICNT RENDER SENT ASTER PUMP
+  PENDLE ATOM INJ CT HYPE HBAR
+  VVV ADA DOGE
 
 15m/1h = price change
 vol = volume vs normal
