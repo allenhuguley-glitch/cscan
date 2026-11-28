@@ -1,25 +1,26 @@
 CRYPTO SCAN
-Sat 4:20 PM CT
-22 flagged · 0 buy signals
+Sat 4:25 PM CT
+17 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +2.8%  1h  +2.1%
-   vol 2.2x · $7.3M · on CB
+WLFI   15m  +2.5%  1h  +2.6%
+   vol 2.7x · $7.4M · on CB
 
-⚪ THIN (low volume) (2)
-O      15m  +2.8%  1h  -1.6%
-   vol 2.8x · $1.7M · on CB
-OP     15m  -5.9%  1h  -0.5%
-   vol 1.1x · $554K · on CB
+⚪ THIN (low volume) (3)
+O      15m  +5.3%  1h  +0.8%
+   vol 2.5x · $1.7M · on CB
+WIF    15m  +2.7%  1h  +3.4%
+   vol 15.5x · $554K · on CB
+OP     15m  -3.3%  1h  -0.1%
+   vol 0.3x · $559K · on CB
 
-👀 WATCH (19)
-  HONEY WCT ASTER HIGH XCN VVV
-  BLUR SEI USELESS UNI ENA SOL
-  TON FLR FARTCOIN BNB MON
-  AVNT MNDE
+👀 WATCH (13)
+  HONEY WCT HIGH PONS XCN
+  FARTCOIN ASTER ELSA USELESS
+  DOT FET MNDE MON
 
 15m/1h = price change
 vol = volume vs normal
