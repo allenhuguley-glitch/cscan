@@ -1,25 +1,29 @@
 CRYPTO SCAN
-Sat 8:00 AM CT
-25 flagged · 0 buy signals
+Sat 8:05 AM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-O      15m +12.1%  1h +18.8%
-   vol 2.9x · $696K · on CB
-SKY    15m  -2.2%  1h  -0.1%
-   vol 1.3x · $2.9M · on CB
+⚪ THIN (low volume) (3)
+O      15m +16.3%  1h +26.8%
+   vol 4.3x · $770K · on CB
+CFG    15m  -3.8%  1h  -2.9%
+   vol 0.9x · $1.2M · on CB
+HONEY  15m  -2.5%  1h  -2.3%
+   vol 1.5x · $572K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
+⚪ MOVED, NO VOLUME SPIKE (2)
+ZEC    15m  +1.1%  1h  +0.1%
+   vol 1.6x · $93M · on CB
 WLFI   15m  -2.9%  1h  -1.2%
-   vol 1.5x · $5.1M · on CB
+   vol 1.5x · $5.2M · on CB
 
-👀 WATCH (22)
-  ROBO CFG ELSA PEARL SEI CT
-  USELESS KAVA XCN ZEC MANTLE
-  PUMP ZRO VVV PONS HBAR AVAX
-  AURORA XPL HYPE STX LINK
+👀 WATCH (17)
+  ROBO SKY MANTLE ELSA PEARL
+  CT SEI PONS USELESS APT
+  AURORA XPL HYPE PUMP STX
+  ALGO LINK
 
 15m/1h = price change
 vol = volume vs normal
