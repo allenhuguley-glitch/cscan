@@ -1,19 +1,19 @@
 CRYPTO SCAN
-Sat 2:55 PM CT
-20 flagged · 0 buy signals
+Sat 3:00 PM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-O      15m  -2.8%  1h  -0.9%
-   vol 0.5x · $1.6M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  +1.1%  1h  +0.9%
+   vol 1.4x · $7.0M · on CB
 
-👀 WATCH (19)
-  BLUR PEARL WLFI ELSA WIF
-  ICNT RENDER BCH PEPE SEI SKY
-  ASTER HBAR QNT VVV AAVE LTC
-  LINK DOGE
+👀 WATCH (21)
+  BLUR HONEY ICNT O SENT PEARL
+  SEI VVV ASTER RENDER ELSA
+  WIF BCH ENA AAVE LTC ADA ICP
+  ETH XRP ARB
 
 15m/1h = price change
 vol = volume vs normal
