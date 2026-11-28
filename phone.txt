@@ -1,23 +1,20 @@
 CRYPTO SCAN
-Sat 8:45 AM CT
+Sat 8:50 AM CT
 25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-WLFI   15m  -1.7%  1h  -5.4%
-   vol 4.4x · $5.2M · on CB
-
 ⚪ THIN (low volume) (1)
 O      15m  +3.1%  1h +24.8%
-   vol 1.5x · $975K · on CB
+   vol 1.5x · $982K · on CB
 
-👀 WATCH (23)
-  SENT HONEY PONS ROBO WIF
-  AURORA PUMP CT PEARL SEI ZRO
-  LIGHTER ICP HBAR FET USELESS
-  DOT QNT VVV XLM PAXG LTC XCN
+👀 WATCH (24)
+  SENT HONEY ROBO PONS AURORA
+  XCN WIF APT KAVA COOKIE FIL
+  CT ATOM STX SEI ZRO ASTER
+  HBAR WLFI XLM USELESS FLR
+  LTC PAXG
 
 15m/1h = price change
 vol = volume vs normal
