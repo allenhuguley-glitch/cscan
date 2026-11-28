@@ -1,23 +1,24 @@
 CRYPTO SCAN
-Sat 8:10 AM CT
+Sat 8:15 AM CT
 20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-O      15m +12.3%  1h +24.5%
-   vol 2.2x · $795K · on CB
+⚪ THIN (low volume) (4)
+O      15m  +3.8%  1h +21.2%
+   vol 1.1x · $826K · on CB
 HONEY  15m  -4.0%  1h  -5.0%
-   vol 5.1x · $573K · on CB
-CFG    15m  -2.2%  1h  -2.0%
-   vol 1.2x · $1.2M · on CB
+   vol 5.1x · $574K · on CB
+CFG    15m  -2.9%  1h  -2.9%
+   vol 0.6x · $1.2M · on CB
+AURORA 15m  -2.1%  1h  -2.9%
+   vol 5.7x · $745K · on CB
 
-👀 WATCH (17)
-  ROBO ELSA MANTLE CT SKY SENT
-  PEARL USELESS ZEC PONS LINK
-  AURORA AERO INJ NEAR AAVE
-  TON
+👀 WATCH (16)
+  MANTLE ROBO ELSA SENT FET
+  PEARL KAVA RENDER WIF VVV
+  ICNT SKY FLR AERO SEI TON
 
 15m/1h = price change
 vol = volume vs normal
