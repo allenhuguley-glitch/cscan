@@ -1,29 +1,25 @@
 CRYPTO SCAN
-Sat 4:15 PM CT
-24 flagged · 0 buy signals
+Sat 4:20 PM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-HIGH   15m  +6.1%  1h  +8.7%
-   vol 2.3x · $385K · on CB
-FARTCOIN 15m  +3.1%  1h  +3.2%
-   vol 84.5x · $981K · on CB
-OP     15m  -3.2%  1h  -1.2%
-   vol 4.2x · $537K · on CB
-O      15m  -2.4%  1h  -5.0%
-   vol 0.3x · $1.6M · on CB
+🟡 AGAINST TREND / FADING (1)
+WLFI   15m  +2.8%  1h  +2.1%
+   vol 2.2x · $7.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +3.9%  1h  +1.0%
-   vol 0.9x · $7.3M · on CB
+⚪ THIN (low volume) (2)
+O      15m  +2.8%  1h  -1.6%
+   vol 2.8x · $1.7M · on CB
+OP     15m  -5.9%  1h  -0.5%
+   vol 1.1x · $554K · on CB
 
 👀 WATCH (19)
-  BLUR WCT PEPE SKY SEI ASTER
-  HONEY TRUMP TON UNI RENDER
-  ENA WIF PUMP TAO XRP BNB BTC
-  AVNT
+  HONEY WCT ASTER HIGH XCN VVV
+  BLUR SEI USELESS UNI ENA SOL
+  TON FLR FARTCOIN BNB MON
+  AVNT MNDE
 
 15m/1h = price change
 vol = volume vs normal
