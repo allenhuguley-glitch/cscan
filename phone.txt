@@ -1,20 +1,24 @@
 CRYPTO SCAN
-Sat 9:10 AM CT
-18 flagged · 0 buy signals
+Sat 9:15 AM CT
+27 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-O      15m  +4.5%  1h +19.7%
-   vol 1.1x · $1.2M · on CB
-HIGH   15m  -2.4%  1h  +1.4%
-   vol 0.0x · $310K · on CB
+⚪ THIN (low volume) (1)
+O      15m  +8.5%  1h +17.7%
+   vol 0.4x · $1.2M · on CB
 
-👀 WATCH (16)
-  PEARL CFG XCN ICNT ZRO MON
-  ELSA KITE TRUMP LINK ATOM
-  ENA PENGU ONDO PAXG QNT
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  +1.9%  1h  -2.3%
+   vol 0.5x · $5.4M · on CB
+
+👀 WATCH (25)
+  ROBO HONEY KITE AURORA
+  MANTLE CFG XCN KAVA SEI PONS
+  ICNT VVV ZRO TRUMP STX SKY
+  CT SENT MON PUMP ATOM ENA
+  RENDER PAXG ONDO
 
 15m/1h = price change
 vol = volume vs normal
