@@ -1,24 +1,14 @@
 CRYPTO SCAN
-Sat 12:15 PM CT
-19 flagged · 0 buy signals
+Sat 12:20 PM CT
+13 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-AURORA 15m  +2.1%  1h  +3.0%
-   vol 7.0x · $563K · on CB
-O      15m  -6.7%  1h -17.9%
-   vol 1.2x · $1.5M · on CB
-ELSA   15m  -2.4%  1h  -3.3%
-   vol 6.0x · $568K · on CB
-HIGH   15m  -2.2%  1h  -4.9%
-   vol 1.3x · $310K · on CB
-
-👀 WATCH (15)
-  BLUR SKY PEARL SENT MANTLE
-  KITE AAVE HYPE LIGHTER ENA
-  XCN LINK ALGO PONS FIL
+👀 WATCH (13)
+  BLUR SKY TRUMP PEARL ELSA
+  STX ICNT MANTLE KITE LIGHTER
+  WLFI FARTCOIN XCN
 
 15m/1h = price change
 vol = volume vs normal
