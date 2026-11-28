@@ -1,25 +1,23 @@
 CRYPTO SCAN
-Sat 2:15 PM CT
-21 flagged · 0 buy signals
+Sat 2:20 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +1.9%  1h  +2.3%
-   vol 4.3x · $6.9M · on CB
+WLFI   15m  +2.6%  1h  +0.8%
+   vol 2.0x · $7.0M · on CB
 
-⚪ THIN (low volume) (2)
-O      15m  +2.9%  1h  +1.0%
-   vol 0.3x · $1.6M · on CB
+⚪ THIN (low volume) (1)
 HONEY  15m  +2.6%  1h  +4.6%
-   vol 1.0x · $443K · on CB
+   vol 1.0x · $435K · on CB
 
-👀 WATCH (18)
-  ELSA KAVA ICNT PEARL BLUR
-  PONS HIGH FLR TRUMP ATOM
-  AVNT XCN VVV INJ NEAR DOGE
-  ZRO KITE
+👀 WATCH (22)
+  O PONS KAVA FLR PEARL SENT
+  HIGH BLUR ELSA PEPE ICNT
+  AVNT MON TRUMP SEI LINK DRV
+  NEAR UNI ARB ZRO KITE
 
 15m/1h = price change
 vol = volume vs normal
