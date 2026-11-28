@@ -1,14 +1,19 @@
 CRYPTO SCAN
-Sat 3:10 PM CT
-17 flagged · 0 buy signals
+Sat 3:15 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (17)
-  O PONS SENT ELSA HONEY HIGH
-  ROBO WLFI ICNT PEPE BLUR
-  PEARL CRV HYPE LINK ARB LTC
+⚪ THIN (low volume) (1)
+O      15m  -2.3%  1h  -3.2%
+   vol 0.6x · $1.6M · on CB
+
+👀 WATCH (23)
+  PONS ELSA HONEY PEARL CT XCN
+  ROBO ICNT VVV BLUR SKY
+  RENDER BCH ICP SENT HYPE SEI
+  LINK BNB PUMP UNI ZEC HIGH
 
 15m/1h = price change
 vol = volume vs normal
