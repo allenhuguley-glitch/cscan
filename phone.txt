@@ -1,23 +1,22 @@
 CRYPTO SCAN
-Sat 1:35 PM CT
-20 flagged · 0 buy signals
+Sat 1:40 PM CT
+13 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-O      15m  +2.1%  1h  -9.1%
-   vol 0.1x · $1.5M · on CB
+O      15m  -2.4%  1h -11.0%
+   vol 3.3x · $1.5M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.5%  1h  +3.7%
+WLFI   15m  -3.3%  1h  +2.8%
    vol 0.5x · $6.5M · on CB
 
-👀 WATCH (18)
-  ELSA KAVA SENT PONS BLUR CT
-  PENDLE DRV ICP KITE AURORA
-  OP ALGO XRP ARB PENGU INJ
-  ADA
+👀 WATCH (11)
+  HIGH BLUR PONS KAVA PEARL
+  PENDLE DRV AURORA PENGU
+  RENDER XLM
 
 15m/1h = price change
 vol = volume vs normal
