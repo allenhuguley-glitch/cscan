@@ -1,29 +1,30 @@
 CRYPTO SCAN
-Sat 10:25 AM CT
-24 flagged · 0 buy signals
+Sat 10:30 AM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (4)
-O      15m  -7.5%  1h  -6.2%
-   vol 0.8x · $1.3M · on CB
-BLUR   15m  -4.1%  1h  -5.6%
-   vol 1.4x · $308K · on CB
-HIGH   15m  -3.6%  1h  -7.8%
-   vol 3.8x · $303K · on CB
-HONEY  15m  -3.2%  1h  -5.2%
-   vol 1.3x · $564K · on CB
+HONEY  15m  +2.3%  1h  -7.6%
+   vol 0.1x · $567K · on CB
+O      15m  -6.0%  1h  -7.8%
+   vol 2.1x · $1.3M · on CB
+HIGH   15m  -3.2%  1h  -5.2%
+   vol 3.0x · $310K · on CB
+BLUR   15m  -2.7%  1h  -6.0%
+   vol 4.3x · $312K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -3.5%  1h  -9.0%
-   vol 1.7x · $5.4M · on CB
+WLFI   15m  -1.7%  1h  -7.9%
+   vol 1.9x · $5.4M · on CB
 
-👀 WATCH (19)
-  ELSA WIF AURORA SENT DRV CFG
-  FET NEAR ARB ICNT INJ AVAX
-  ROBO TAO DOGE BNB LINK ATOM
-  PAXG
+👀 WATCH (28)
+  ELSA DRV ICNT CFG ROBO PONS
+  XCN ONDO DOGE SUI PEPE TAO
+  HBAR AVAX LTC SOL STX VVV
+  BNB LINK ADA XRP DOT AAVE
+  WIF ARB UNI XLM
 
 15m/1h = price change
 vol = volume vs normal
