@@ -1,19 +1,21 @@
 CRYPTO SCAN
-Sun 6:20 AM CT
-24 flagged · 0 buy signals
+Sun 6:25 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-MET    15m  +3.3%  1h  +3.5%
-   vol 3.5x · $294K · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ZEC    15m  -1.2%  1h  +1.4%
+   vol 1.8x · $48M · on CB
 
-👀 WATCH (23)
-  ELSA O OP ALIGN CT PEPE SKY
-  PEARL LIGHTER TIA GEOD ATOM
-  ICP ZRO SEI DOT ARB RAVE
-  ONDO MAMO MNDE AERO WIF
+👀 WATCH (29)
+  ALIGN O MON RAVE ICNT PEARL
+  OP ETH PONS LIGHTER TRUMP
+  SEI PUMP HYPE ELSA BCH ARB
+  VVV BTC UNI PENDLE PEPE ICP
+  MAMO ONDO MNDE FARTCOIN PAXG
+  WIF
 
 15m/1h = price change
 vol = volume vs normal
