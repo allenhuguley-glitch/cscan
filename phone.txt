@@ -1,24 +1,19 @@
 CRYPTO SCAN
-Sun 7:00 AM CT
-26 flagged · 0 buy signals
+Sun 7:05 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-WLFI   15m  -1.0%  1h  -1.1%
-   vol 2.0x · $7.6M · on CB
-
 ⚪ THIN (low volume) (1)
 ELSA   15m  -4.2%  1h  -2.5%
-   vol 1.6x · $860K · on CB
+   vol 1.6x · $862K · on CB
 
-👀 WATCH (24)
-  O ICNT MET ALIGN PONS RAVE
-  TRUMP USELESS FET AERO ICP
-  PUMP APT ASTER ENA ARB FIL
-  INJ TAO RENDER HYPE MAMO VVV
-  DOGE
+👀 WATCH (19)
+  O ICNT ALIGN TRUMP RAVE OP
+  USELESS SENT PUMP ROBO NEAR
+  PONS CRV BNB PEARL ARB FIL
+  VVV TAO
 
 15m/1h = price change
 vol = volume vs normal
