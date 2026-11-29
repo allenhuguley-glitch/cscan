@@ -1,22 +1,18 @@
 CRYPTO SCAN
-Sat 9:55 PM CT
-14 flagged · 0 buy signals
+Sat 10:00 PM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
 HONEY  15m  -2.3%  1h  -1.9%
-   vol 0.1x · $328K · on CB
+   vol 0.1x · $317K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.2%  1h  +0.4%
-   vol 1.0x · $9.4M · on CB
-
-👀 WATCH (12)
-  HIGH BLUR PONS ONDO OP O ARB
-  USELESS FARTCOIN FET CT
-  RENDER
+👀 WATCH (17)
+  HIGH ONDO OP CFG ARB PEARL
+  ZEC WLD CT PEPE LINK ATOM
+  FET RENDER PONS PUMP AVAX
 
 15m/1h = price change
 vol = volume vs normal
