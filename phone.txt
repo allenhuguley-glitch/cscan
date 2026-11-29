@@ -1,18 +1,17 @@
 CRYPTO SCAN
-Sun 4:35 PM CT
-14 flagged · 0 buy signals
+Sun 4:40 PM CT
+12 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +6.8%  1h +11.2%
-   vol 0.8x · $5.5M · on CB
+FIGHT  15m  +4.3%  1h +11.4%
+   vol 0.9x · $5.6M · on CB
 
-👀 WATCH (13)
-  TRUMP ELSA ROBO DRV PONS
-  USELESS OP ONDO AERO AKT WIF
-  TON SENT
+👀 WATCH (11)
+  ELSA SENT WLFI CT TRUMP ZEC
+  VVV FET PONS ROBO OP
 
 15m/1h = price change
 vol = volume vs normal
