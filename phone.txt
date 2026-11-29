@@ -1,19 +1,22 @@
 CRYPTO SCAN
-Sun 10:10 AM CT
-19 flagged · 0 buy signals
+Sun 10:15 AM CT
+25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-ROBO   15m  -6.5%  1h  -4.4%
-   vol 4.0x · $598K · on CB
+⚪ THIN (low volume) (2)
+ROBO   15m  -3.5%  1h  -3.0%
+   vol 1.8x · $599K · on CB
+ICNT   15m  -2.0%  1h  +8.7%
+   vol 0.7x · $1.1M · on CB
 
-👀 WATCH (18)
-  WIF PONS VVV ZRO WLFI PENGU
-  MON MET CT SKY PEARL ZEC
-  HYPE ICP LIGHTER XLM ASTER
-  UNI
+👀 WATCH (23)
+  MET SKY PEARL ELSA TRUMP WIF
+  WLFI PENGU MON USELESS QNT
+  SHIB ZEC UNI LIGHTER VVV INJ
+  HBAR PENDLE FIL ETH LINK
+  PUMP
 
 15m/1h = price change
 vol = volume vs normal
