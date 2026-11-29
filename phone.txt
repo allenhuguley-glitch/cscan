@@ -1,18 +1,24 @@
 CRYPTO SCAN
-Sun 12:30 AM CT
-18 flagged · 0 buy signals
+Sun 12:35 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-O      15m  +4.2%  1h  +2.2%
-   vol 1.6x · $2.2M · on CB
+⚪ THIN (low volume) (4)
+O      15m  +4.4%  1h  +3.9%
+   vol 3.8x · $2.2M · on CB
+ELSA   15m  +4.1%  1h  -1.5%
+   vol 2.0x · $854K · on CB
+HONEY  15m  +2.1%  1h  -3.5%
+   vol 0.1x · $287K · on CB
+ICNT   15m  +2.1%  1h +12.8%
+   vol 0.5x · $527K · on CB
 
-👀 WATCH (17)
-  ELSA PONS WLFI OP ICNT KAVA
-  CFG ROBO SKY AKT SEI PEARL
-  ALGO ENA LIGHTER FLR DOT
+👀 WATCH (16)
+  LIGHTER SKY PONS WLFI TIA
+  ROBO ZEC ICP VVV TAO FET AKT
+  SEI ALGO DOT KAVA
 
 15m/1h = price change
 vol = volume vs normal
