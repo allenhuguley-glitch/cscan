@@ -1,20 +1,23 @@
 CRYPTO SCAN
-Sun 1:05 AM CT
-19 flagged · 0 buy signals
+Sun 1:10 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ELSA   15m  -3.3%  1h  +1.6%
-   vol 1.3x · $814K · on CB
-HONEY  15m  -2.9%  1h  -0.8%
-   vol 1.2x · $279K · on CB
+⚪ THIN (low volume) (3)
+HONEY  15m  -4.3%  1h  -2.9%
+   vol 0.4x · $277K · on CB
+ELSA   15m  -2.5%  1h  -0.4%
+   vol 0.3x · $808K · on CB
+ROBO   15m  -2.1%  1h  +0.6%
+   vol 0.7x · $432K · on CB
 
-👀 WATCH (17)
-  VTHO KAVA ZEC PEPE PONS SENT
-  SKY ONDO DOT MANTLE UNI DOGE
-  MON VVV BNB RENDER ADA
+👀 WATCH (20)
+  CFG ONDO ZEC SKY ICNT OP CRV
+  SENT ADA ALGO O USELESS
+  MANTLE ATOM UNI MON ENA VVV
+  RENDER BCH
 
 15m/1h = price change
 vol = volume vs normal
