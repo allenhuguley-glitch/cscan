@@ -1,23 +1,23 @@
 CRYPTO SCAN
-Sun 12:05 AM CT
-16 flagged · 0 buy signals
+Sun 12:10 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ICNT   15m  +9.7%  1h  +8.9%
-   vol 1.3x · $438K · on CB
-ELSA   15m  -7.8%  1h  -4.6%
-   vol 1.6x · $820K · on CB
+⚪ THIN (low volume) (1)
+CFG    15m  +3.0%  1h  +2.5%
+   vol 0.6x · $775K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
 WLFI   15m  -1.2%  1h  -1.9%
    vol 0.2x · $8.6M · on CB
 
-👀 WATCH (13)
-  LINK PUMP OP TRUMP HYPE AVAX
-  CRV WIF FLR QNT ATOM SUI ADA
+👀 WATCH (18)
+  ROBO TRUMP OP ICNT PUMP ONDO
+  ELSA WIF RENDER LINK ALGO
+  AVAX ICP CRV HYPE QNT FLR
+  BCH
 
 15m/1h = price change
 vol = volume vs normal
