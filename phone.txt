@@ -1,30 +1,25 @@
 CRYPTO SCAN
-Sat 11:55 PM CT
-35 flagged · 0 buy signals
+Sun 12:00 AM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ICNT   15m  +9.7%  1h  +8.3%
-   vol 2.6x · $427K · on CB
-KAIO   15m  +2.2%  1h  +0.2%
-   vol 4.0x · $269K · on CB
-ELSA   15m  -3.2%  1h  -0.1%
-   vol 2.5x · $825K · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -1.0%  1h  -0.9%
+   vol 4.4x · $8.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-HYPE   15m  +1.5%  1h  +1.7%
-   vol 0.7x · $12M · on CB
-ZEC    15m  +1.3%  1h  +0.9%
-   vol 1.8x · $38M · on CB
+⚪ THIN (low volume) (2)
+ICNT   15m  +9.7%  1h  +8.9%
+   vol 1.3x · $432K · on CB
+ELSA   15m  -5.5%  1h  +0.3%
+   vol 0.5x · $827K · on CB
 
-👀 WATCH (30)
-  O HONEY PONS LINK SKY SENT
-  CT USELESS UNI OP SOL PEPE
-  AVAX NEAR ENA ONDO WLD ARB
-  SUI DOGE HBAR QNT XRP BTC
-  ALGO ADA BNB FLR DOT INJ
+👀 WATCH (21)
+  O LINK PUMP UNI SKY USELESS
+  OP NEAR TRUMP HYPE TAO VVV
+  HONEY ARB ENA SUI ZEC FET
+  FLR QNT ADA
 
 15m/1h = price change
 vol = volume vs normal
