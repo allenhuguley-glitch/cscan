@@ -1,54 +1,46 @@
 CRYPTO SCAN
-Sun 5:40 PM CT
-62 flagged · 1 buy signal
+Sun 5:45 PM CT
+66 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-HYPE   15m  +1.2%  1h  +1.2%
-   vol 9.3x · $29M · on CB
+HYPE   15m  +2.2%  1h  +2.5%
+   vol 6.6x · $31M · on CB
 
-🔴 REAL DROPS (1)
-WLFI   15m  -3.5%  1h  -3.1%
-   vol 5.3x · $5.5M · on CB
+🟡 AGAINST TREND / FADING (4)
+ZEC    15m  +2.7%  1h  +3.2%
+   vol 2.4x · $85M · on CB
+ADA    15m  +1.4%  1h  +1.3%
+   vol 3.4x · $5.0M · on CB
+XRP    15m  +1.0%  1h  +0.8%
+   vol 2.6x · $50M · on CB
+WLFI   15m  -1.4%  1h  -2.9%
+   vol 2.8x · $5.5M · on CB
 
-🟡 AGAINST TREND / FADING (3)
-ZEC    15m  +2.1%  1h  +2.2%
-   vol 2.3x · $84M · on CB
-NEAR   15m  +1.8%  1h  +1.1%
-   vol 2.6x · $11M · on CB
-SOL    15m  +1.3%  1h  +0.9%
-   vol 2.3x · $57M · on CB
+⚪ THIN (low volume) (1)
+PONS   15m  +2.7%  1h  +3.3%
+   vol 0.7x · $1.0M · on CB
 
-⚪ THIN (low volume) (3)
-PONS   15m  +3.2%  1h  +3.1%
-   vol 2.5x · $1.0M · on CB
-SEI    15m  +2.2%  1h  +2.5%
-   vol 0.4x · $1.2M · on CB
-USELESS 15m  +2.0%  1h  +1.1%
-   vol 0.2x · $1.3M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+NEAR   15m  +1.7%  1h  +1.6%
+   vol 1.8x · $12M · on CB
+SOL    15m  +1.2%  1h  +1.3%
+   vol 1.0x · $57M · on CB
+ETH    15m  +1.2%  1h  +1.0%
+   vol 0.9x · $155M · on CB
+FIGHT  15m  -3.5%  1h  -9.3%
+   vol 0.3x · $5.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-BTC    15m  +1.2%  1h  +0.8%
-   vol 0.5x · $417M · on CB
-ETH    15m  +1.1%  1h  +0.7%
-   vol 1.7x · $154M · on CB
-LTC    15m  +1.1%  1h  +1.0%
-   vol 0.6x · $6.9M · on CB
-XLM    15m  +1.1%  1h  +0.9%
-   vol 0.3x · $6.2M · on CB
-XRP    15m  +1.0%  1h  +0.5%
-   vol 0.6x · $49M · on CB
-FIGHT  15m  -4.1%  1h  -4.8%
-   vol 1.5x · $5.8M · on CB
-
-👀 WATCH (48)
-  UNI ENA VVV INJ PUMP ADA OP
-  HBAR AAVE LINK FET ONDO
-  RENDER AVAX PEPE MON SUI ZRO
-  DOGE AKT WIF LIGHTER CT BCH
-  TAO ARB ALGO ATOM APT SHIB
-  TON WLD PEARL SPX SENT O ICP
-  TIA FIL DOT MNDE PENGU AERO
-  ICNT QNT BNB MANTLE MET
+👀 WATCH (56)
+  SEI ZRO USELESS ENA LIGHTER
+  FIL PUMP FET TIA INJ PEPE
+  WIF WLD UNI VVV SPX ELSA AKT
+  OP PENGU ONDO TAO DOT ARB
+  TRUMP AAVE LINK APT RENDER
+  LDO AERO BCH HBAR SENT DOGE
+  AVAX SUI ALGO BTC QNT PEARL
+  CRV XLM CT LTC SHIB BNB TON
+  ATOM MET ROBO MNDE MANTLE O
+  ICP ICNT
 
 15m/1h = price change
 vol = volume vs normal
