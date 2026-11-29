@@ -1,20 +1,18 @@
 CRYPTO SCAN
-Sun 3:30 AM CT
+Sun 3:35 AM CT
 15 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-HONEY  15m +14.8%  1h +13.3%
-   vol 2.4x · $327K · on CB
-ELSA   15m  -2.2%  1h  -2.6%
-   vol 0.7x · $797K · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m +12.8%  1h +13.8%
+   vol 2.5x · $325K · on CB
 
-👀 WATCH (13)
-  SENT PONS CFG AERO VVV
-  PENDLE PUMP BCH WLD FET INJ
-  APT RAVE
+👀 WATCH (14)
+  ELSA ROBO CFG MON O WLFI OP
+  FET VVV BCH ZEC AERO LIGHTER
+  RAVE
 
 15m/1h = price change
 vol = volume vs normal
