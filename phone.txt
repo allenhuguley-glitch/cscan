@@ -1,22 +1,28 @@
 CRYPTO SCAN
-Sun 4:10 AM CT
-15 flagged · 0 buy signals
+Sun 4:15 AM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ROBO   15m  +2.4%  1h  +2.1%
-   vol 1.1x · $512K · on CB
-HONEY  15m  -3.6%  1h  +6.5%
-   vol 0.2x · $300K · on CB
-ICNT   15m  -2.7%  1h  -2.4%
-   vol 4.1x · $679K · on CB
+🟡 AGAINST TREND / FADING (1)
+WLFI   15m  +1.1%  1h  +0.6%
+   vol 2.4x · $8.0M · on CB
 
-👀 WATCH (12)
-  ELSA O ZRO CT LIGHTER ZEC
-  PEARL WLFI NEAR FIL TRUMP
-  SKY
+⚪ THIN (low volume) (4)
+HONEY  15m  -3.7%  1h  +7.2%
+   vol 0.5x · $296K · on CB
+ICNT   15m  -3.4%  1h  -2.9%
+   vol 2.4x · $679K · on CB
+O      15m  -3.4%  1h  -2.6%
+   vol 0.7x · $2.2M · on CB
+ELSA   15m  -2.2%  1h  -6.7%
+   vol 1.0x · $783K · on CB
+
+👀 WATCH (19)
+  ROBO ZRO PONS RAVE SENT MAMO
+  INJ SKY HBAR ADA SUI LTC FIL
+  XLM AKT SOL XRP ARB OP
 
 15m/1h = price change
 vol = volume vs normal
