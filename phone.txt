@@ -1,15 +1,19 @@
 CRYPTO SCAN
-Sun 8:15 AM CT
-22 flagged · 0 buy signals
+Sun 8:20 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (22)
-  RAVE OP ROBO GEOD ELSA MET
-  WLFI INJ QNT TRUMP FARTCOIN
-  HBAR UNI VVV WLD O WIF
-  PENDLE ENA TIA PAXG DOT
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  -1.6%  1h  +0.2%
+   vol 1.7x · $7.6M · on CB
+
+👀 WATCH (20)
+  LDO ROBO RAVE PEARL MET OP
+  GEOD TRUMP LIGHTER CRV INJ
+  FARTCOIN QNT MON AKT HBAR
+  VVV WLD ONDO ICNT
 
 15m/1h = price change
 vol = volume vs normal
