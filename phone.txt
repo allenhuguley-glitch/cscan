@@ -1,31 +1,28 @@
 CRYPTO SCAN
-Sun 4:45 AM CT
-24 flagged · 0 buy signals
+Sun 4:50 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (5)
-ELSA   15m  +2.6%  1h  +0.1%
-   vol 0.4x · $811K · on CB
-ICNT   15m  +2.6%  1h  -1.0%
-   vol 0.5x · $688K · on CB
-O      15m  -6.7%  1h  -7.4%
-   vol 3.3x · $2.1M · on CB
-ROBO   15m  -2.6%  1h  -2.3%
-   vol 2.0x · $498K · on CB
-HONEY  15m  -2.4%  1h -10.1%
-   vol 0.9x · $293K · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -2.8%  1h  -4.1%
+   vol 2.2x · $7.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -2.1%  1h  -2.1%
-   vol 0.9x · $7.7M · on CB
+⚪ THIN (low volume) (4)
+ICNT   15m  +4.1%  1h  -0.8%
+   vol 7.2x · $710K · on CB
+ELSA   15m  +3.2%  1h  +1.3%
+   vol 0.5x · $802K · on CB
+O      15m  -6.6%  1h  -8.6%
+   vol 1.6x · $2.1M · on CB
+ROBO   15m  -2.4%  1h  -3.5%
+   vol 1.0x · $511K · on CB
 
-👀 WATCH (18)
-  CT SENT CFG MON ZRO RAVE
-  ALIGN TRUMP FET SKY PEPE
-  PUMP FARTCOIN PONS ASTER QNT
-  TIA PAXG
+👀 WATCH (15)
+  HONEY ZRO ALIGN MON FET
+  TRUMP SENT CT VVV RAVE ARB
+  ICP ASTER ALGO TIA
 
 15m/1h = price change
 vol = volume vs normal
