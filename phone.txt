@@ -1,30 +1,27 @@
 CRYPTO SCAN
-Sun 3:05 PM CT
-43 flagged · 0 buy signals
+Sun 3:10 PM CT
+49 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-ZEC    15m  -1.2%  1h  -2.7%
-   vol 3.7x · $78M · on CB
+WLFI   15m  +2.2%  1h  +2.6%
+   vol 2.8x · $5.9M · on CB
 
-⚪ THIN (low volume) (3)
-FIGHT  15m  -4.7%  1h  +1.1%
-   vol 0.9x · $3.1M · on CB
-SEI    15m  -2.2%  1h  -1.8%
-   vol 6.8x · $1.0M · on CB
+⚪ THIN (low volume) (1)
 ROBO   15m  -2.1%  1h  -2.5%
    vol 0.6x · $1.6M · on CB
 
-👀 WATCH (39)
-  INJ USELESS ELSA PEPE TIA
-  TAO O QNT OP NEAR MON ONDO
-  WIF AVAX HBAR AERO SOL UNI
-  CT ALGO LINK HYPE AAVE WLD
-  ETH ADA SUI XLM LTC MET VVV
-  BTC PONS TON SENT XRP ICP
-  BNB ATOM
+👀 WATCH (47)
+  SEI INJ PENGU USELESS PEPE
+  TIA CT LDO APT QNT OP PUMP
+  MON ONDO ENA WIF AVAX HBAR
+  UNI HYPE FET AKT AAVE WLD
+  LIGHTER RENDER ZRO FIL TAO
+  LINK ASTER AERO ETH PONS
+  NEAR DOGE BNB DOT SENT SOL
+  CRV SUI LTC O BTC XRP MANTLE
 
 15m/1h = price change
 vol = volume vs normal
