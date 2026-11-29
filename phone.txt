@@ -1,18 +1,20 @@
 CRYPTO SCAN
-Sun 1:00 AM CT
-16 flagged · 0 buy signals
+Sun 1:05 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (2)
+ELSA   15m  -3.3%  1h  +1.6%
+   vol 1.3x · $814K · on CB
 HONEY  15m  -2.9%  1h  -0.8%
    vol 1.2x · $279K · on CB
 
-👀 WATCH (15)
-  VTHO PONS SENT ELSA KAVA
-  WLFI OP MON QNT ICP DOT UNI
-  BNB ENA ADA
+👀 WATCH (17)
+  VTHO KAVA ZEC PEPE PONS SENT
+  SKY ONDO DOT MANTLE UNI DOGE
+  MON VVV BNB RENDER ADA
 
 15m/1h = price change
 vol = volume vs normal
