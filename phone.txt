@@ -1,21 +1,21 @@
 CRYPTO SCAN
-Sun 10:40 AM CT
-21 flagged · 0 buy signals
+Sun 10:45 AM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-FIGHT  15m +35.7%  1h +47.1%
-   vol 3.6x · $525K · on CB
-ROBO   15m  +5.3%  1h  +3.0%
-   vol 3.5x · $682K · on CB
+FIGHT  15m +19.0%  1h +50.7%
+   vol 1.5x · $540K · on CB
+ROBO   15m  +7.2%  1h  +5.4%
+   vol 3.5x · $717K · on CB
 
-👀 WATCH (19)
-  ICNT VVV CT ELSA PEPE ZRO
-  ZEC TRUMP SKY DRV USELESS
-  PEARL PONS UNI PUMP FIL ATOM
-  ICP PENDLE
+👀 WATCH (20)
+  O ICNT ELSA ZRO SENT DRV VVV
+  ZEC SEI CT SKY PEARL PEPE
+  MANTLE UNI TRUMP ALGO
+  LIGHTER PENDLE PAXG
 
 15m/1h = price change
 vol = volume vs normal
