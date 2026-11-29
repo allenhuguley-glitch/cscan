@@ -1,22 +1,21 @@
 CRYPTO SCAN
-Sun 12:50 PM CT
-26 flagged · 0 buy signals
+Sun 12:55 PM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-FIGHT  15m  +3.7%  1h +13.4%
+PONS   15m  +3.4%  1h  +7.6%
+   vol 0.4x · $917K · on CB
+FIGHT  15m  -4.1%  1h  +4.9%
    vol 0.6x · $2.2M · on CB
-PONS   15m  +3.0%  1h  +6.2%
-   vol 1.9x · $917K · on CB
 
-👀 WATCH (24)
-  ELSA O ROBO ENA NEAR TRUMP
-  ALIGN USELESS MET ALGO APT
-  SENT PENDLE DASH VVV LIGHTER
-  SHIB RENDER WLFI QNT ATOM
-  AKT BNB TAO
+👀 WATCH (17)
+  LDO ZRO ROBO TRUMP USELESS
+  MET SENT LIGHTER ALIGN O
+  PENDLE ICP CRV TAO ATOM AKT
+  BNB
 
 15m/1h = price change
 vol = volume vs normal
