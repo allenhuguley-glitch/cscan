@@ -1,18 +1,15 @@
 CRYPTO SCAN
-Sun 8:55 AM CT
-14 flagged · 0 buy signals
+Sun 9:00 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-ELSA   15m  +2.1%  1h  -2.5%
-   vol 0.9x · $835K · on CB
-
-👀 WATCH (13)
-  ROBO MET PONS USELESS
-  LIGHTER SEI CT MON ENA BTC
-  TRUMP DOT OP
+👀 WATCH (20)
+  MET ROBO ELSA USELESS VVV
+  LIGHTER TRUMP LINK UNI NEAR
+  PONS O PENDLE FET HBAR ONDO
+  OP HYPE PAXG ZRO
 
 15m/1h = price change
 vol = volume vs normal
