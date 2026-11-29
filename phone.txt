@@ -1,32 +1,28 @@
 CRYPTO SCAN
-Sun 5:10 PM CT
-44 flagged · 0 buy signals
+Sun 5:15 PM CT
+52 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-WLFI   15m  -1.1%  1h  -1.8%
-   vol 2.0x · $5.6M · on CB
-
-⚪ THIN (low volume) (2)
+⚪ THIN (low volume) (1)
 O      15m  -3.3%  1h  -3.2%
    vol 0.9x · $1.1M · on CB
-SENT   15m  -2.1%  1h  -1.2%
-   vol 0.5x · $946K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.5%  1h  -2.5%
-   vol 0.2x · $5.7M · on CB
+FIGHT  15m  -3.7%  1h +12.3%
+   vol 0.5x · $5.8M · on CB
 
-👀 WATCH (40)
-  MET WIF PONS ROBO BCH
-  USELESS ELSA QNT PEARL INJ
-  OP SEI DOT FET ATOM RENDER
-  ICNT ALGO ARB DOGE NEAR SOL
-  TAO ICP UNI BTC HBAR AAVE
-  LTC MON XRP ETH LINK ADA
-  AERO FIL AKT XLM HYPE PAXG
+👀 WATCH (50)
+  MET SENT PONS ROBO BCH SEI
+  USELESS HYPE WLFI PEARL INJ
+  DOT SOL OP ETH VVV BTC AVAX
+  WLD DOGE WIF NEAR TAO QNT
+  ZRO ALGO ZEC ICNT FARTCOIN
+  PUMP LTC SUI LINK TON FET
+  XRP ICP AERO RENDER LDO CT
+  PENGU UNI HBAR AAVE MON AKT
+  TIA PAXG MANTLE
 
 15m/1h = price change
 vol = volume vs normal
