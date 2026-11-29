@@ -1,20 +1,38 @@
 CRYPTO SCAN
-Sun 5:35 AM CT
-28 flagged · 0 buy signals
+Sun 5:40 AM CT
+53 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-GEOD   15m  -2.9%  1h -22.5%
-   vol 0.0x · $392K · on CB
+🟡 AGAINST TREND / FADING (2)
+ZEC    15m  +2.0%  1h  +3.3%
+   vol 4.0x · $49M · on CB
+SOL    15m  +1.1%  1h  +1.6%
+   vol 2.1x · $45M · on CB
 
-👀 WATCH (27)
-  RAVE PONS ELSA SENT ROBO
-  PEARL ALIGN USELESS PEPE SOL
-  RENDER BTC AAVE ETH BCH ADA
-  AVAX LTC PENDLE XLM XRP APT
-  FARTCOIN SUI TIA SEI HBAR
+⚪ THIN (low volume) (2)
+ELSA   15m  +4.8%  1h +10.6%
+   vol 1.4x · $874K · on CB
+ROBO   15m  +4.3%  1h  -0.6%
+   vol 2.6x · $518K · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (2)
+HYPE   15m  +1.2%  1h  +2.1%
+   vol 1.2x · $15M · on CB
+NEAR   15m  +1.1%  1h  +2.0%
+   vol 1.3x · $8.3M · on CB
+
+👀 WATCH (47)
+  GEOD USELESS ICNT UNI TAO
+  AAVE PONS LINK ONDO LIGHTER
+  CRV WLFI FET INJ SEI QNT WLD
+  SUI ADA ETH XLM RENDER BTC
+  ALIGN DOGE RAVE ASTER XRP
+  AVAX HONEY HBAR PEPE PUMP OP
+  TRUMP DOT FIL O LTC BNB
+  MANTLE ARB ENA BCH PENDLE
+  APT TIA
 
 15m/1h = price change
 vol = volume vs normal
