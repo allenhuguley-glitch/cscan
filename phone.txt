@@ -1,31 +1,30 @@
 CRYPTO SCAN
-Sat 6:35 PM CT
-35 flagged · 0 buy signals
+Sat 6:40 PM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  -1.2%  1h  -3.7%
-   vol 2.3x · $7.2M · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -2.8%  1h  -6.3%
+   vol 4.0x · $7.2M · on CB
 
 ⚪ THIN (low volume) (4)
 HIGH   15m  +2.8%  1h  +0.1%
-   vol 0.0x · $416K · on CB
+   vol 0.0x · $415K · on CB
 O      15m  +2.5%  1h  +3.7%
    vol 2.3x · $1.9M · on CB
 ICNT   15m  +2.1%  1h  +2.9%
-   vol 1.3x · $290K · on CB
-ALIGN  15m  -2.7%  1h  -7.1%
-   vol 5.8x · $386K · on CB
+   vol 1.3x · $295K · on CB
+ALIGN  15m  -3.0%  1h  -6.8%
+   vol 1.9x · $386K · on CB
 
-👀 WATCH (30)
-  HONEY WCT ELSA BLUR WIF OP
-  USELESS PONS ATOM TRUMP ENA
-  MON BCH PENDLE ASTER HBAR CT
-  ETH LINK ZEC ARB NEAR AERO
-  SOL TON UNI PAXG VVV XRP
-  ALGO
+👀 WATCH (28)
+  HONEY WCT CFG ELSA ONDO BLUR
+  OP CT WIF TRUMP HYPE ASTER
+  LINK PUMP ARB INJ ALGO ENA
+  SUI NEAR ZEC RENDER TON AAVE
+  VVV BNB SEI FLR
 
 15m/1h = price change
 vol = volume vs normal
