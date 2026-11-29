@@ -1,30 +1,22 @@
 CRYPTO SCAN
-Sat 7:45 PM CT
-21 flagged · 0 buy signals
+Sat 7:48 PM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (5)
-HIGH   15m  -2.6%  1h  -8.6%
-   vol 0.7x · $394K · on CB
-CFG    15m  -2.2%  1h  +5.0%
-   vol 0.5x · $1.3M · on CB
-BLUR   15m  -2.2%  1h  -1.9%
-   vol 1.8x · $315K · on CB
-PONS   15m  -2.2%  1h  -1.6%
-   vol 1.3x · $755K · on CB
-HONEY  15m  -2.1%  1h  -1.0%
-   vol 1.7x · $321K · on CB
+⚪ THIN (low volume) (1)
+HIGH   15m  -2.8%  1h  -7.7%
+   vol 4.4x · $395K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
 WLFI   15m  +1.8%  1h +14.1%
-   vol 2.0x · $8.7M · on CB
+   vol 2.0x · $9.1M · on CB
 
-👀 WATCH (15)
-  ELSA SENT O ICNT TRUMP BCH
-  MON ALGO KAVA FLR EDGE BNB
-  USELESS DOT FIL
+👀 WATCH (16)
+  ELSA BLUR SENT HONEY O ICNT
+  PONS TRUMP CFG OP ALGO KAVA
+  AAVE UNI FLR FIL
 
 15m/1h = price change
 vol = volume vs normal
