@@ -1,26 +1,29 @@
 CRYPTO SCAN
-Sun 12:00 PM CT
-21 flagged · 0 buy signals
+Sun 12:05 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ROBO   15m +12.3%  1h +14.4%
-   vol 3.1x · $1.1M · on CB
-PONS   15m  +2.9%  1h  +2.8%
-   vol 5.5x · $847K · on CB
-FIGHT  15m  +2.4%  1h +15.5%
-   vol 0.2x · $1.7M · on CB
+⚪ THIN (low volume) (4)
+ROBO   15m  +5.9%  1h  +8.2%
+   vol 4.9x · $1.1M · on CB
+FIGHT  15m  +4.2%  1h +18.5%
+   vol 0.3x · $1.8M · on CB
+ALIGN  15m  +2.8%  1h  -1.0%
+   vol 1.2x · $589K · on CB
+PONS   15m  +2.3%  1h  +2.1%
+   vol 1.1x · $843K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.5%  1h  -1.5%
-   vol 1.3x · $6.7M · on CB
+WLFI   15m  -1.7%  1h  -0.2%
+   vol 0.9x · $6.6M · on CB
 
-👀 WATCH (17)
-  TRUMP PENDLE SENT ZEC PUMP
-  ICNT O CT ELSA FET LIGHTER
-  MAMO ENA LDO BCH BTC MANTLE
+👀 WATCH (19)
+  ELSA ZEC SENT TRUMP ICNT MET
+  PEPE CT ENA PEARL O DRV PUMP
+  MAMO PENDLE PENGU OP DOT
+  HBAR
 
 15m/1h = price change
 vol = volume vs normal
