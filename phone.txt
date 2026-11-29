@@ -1,18 +1,22 @@
 CRYPTO SCAN
-Sat 10:15 PM CT
+Sat 10:20 PM CT
 14 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +1.7%  1h  -3.8%
-   vol 0.3x · $9.6M · on CB
+⚪ THIN (low volume) (3)
+ICNT   15m  +8.7%  1h  +7.7%
+   vol 52.2x · $387K · on CB
+ELSA   15m  +2.1%  1h  +1.0%
+   vol 0.6x · $759K · on CB
+HONEY  15m  +2.0%  1h  +2.4%
+   vol 0.0x · $323K · on CB
 
-👀 WATCH (13)
-  ROBO ONDO HONEY TRUMP ELSA
-  OP SENT ARB PUMP MAMO PEPE
-  CT RENDER
+👀 WATCH (11)
+  ROBO TRUMP PEPE PUMP ARB FET
+  MANTLE WLFI USELESS XRP
+  RENDER
 
 15m/1h = price change
 vol = volume vs normal
