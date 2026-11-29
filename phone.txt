@@ -1,25 +1,28 @@
 CRYPTO SCAN
-Sat 11:45 PM CT
-23 flagged · 0 buy signals
+Sat 11:50 PM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-HYPE   15m  +1.2%  1h  +1.1%
-   vol 20.5x · $12M · on CB
+HYPE   15m  +1.4%  1h  +1.0%
+   vol 4.9x · $12M · on CB
 
-⚪ THIN (low volume) (2)
-ELSA   15m  +4.9%  1h  +5.9%
-   vol 4.7x · $867K · on CB
-HONEY  15m  -2.9%  1h  +2.9%
-   vol 0.0x · $300K · on CB
+⚪ THIN (low volume) (3)
+ICNT   15m  +5.3%  1h  +4.5%
+   vol 1.4x · $399K · on CB
+ELSA   15m  +2.1%  1h  +4.8%
+   vol 0.9x · $853K · on CB
+HONEY  15m  -2.5%  1h  -0.8%
+   vol 0.2x · $306K · on CB
 
-👀 WATCH (20)
-  O ONDO PONS SEI OP PUMP CFG
-  ROBO PEPE VVV WLFI CT MAMO
-  ZEC BCH LINK FLR AAVE NEAR
-  ALGO
+👀 WATCH (26)
+  SENT PONS SKY CT OP ZEC
+  USELESS ROBO PEPE WLFI MAMO
+  LINK WLD SOL AVAX ENA ETH
+  DOGE XRP FLR BTC SUI LTC
+  NEAR PUMP INJ
 
 15m/1h = price change
 vol = volume vs normal
