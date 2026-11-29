@@ -1,21 +1,18 @@
 CRYPTO SCAN
-Sun 12:55 AM CT
-24 flagged · 0 buy signals
+Sun 1:00 AM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-HONEY  15m  +2.4%  1h  +1.8%
-   vol 0.1x · $287K · on CB
-ROBO   15m  +2.4%  1h  +4.3%
-   vol 0.2x · $432K · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  -2.9%  1h  -0.8%
+   vol 1.2x · $279K · on CB
 
-👀 WATCH (22)
-  O VTHO ICNT PONS OP LIGHTER
-  ZEC SENT MON PEPE SOL ICP
-  XRP AAVE XLM QNT PUMP AVAX
-  ENA DOGE KAVA WLD
+👀 WATCH (15)
+  VTHO PONS SENT ELSA KAVA
+  WLFI OP MON QNT ICP DOT UNI
+  BNB ENA ADA
 
 15m/1h = price change
 vol = volume vs normal
