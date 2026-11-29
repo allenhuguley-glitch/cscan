@@ -1,23 +1,14 @@
 CRYPTO SCAN
-Sun 12:20 AM CT
-28 flagged · 0 buy signals
+Sun 12:25 AM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-HONEY  15m  -2.1%  1h  -1.3%
-   vol 0.0x · $286K · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +1.5%  1h  -1.0%
-   vol 0.4x · $8.6M · on CB
-
-👀 WATCH (26)
-  CFG O ICNT WLD VVV OP AKT
-  ELSA BCH TIA WIF ZEC QNT ICP
-  NEAR HBAR AAVE ATOM PUMP ENA
-  AVAX SUI UNI DOGE INJ DOT
+👀 WATCH (18)
+  CFG O SKY WLFI PONS OP WLD
+  VVV LINK ELSA PENDLE APT AKT
+  TAO ALGO HBAR USELESS PUMP
 
 15m/1h = price change
 vol = volume vs normal
