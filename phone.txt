@@ -1,25 +1,21 @@
 CRYPTO SCAN
-Sun 4:25 AM CT
-45 flagged · 0 buy signals
+Sun 4:30 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-ICNT   15m  -3.8%  1h  -2.6%
-   vol 0.6x · $675K · on CB
+ROBO   15m  -2.6%  1h  +0.0%
+   vol 0.2x · $496K · on CB
 PONS   15m  -2.4%  1h  -3.8%
-   vol 1.2x · $640K · on CB
+   vol 1.2x · $643K · on CB
 
-👀 WATCH (43)
-  SKY FARTCOIN PUMP O ENA
-  HONEY AKT AAVE USELESS ICP
-  VVV LIGHTER SENT ZRO DOT FET
-  MANTLE INJ WIF HYPE UNI PEPE
-  ALGO ROBO ARB TIA FIL WLD
-  LINK PENDLE APT AVAX QNT
-  AERO ADA WLFI XLM NEAR ETH
-  ZEC XRP FLR PAXG
+👀 WATCH (24)
+  ELSA PUMP HONEY SENT CT WIF
+  AAVE INJ ENA ICP AKT PEPE
+  FARTCOIN WLFI FLR ARB MANTLE
+  LINK APT CFG O BTC BNB ALIGN
 
 15m/1h = price change
 vol = volume vs normal
