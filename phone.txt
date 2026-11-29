@@ -1,42 +1,29 @@
 CRYPTO SCAN
-Sun 2:30 AM CT
-59 flagged · 0 buy signals
+Sun 2:35 AM CT
+51 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-SOL    15m  -1.2%  1h  -1.4%
-   vol 2.3x · $44M · on CB
+⚪ THIN (low volume) (1)
+ATOM   15m  -2.1%  1h  -2.0%
+   vol 0.4x · $518K · on CB
 
-⚪ THIN (low volume) (2)
-HONEY  15m  +2.3%  1h  -7.6%
-   vol 3.0x · $276K · on CB
-SENT   15m  -2.4%  1h  -0.7%
-   vol 3.9x · $913K · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (5)
-WLFI   15m  -2.2%  1h  -4.2%
-   vol 1.7x · $8.2M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
 ZEC    15m  -1.6%  1h  -2.3%
-   vol 1.6x · $43M · on CB
-ETH    15m  -1.2%  1h  -1.5%
-   vol 1.6x · $110M · on CB
-NEAR   15m  -1.1%  1h  -1.6%
-   vol 0.8x · $7.3M · on CB
+   vol 1.7x · $43M · on CB
 HYPE   15m  -1.1%  1h  -1.6%
    vol 1.8x · $13M · on CB
 
-👀 WATCH (51)
-  ATOM PUMP ROBO VTHO ONDO ENA
-  PEPE AAVE ICNT UNI PENDLE
-  RENDER APT AVAX DOT CFG TAO
-  PONS LINK INJ WLD HBAR CRV
-  LIGHTER FIL AKT SUI AERO
-  DOGE BTC ADA FET CT ICP ALGO
-  BCH TON QNT USELESS O XRP
-  ELSA MON BNB XLM VVV FLR
-  MANTLE TIA LTC PAXG
+👀 WATCH (48)
+  RAVE PUMP AAVE O CRV PENDLE
+  RENDER ENA CFG VTHO ETH LINK
+  PEPE LIGHTER FIL INJ ELSA
+  AERO SOL ADA APT DOGE AVAX
+  FET CT NEAR WLD BTC DOT TON
+  WLFI USELESS SUI ICP ROBO
+  TAO BNB BCH HBAR AKT VVV XLM
+  QNT FLR UNI MANTLE PAXG SENT
 
 15m/1h = price change
 vol = volume vs normal
