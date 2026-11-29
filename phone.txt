@@ -1,23 +1,19 @@
 CRYPTO SCAN
-Sun 6:45 AM CT
-24 flagged · 0 buy signals
+Sun 6:50 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ELSA   15m  +3.8%  1h  -0.9%
-   vol 0.1x · $879K · on CB
-MET    15m  +2.4%  1h  +3.7%
-   vol 0.3x · $304K · on CB
-ROBO   15m  +2.4%  1h  +6.1%
-   vol 0.2x · $532K · on CB
+⚪ THIN (low volume) (1)
+PONS   15m  +2.4%  1h  +3.5%
+   vol 0.7x · $712K · on CB
 
-👀 WATCH (21)
-  PONS OP ICNT PEARL MAMO HYPE
-  USELESS ALIGN GEOD SENT ICP
-  FET AERO CT WLFI PENDLE
-  MANTLE HBAR ONDO BTC ATOM
+👀 WATCH (20)
+  ICNT PEPE PEARL ELSA SENT
+  TRUMP ROBO AKT WLFI ZEC MON
+  ATOM ONDO USELESS MANTLE ARB
+  PUMP CRV SEI FARTCOIN
 
 15m/1h = price change
 vol = volume vs normal
