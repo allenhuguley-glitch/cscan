@@ -1,19 +1,20 @@
 CRYPTO SCAN
-Sun 2:30 PM CT
-22 flagged · 0 buy signals
+Sun 2:35 PM CT
+13 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-FIGHT  15m  +3.7%  1h  -0.1%
-   vol 0.6x · $2.9M · on CB
+⚪ THIN (low volume) (2)
+FIGHT  15m  +2.7%  1h  +2.0%
+   vol 0.2x · $2.9M · on CB
+PONS   15m  +2.2%  1h  +1.2%
+   vol 1.0x · $997K · on CB
 
-👀 WATCH (21)
-  ROBO TRUMP MET PUMP O
-  FARTCOIN USELESS SEI INJ VVV
-  SHIB WLFI PONS ONDO SUI ICP
-  FET DRV BCH APT MANTLE
+👀 WATCH (11)
+  USELESS FARTCOIN VVV AERO
+  SHIB PUMP WLFI BCH MET
+  MANTLE SEI
 
 15m/1h = price change
 vol = volume vs normal
