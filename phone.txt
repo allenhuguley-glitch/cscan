@@ -1,19 +1,21 @@
 CRYPTO SCAN
-Sun 3:05 AM CT
-20 flagged · 0 buy signals
+Sun 3:10 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (2)
 CFG    15m  -2.7%  1h  -5.5%
-   vol 0.2x · $637K · on CB
+   vol 0.2x · $634K · on CB
+PONS   15m  -2.3%  1h  -2.0%
+   vol 2.8x · $637K · on CB
 
-👀 WATCH (19)
-  ROBO ELSA SENT USELESS PONS
-  UNI ENA PUMP ALGO MANTLE
-  PEARL SOL SUI OP ETH LINK
-  XRP TON BNB
+👀 WATCH (17)
+  ROBO SENT ELSA TON USELESS
+  WLFI UNI PUMP ICNT MON
+  FARTCOIN MANTLE APT PEARL
+  SUI BNB AKT
 
 15m/1h = price change
 vol = volume vs normal
