@@ -1,19 +1,26 @@
 CRYPTO SCAN
-Sun 2:05 PM CT
-12 flagged · 0 buy signals
+Sun 2:10 PM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-FIGHT  15m  +4.0%  1h  +8.6%
-   vol 0.9x · $2.8M · on CB
-ROBO   15m  +2.1%  1h  +1.4%
-   vol 0.8x · $1.5M · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -1.8%  1h  -1.9%
+   vol 2.8x · $5.8M · on CB
 
-👀 WATCH (10)
-  PONS FARTCOIN ELSA PUMP MET
-  ATOM TRUMP SENT VVV LTC
+⚪ THIN (low volume) (3)
+ROBO   15m  +4.7%  1h  +5.2%
+   vol 0.8x · $1.5M · on CB
+PONS   15m  +2.2%  1h  +0.7%
+   vol 1.6x · $979K · on CB
+FIGHT  15m  +2.1%  1h  +2.8%
+   vol 0.2x · $2.9M · on CB
+
+👀 WATCH (12)
+  USELESS SEI ELSA SENT PUMP
+  PEARL MET TRUMP VVV HYPE
+  HBAR PAXG
 
 15m/1h = price change
 vol = volume vs normal
