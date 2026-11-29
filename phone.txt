@@ -1,58 +1,34 @@
 CRYPTO SCAN
-Sun 7:35 AM CT
-66 flagged · 0 buy signals
+Sun 7:40 AM CT
+47 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (4)
-TAO    15m  +1.4%  1h  +2.0%
-   vol 3.4x · $5.1M · on CB
-XRP    15m  +1.4%  1h  +2.2%
-   vol 2.4x · $40M · on CB
-BTC    15m  +1.3%  1h  +1.6%
-   vol 2.2x · $289M · on CB
-ETH    15m  +1.1%  1h  +1.6%
-   vol 4.0x · $141M · on CB
-
-⚪ THIN (low volume) (7)
-PEARL  15m  +3.3%  1h  +2.6%
-   vol 1.4x · $525K · on CB
-MET    15m  +3.0%  1h  +3.5%
-   vol 0.7x · $355K · on CB
-USELESS 15m  +2.5%  1h  +3.8%
-   vol 1.7x · $722K · on CB
+⚪ THIN (low volume) (4)
 PEPE   15m  +2.4%  1h  +2.4%
-   vol 1.5x · $2.8M · on CB
-PONS   15m  +2.1%  1h  +4.6%
-   vol 2.6x · $743K · on CB
-INJ    15m  +2.0%  1h  +2.4%
-   vol 2.0x · $1.5M · on CB
-ELSA   15m  -3.7%  1h  -4.7%
-   vol 0.8x · $847K · on CB
+   vol 1.5x · $2.6M · on CB
+ROBO   15m  +2.3%  1h  +0.6%
+   vol 2.1x · $556K · on CB
+OP     15m  +2.3%  1h  +1.8%
+   vol 0.5x · $944K · on CB
+ELSA   15m  -2.2%  1h  -3.3%
+   vol 0.5x · $847K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
+⚪ MOVED, NO VOLUME SPIKE (2)
 WLFI   15m  +2.5%  1h  +0.1%
-   vol 0.6x · $7.7M · on CB
+   vol 0.6x · $7.8M · on CB
 NEAR   15m  +1.6%  1h  +2.3%
-   vol 1.0x · $9.3M · on CB
-SOL    15m  +1.2%  1h  +1.7%
-   vol 1.6x · $51M · on CB
-ZEC    15m  +1.0%  1h  +2.3%
-   vol 1.7x · $53M · on CB
-LTC    15m  +1.0%  1h  +1.5%
-   vol 1.1x · $6.1M · on CB
+   vol 1.0x · $9.5M · on CB
 
-👀 WATCH (50)
-  FARTCOIN LIGHTER AKT WIF VVV
-  PENDLE TIA FIL PUMP ENA UNI
-  MON TRUMP FET WLD ONDO CRV
-  QNT SUI AVAX ALGO RENDER
-  SENT DOGE OP ZRO SKY XLM ARB
-  APT ADA HBAR LINK AAVE AERO
-  DOT BNB CT SEI O RAVE ROBO
-  ATOM MNDE BCH ASTER HYPE ICP
-  MANTLE ICNT
+👀 WATCH (41)
+  PEARL USELESS ICNT TIA PUMP
+  WLD ENA UNI AKT TRUMP PONS
+  FARTCOIN VVV INJ ZRO ARB
+  PENDLE APT ADA LDO QNT LINK
+  CRV AAVE AERO DOT MET RENDER
+  XLM SEI CT O WIF ZEC ATOM
+  MNDE BCH ICP SKY RAVE TAO
 
 15m/1h = price change
 vol = volume vs normal
