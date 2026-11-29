@@ -1,21 +1,20 @@
 CRYPTO SCAN
-Sun 8:05 AM CT
-21 flagged · 0 buy signals
+Sun 8:10 AM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ICNT   15m  +2.4%  1h  -6.3%
-   vol 0.3x · $795K · on CB
-O      15m  -5.2%  1h  -4.4%
-   vol 2.9x · $1.7M · on CB
+⚪ THIN (low volume) (1)
+ICNT   15m  +2.9%  1h  -7.0%
+   vol 0.2x · $790K · on CB
 
-👀 WATCH (19)
-  ROBO ELSA MET ZRO GEOD LDO
-  RAVE TRUMP CRV OP ONDO SKY
-  VVV LINK SOL QNT TAO PENDLE
-  PEPE
+👀 WATCH (27)
+  ROBO ZRO GEOD LDO VVV ELSA
+  OP PUMP CRV ONDO O INJ QNT
+  NEAR AKT ICP TIA HBAR WLD
+  UNI AVAX ADA BNB AERO SUI
+  BCH PEPE
 
 15m/1h = price change
 vol = volume vs normal
