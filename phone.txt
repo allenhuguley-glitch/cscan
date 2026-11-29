@@ -1,24 +1,22 @@
 CRYPTO SCAN
-Sun 1:20 AM CT
-17 flagged · 0 buy signals
+Sun 1:25 AM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-O      15m  +7.4%  1h +12.1%
-   vol 1.9x · $2.5M · on CB
-ELSA   15m  -3.1%  1h  -1.1%
-   vol 0.1x · $806K · on CB
+🟡 AGAINST TREND / FADING (1)
+WLFI   15m  +2.3%  1h  +2.4%
+   vol 3.1x · $8.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +2.5%  1h  +2.6%
-   vol 0.4x · $8.6M · on CB
+⚪ THIN (low volume) (1)
+ICNT   15m  +3.8%  1h  +6.8%
+   vol 1.1x · $609K · on CB
 
-👀 WATCH (14)
-  SKY HONEY ROBO ONDO OP TIA
-  LIGHTER ICNT FET CT CRV ATOM
-  RENDER AVAX
+👀 WATCH (16)
+  SKY ONDO ROBO CFG ATOM TRUMP
+  LINK LIGHTER FET OP TIA O
+  AVAX DOGE CT AAVE
 
 15m/1h = price change
 vol = volume vs normal
