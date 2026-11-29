@@ -1,29 +1,26 @@
 CRYPTO SCAN
-Sun 12:30 PM CT
-51 flagged · 0 buy signals
+Sun 12:35 PM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-ICNT   15m  +4.7%  1h  +3.2%
-   vol 3.8x · $1.2M · on CB
-FIGHT  15m  +3.6%  1h  +4.0%
-   vol 0.7x · $2.1M · on CB
-SKY    15m  +2.9%  1h  +2.7%
-   vol 1.4x · $387K · on CB
-ROBO   15m  -8.9%  1h  +2.5%
-   vol 1.0x · $1.2M · on CB
+⚪ THIN (low volume) (3)
+FIGHT  15m  +5.0%  1h  +8.0%
+   vol 0.5x · $2.2M · on CB
+ZRO    15m  +2.1%  1h  +2.4%
+   vol 3.2x · $651K · on CB
+ROBO   15m  -9.5%  1h  +0.2%
+   vol 0.2x · $1.1M · on CB
 
-👀 WATCH (47)
-  O PENDLE DRV AKT FET ALIGN
-  MET INJ NEAR BTC ALGO SHIB
-  DOGE WLFI ETH HBAR DOT PUMP
-  AAVE QNT SOL BCH XLM AVAX
-  XRP UNI LINK ONDO BNB ZRO
-  MON LTC ENA CRV VVV ATOM TAO
-  FIL SUI ZEC ADA PEPE WIF
-  SENT SEI PAXG PENGU
+👀 WATCH (36)
+  PENDLE O QNT DRV FIL ICNT
+  INJ ALGO SHIB WLFI PUMP AAVE
+  ALIGN LIGHTER FET ONDO BNB
+  MET MANTLE BCH ENA SENT
+  USELESS CRV VVV BTC PENGU
+  ZEC DOGE SOL WIF HBAR SEI
+  SUI HYPE PAXG
 
 15m/1h = price change
 vol = volume vs normal
