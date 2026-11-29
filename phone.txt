@@ -1,29 +1,27 @@
 CRYPTO SCAN
-Sat 8:15 PM CT
-27 flagged · 0 buy signals
+Sat 8:20 PM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
+⚪ THIN (low volume) (2)
 BLUR   15m  +2.0%  1h  +0.8%
    vol 3.6x · $316K · on CB
-KAIO   15m  -8.5%  1h  -8.0%
-   vol 1.5x · $272K · on CB
-CFG    15m  -3.2%  1h  -4.0%
-   vol 0.7x · $1.2M · on CB
+CFG    15m  -3.3%  1h  -7.6%
+   vol 0.1x · $1.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-WLFI   15m  -7.0%  1h  +4.1%
-   vol 0.9x · $9.1M · on CB
-TRUMP  15m  -1.8%  1h  +0.6%
-   vol 0.4x · $5.7M · on CB
+WLFI   15m  -3.1%  1h  +4.6%
+   vol 0.3x · $9.1M · on CB
+TRUMP  15m  -1.3%  1h  +0.8%
+   vol 0.8x · $5.7M · on CB
 
-👀 WATCH (22)
-  PEARL ELSA OP SKY SENT ALIGN
-  AERO ICNT PUMP FIL FET AVNT
-  ZEC NEAR MANTLE ENA PENDLE
-  TAO ICP RENDER XLM BNB
+👀 WATCH (24)
+  ELSA HONEY O OP PONS ALGO
+  AAVE ADA XLM AVAX DOGE ENA
+  ICP PUMP LTC ZEC AERO TON
+  XRP BNB LINK SOL ETH BTC
 
 15m/1h = price change
 vol = volume vs normal
