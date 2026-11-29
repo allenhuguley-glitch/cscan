@@ -1,23 +1,23 @@
 CRYPTO SCAN
-Sun 7:45 AM CT
-23 flagged · 0 buy signals
+Sun 7:50 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-GEOD   15m  +2.1%  1h  +2.8%
-   vol 3.6x · $414K · on CB
-ICNT   15m  -7.5%  1h  -6.7%
-   vol 18.3x · $763K · on CB
-ELSA   15m  -2.2%  1h  -3.3%
-   vol 0.5x · $851K · on CB
+⚪ THIN (low volume) (2)
+ICNT   15m  -8.5%  1h  -7.9%
+   vol 0.9x · $777K · on CB
+O      15m  -4.3%  1h  -4.8%
+   vol 3.5x · $1.8M · on CB
 
-👀 WATCH (20)
-  PEARL MET FARTCOIN ROBO LDO
-  OP SKY ZRO WLFI ZEC LINK BCH
-  LIGHTER SEI CT HYPE WIF ENA
-  O TAO
+👀 WATCH (28)
+  GEOD MET ROBO LDO MON ZEC
+  FARTCOIN ZRO LINK ONDO
+  LIGHTER SENT ENA WIF ATOM
+  TAO SUI PEARL BTC OP NEAR
+  APT FIL ALGO PEPE ICP QNT
+  ASTER
 
 15m/1h = price change
 vol = volume vs normal
