@@ -1,18 +1,21 @@
 CRYPTO SCAN
-Sun 2:55 AM CT
-16 flagged · 0 buy signals
+Sun 3:00 AM CT
+14 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (3)
 ROBO   15m  +2.7%  1h  +2.1%
-   vol 0.7x · $486K · on CB
+   vol 0.7x · $484K · on CB
+O      15m  -3.3%  1h  -2.8%
+   vol 0.4x · $2.2M · on CB
+CFG    15m  -2.7%  1h  -5.5%
+   vol 0.2x · $640K · on CB
 
-👀 WATCH (15)
-  CFG PONS TON RAVE UNI ELSA
-  SOL AVAX XLM OP ETH VVV DOGE
-  PEPE MANTLE
+👀 WATCH (11)
+  ELSA PEARL PONS SENT USELESS
+  UNI WLFI OP TON FET PEPE
 
 15m/1h = price change
 vol = volume vs normal
