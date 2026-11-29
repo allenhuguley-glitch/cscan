@@ -1,19 +1,40 @@
 CRYPTO SCAN
-Sun 5:30 PM CT
-26 flagged · 0 buy signals
+Sun 5:35 PM CT
+49 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+HYPE   15m  +1.2%  1h  +1.2%
+   vol 9.3x · $29M · on CB
 
 🔴 REAL DROPS (1)
 WLFI   15m  -1.8%  1h  -2.2%
    vol 6.9x · $5.5M · on CB
 
-👀 WATCH (25)
-  SEI MON PONS TRUMP FET ALGO
-  INJ WIF RENDER HYPE WLD SOL
-  BTC TAO QNT O PENGU BNB AKT
-  TIA DOGE AVAX PAXG APT DRV
+🟡 AGAINST TREND / FADING (3)
+ZEC    15m  +1.6%  1h  +1.4%
+   vol 4.4x · $83M · on CB
+SOL    15m  +1.1%  1h  +0.7%
+   vol 6.6x · $56M · on CB
+NEAR   15m  +1.0%  1h  +0.4%
+   vol 3.5x · $11M · on CB
+
+⚪ THIN (low volume) (1)
+SEI    15m  +2.7%  1h  +2.0%
+   vol 1.6x · $1.2M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -4.1%  1h  -4.8%
+   vol 1.5x · $5.8M · on CB
+
+👀 WATCH (42)
+  PONS INJ FET MON USELESS ZRO
+  AKT AAVE PEARL BTC ICNT TAO
+  UNI AVAX ETH HBAR ARB ATOM
+  TON SUI LINK O ADA LTC XRP
+  DOGE ELSA ALGO DOT WIF
+  RENDER LIGHTER WLD PAXG QNT
+  PENGU BNB TIA APT ICP TRUMP
+  ENA
 
 15m/1h = price change
 vol = volume vs normal
