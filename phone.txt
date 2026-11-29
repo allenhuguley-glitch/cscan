@@ -1,19 +1,18 @@
 CRYPTO SCAN
-Sun 5:25 AM CT
-23 flagged · 0 buy signals
+Sun 5:30 AM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-GEOD   15m  -4.1%  1h -21.9%
-   vol 0.3x · $390K · on CB
+GEOD   15m  -2.9%  1h -22.5%
+   vol 0.0x · $390K · on CB
 
-👀 WATCH (22)
-  O PONS ELSA ROBO ICNT SENT
-  HONEY ALIGN VVV RAVE CT INJ
-  FET FIL TIA ENA QNT USELESS
-  APT DOT RENDER AVAX
+👀 WATCH (15)
+  ELSA HONEY O PONS ROBO WLFI
+  SENT ICNT PEARL ALIGN PEPE
+  CT SOL TIA AVAX
 
 15m/1h = price change
 vol = volume vs normal
