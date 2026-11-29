@@ -1,20 +1,18 @@
 CRYPTO SCAN
-Sun 3:15 AM CT
+Sun 3:20 AM CT
 16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ELSA   15m  -2.5%  1h  -2.3%
-   vol 0.9x · $801K · on CB
-PONS   15m  -2.3%  1h  -2.0%
-   vol 2.8x · $638K · on CB
+⚪ THIN (low volume) (1)
+ELSA   15m  -3.0%  1h  -3.5%
+   vol 0.5x · $795K · on CB
 
-👀 WATCH (14)
-  ICNT PEARL TON O ROBO MON
-  LIGHTER PEPE OP SKY RAVE CFG
-  PUMP APT
+👀 WATCH (15)
+  ICNT MON SENT O ROBO TON VVV
+  PEARL AAVE PEPE RAVE CFG
+  PUMP BCH LIGHTER
 
 15m/1h = price change
 vol = volume vs normal
