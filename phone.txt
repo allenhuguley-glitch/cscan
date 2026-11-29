@@ -1,24 +1,21 @@
 CRYPTO SCAN
-Sun 9:30 AM CT
-33 flagged · 0 buy signals
+Sun 9:35 AM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ICNT   15m  +9.3%  1h +12.3%
-   vol 2.0x · $941K · on CB
-ELSA   15m  +3.0%  1h  +7.4%
-   vol 1.3x · $894K · on CB
-SENT   15m  -2.4%  1h  -0.9%
-   vol 3.0x · $1.0M · on CB
+⚪ THIN (low volume) (1)
+ICNT   15m  +9.8%  1h +13.0%
+   vol 7.3x · $980K · on CB
 
-👀 WATCH (30)
-  ROBO USELESS O MET APT CT
-  LIGHTER TAO VVV HYPE RAVE
-  ZEC RENDER SEI PUMP TON ONDO
-  WLFI AVAX HBAR WLD DOT XLM
-  LINK CRV LDO UNI SOL DOGE
+👀 WATCH (35)
+  ROBO SENT USELESS VVV PEARL
+  LIGHTER APT PENDLE ELSA TAO
+  SEI RAVE RENDER ZEC MET INJ
+  OP ONDO HYPE WLFI WLD DOT
+  AERO FET TRUMP LINK CRV FIL
+  LDO AVAX UNI ENA DOGE HBAR
   XRP
 
 15m/1h = price change
