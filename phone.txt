@@ -1,18 +1,20 @@
 CRYPTO SCAN
-Sun 4:00 AM CT
-13 flagged · 0 buy signals
+Sun 4:05 AM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-HONEY  15m  -4.4%  1h  +7.0%
-   vol 0.7x · $303K · on CB
+⚪ THIN (low volume) (2)
+ROBO   15m  +2.4%  1h  +2.1%
+   vol 1.1x · $516K · on CB
+HONEY  15m  -3.6%  1h  +6.5%
+   vol 0.2x · $300K · on CB
 
-👀 WATCH (12)
-  O ELSA CT MON VVV LIGHTER
-  PEPE ROBO PENDLE OP CFG
-  PEARL
+👀 WATCH (14)
+  ELSA O ZRO SENT CT VVV ICNT
+  LIGHTER ZEC CFG PEARL CRV
+  HYPE SKY
 
 15m/1h = price change
 vol = volume vs normal
