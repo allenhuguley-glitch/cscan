@@ -1,26 +1,23 @@
 CRYPTO SCAN
-Sun 12:45 AM CT
-18 flagged · 0 buy signals
+Sun 12:50 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-O      15m  +3.8%  1h  +5.6%
-   vol 0.7x · $2.3M · on CB
 ICNT   15m  +3.6%  1h +13.8%
-   vol 0.9x · $559K · on CB
-HONEY  15m  +2.1%  1h  -0.4%
-   vol 1.3x · $291K · on CB
+   vol 0.9x · $566K · on CB
+HONEY  15m  +3.4%  1h  +2.7%
+   vol 5.3x · $287K · on CB
+VTHO   15m  -3.3%  1h  -1.3%
+   vol 0.2x · $272K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.7%  1h  -2.1%
-   vol 0.9x · $8.4M · on CB
-
-👀 WATCH (14)
-  ELSA ROBO OP PONS ZEC TIA
-  ONDO AERO ATOM CFG QNT LINK
-  ALGO KAVA
+👀 WATCH (20)
+  PONS ROBO OP ICP SENT MON
+  ONDO ARB ADA CFG LTC APT
+  DOGE ETH LINK TAO UNI SOL
+  XRP KAVA
 
 15m/1h = price change
 vol = volume vs normal
