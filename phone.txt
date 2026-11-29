@@ -1,24 +1,20 @@
 CRYPTO SCAN
-Sun 1:45 PM CT
-19 flagged · 0 buy signals
+Sun 1:50 PM CT
+17 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-ICNT   15m  +2.5%  1h  +2.2%
-   vol 0.8x · $1.2M · on CB
-O      15m  +2.2%  1h  +1.5%
-   vol 0.5x · $1.2M · on CB
+⚪ THIN (low volume) (2)
 ELSA   15m  +2.0%  1h  +2.4%
    vol 6.6x · $771K · on CB
-FIGHT  15m  -5.3%  1h  -4.2%
-   vol 1.2x · $2.6M · on CB
+FIGHT  15m  -4.2%  1h  -2.9%
+   vol 0.8x · $2.6M · on CB
 
 👀 WATCH (15)
-  PONS ROBO ALIGN ASTER ZRO
-  PEPE TIA SHIB PENGU PEARL
-  FIL LTC APT ETH SUI
+  O ALIGN ICNT PONS SHIB SEI
+  ASTER PEPE TIA VVV PENGU FIL
+  OP PEARL CRV
 
 15m/1h = price change
 vol = volume vs normal
