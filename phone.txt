@@ -1,35 +1,25 @@
 CRYPTO SCAN
-Sun 4:20 AM CT
-53 flagged · 0 buy signals
+Sun 4:25 AM CT
+45 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +1.1%  1h  +0.6%
-   vol 2.4x · $7.9M · on CB
-
-⚪ THIN (low volume) (5)
+⚪ THIN (low volume) (2)
 ICNT   15m  -3.8%  1h  -2.6%
-   vol 0.6x · $680K · on CB
-HONEY  15m  -2.7%  1h  +5.9%
-   vol 0.2x · $296K · on CB
-PONS   15m  -2.3%  1h  -3.7%
-   vol 0.9x · $639K · on CB
-O      15m  -2.2%  1h  -2.0%
-   vol 4.7x · $2.2M · on CB
-ELSA   15m  -2.2%  1h  -6.7%
-   vol 1.0x · $782K · on CB
+   vol 0.6x · $675K · on CB
+PONS   15m  -2.4%  1h  -3.8%
+   vol 1.2x · $640K · on CB
 
-👀 WATCH (47)
-  SKY SENT PUMP AAVE RAVE ROBO
-  USELESS AKT ICP HYPE VVV MON
-  ZRO DOT FET LINK UNI
-  FARTCOIN WIF APT HBAR ALGO
-  ARB TIA WLD TAO ETH SUI INJ
-  QNT AERO ADA DOGE XLM BTC CT
-  NEAR LTC FIL BCH MANTLE XRP
-  SOL PENDLE ENA OP PAXG
+👀 WATCH (43)
+  SKY FARTCOIN PUMP O ENA
+  HONEY AKT AAVE USELESS ICP
+  VVV LIGHTER SENT ZRO DOT FET
+  MANTLE INJ WIF HYPE UNI PEPE
+  ALGO ROBO ARB TIA FIL WLD
+  LINK PENDLE APT AVAX QNT
+  AERO ADA WLFI XLM NEAR ETH
+  ZEC XRP FLR PAXG
 
 15m/1h = price change
 vol = volume vs normal
