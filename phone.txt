@@ -1,25 +1,27 @@
 CRYPTO SCAN
-Mon 3:30 PM CT
-34 flagged · 0 buy signals
+Mon 3:35 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-EUL    15m  -3.8%  1h  -5.1%
-   vol 2.5x · $4.8M · on CB
+⚪ THIN (low volume) (3)
+O      15m  +3.4%  1h +10.5%
+   vol 1.7x · $1.0M · on CB
+EUL    15m  -2.4%  1h  -4.6%
+   vol 0.8x · $4.8M · on CB
+RE     15m  -2.0%  1h  +0.5%
+   vol 0.4x · $2.0M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.1%  1h  -0.2%
-   vol 0.7x · $5.8M · on CB
+FIGHT  15m  +3.1%  1h  +6.8%
+   vol 0.4x · $23M · on CB
 
-👀 WATCH (32)
-  DRV CVX O SENT RE PONS ICNT
-  ROBO LIGHTER ZEC ARB TOSHI
-  ATOM PUMP PEARL FIGHT SKY
-  NEAR FARTCOIN ASTER BCH AVNT
-  PENGU TIA ENA TAO KITE BONK
-  AERO ONDO RENDER SEI
+👀 WATCH (19)
+  PONS ICNT USELESS TOSHI GEOD
+  CVX PEARL FARTCOIN ARB ASTER
+  VVV ZEC PUMP PEPE RENDER
+  LINK MON SEI LIGHTER
 
 15m/1h = price change
 vol = volume vs normal
