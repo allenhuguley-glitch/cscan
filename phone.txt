@@ -1,28 +1,29 @@
 CRYPTO SCAN
-Sun 6:45 PM CT
-22 flagged · 0 buy signals
+Sun 6:50 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  -2.2%  1h  -9.0%
-   vol 4.0x · $5.1M · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -3.9%  1h -10.1%
+   vol 2.0x · $5.1M · on CB
 
 ⚪ THIN (low volume) (2)
 O      15m  -4.8%  1h  -8.5%
-   vol 0.5x · $888K · on CB
-ROBO   15m  -2.0%  1h  -5.7%
-   vol 2.5x · $1.7M · on CB
+   vol 0.5x · $895K · on CB
+ROBO   15m  -3.3%  1h  -7.1%
+   vol 0.8x · $1.6M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  +1.1%  1h  +1.9%
-   vol 0.5x · $96M · on CB
+FIGHT  15m  +3.8%  1h +18.1%
+   vol 0.4x · $8.0M · on CB
 
-👀 WATCH (18)
-  CFG PEARL SEI NEAR VVV PONS
-  QNT ICNT OP PENGU ELSA TAO
-  DRV WLD WIF ALGO LIGHTER APT
+👀 WATCH (17)
+  CFG PEARL PONS VVV LIGHTER
+  ENA SENT QNT DRV PUMP
+  USELESS PEPE ZEC WLD HBAR
+  ALGO BCH
 
 15m/1h = price change
 vol = volume vs normal
