@@ -1,35 +1,28 @@
 CRYPTO SCAN
-Mon 2:50 PM CT
-47 flagged · 0 buy signals
+Mon 2:55 PM CT
+42 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ZEC    15m  +1.1%  1h  +1.3%
-   vol 2.2x · $122M · on CB
-
 ⚪ THIN (low volume) (2)
-O      15m  +2.0%  1h  +0.4%
-   vol 7.5x · $908K · on CB
 PRIME  15m  -3.3%  1h  -3.4%
    vol 0.5x · $493K · on CB
+EUL    15m  -2.1%  1h  -3.6%
+   vol 0.5x · $4.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.6%  1h  -2.4%
-   vol 1.1x · $23M · on CB
-WLFI   15m  +2.2%  1h  +4.8%
-   vol 0.9x · $5.8M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +4.6%  1h  -3.6%
+   vol 0.7x · $23M · on CB
 
-👀 WATCH (42)
-  RE EUL USELESS ROBO PUMP
-  RENDER QNT INJ LIGHTER BONK
-  FET ARB MON TOSHI TIA HYPE
-  FARTCOIN UNI PEARL AVNT GEOD
-  SEI NEAR BCH ENA AAVE TAO
-  LTC AVAX SUI KITE HBAR PEPE
-  DOT DOGE ICP XLM VVV ADA XRP
-  PONS XCN
+👀 WATCH (39)
+  O RE GEOD USELESS QNT CVX
+  TOSHI LIGHTER AVNT ZEC TIA
+  SEI FIL PEARL ICNT VVV PUMP
+  ARB ROBO SKY INJ FET AAVE
+  KITE LTC WLFI CRV TAO BCH
+  UNI ETH ENA ICP PONS ONDO
+  ADA HBAR XPL XCN
 
 15m/1h = price change
 vol = volume vs normal
