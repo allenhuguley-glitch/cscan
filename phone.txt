@@ -1,22 +1,22 @@
 CRYPTO SCAN
-Mon 4:50 PM CT
-19 flagged · 0 buy signals
+Mon 4:55 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
 PRIME  15m  +2.5%  1h  +4.0%
-   vol 0.1x · $522K · on CB
+   vol 0.1x · $514K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.7%  1h  -2.0%
-   vol 0.7x · $20M · on CB
+EUL    15m  -4.1%  1h  +4.5%
+   vol 0.9x · $5.5M · on CB
 
-👀 WATCH (17)
-  DRV LIGHTER PEARL O SKY PEPE
-  EUL ROBO TRUMP ZORA HYPE QNT
-  ELSA PONS GEOD USELESS FIL
+👀 WATCH (18)
+  DRV ARB VVV ELSA O ROBO XCN
+  SKY WIF ATOM DOT ICNT LINK
+  PONS ADA ICP FARTCOIN FIGHT
 
 15m/1h = price change
 vol = volume vs normal
