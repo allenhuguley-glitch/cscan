@@ -1,6 +1,6 @@
 CRYPTO SCAN
-Mon 4:25 PM CT
-35 flagged · 0 buy signals
+Mon 4:26 PM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
@@ -8,24 +8,23 @@ Mon 4:25 PM CT
 ⚪ THIN (low volume) (2)
 DRV    15m  +2.5%  1h  +5.1%
    vol 17.3x · $1.5M · on CB
-PEARL  15m  +2.2%  1h  +2.9%
+PEARL  15m  +2.2%  1h  +2.8%
    vol 2.3x · $745K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
 ZEC    15m  +2.4%  1h  +6.2%
-   vol 1.6x · $143M · on CB
+   vol 1.6x · $142M · on CB
 WLFI   15m  +1.4%  1h  +1.8%
    vol 0.5x · $6.0M · on CB
 FIGHT  15m  +1.3%  1h  +0.1%
    vol 0.7x · $21M · on CB
 
-👀 WATCH (30)
-  BONK ICNT ARB TRUMP RE WIF
-  PUMP NEAR ASTER TOSHI BERA
-  QNT USELESS PEPE XPL O CVX
-  ZORA PRIME INJ FARTCOIN
-  LIGHTER DOT UNI ELSA JUPITER
-  ROBO SKY BNB VVV
+👀 WATCH (23)
+  BONK ICNT TRUMP WIF PUMP
+  NEAR TOSHI XPL CVX QNT
+  USELESS PRIME INJ FARTCOIN
+  STRK LIGHTER ARB ELSA
+  JUPITER ROBO PEPE BNB VVV
 
 15m/1h = price change
 vol = volume vs normal
