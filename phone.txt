@@ -1,34 +1,43 @@
 CRYPTO SCAN
-Mon 5:10 PM CT
-47 flagged · 2 buy signals
+Mon 5:15 PM CT
+57 flagged · 2 buy signals
 
 🟢 BUY SIGNALS (2)
-NEAR   15m  +1.3%  1h  +2.4%
-   vol 4.3x · $14M · on CB
-HYPE   15m  +1.3%  1h  +1.2%
-   vol 3.2x · $49M · on CB
+ZEC    15m  +1.6%  1h  +3.3%
+   vol 2.4x · $156M · on CB
+HYPE   15m  +1.4%  1h  +1.8%
+   vol 3.4x · $51M · on CB
 
 🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  -8.6%  1h  -8.0%
-   vol 2.5x · $19M · on CB
+FIGHT  15m -10.0%  1h -10.1%
+   vol 6.1x · $18M · on CB
 
-⚪ THIN (low volume) (1)
-O      15m  -3.8%  1h  -7.2%
-   vol 0.3x · $967K · on CB
+⚪ THIN (low volume) (2)
+USELESS 15m  +3.1%  1h  +3.7%
+   vol 2.7x · $2.1M · on CB
+O      15m  -2.3%  1h  -7.4%
+   vol 0.2x · $955K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-EUL    15m  -1.7%  1h  +2.2%
-   vol 0.6x · $5.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+WLFI   15m  +1.4%  1h  +0.5%
+   vol 1.6x · $6.0M · on CB
+NEAR   15m  +1.3%  1h  +2.7%
+   vol 1.1x · $14M · on CB
+VVV    15m  +1.2%  1h  +1.7%
+   vol 1.6x · $8.0M · on CB
+EUL    15m  -2.5%  1h  +1.4%
+   vol 1.5x · $5.3M · on CB
 
-👀 WATCH (42)
-  DRV USELESS TRUMP PUMP ENA
-  TON LIGHTER TIA UNI FET ROBO
-  ARB WLFI ICNT ASTER MON ZEC
-  AERO DOT AVAX FIL BCH HBAR
-  BTC ONDO INJ ICP PRIME ADA
-  SUI ZORA AAVE JUPITER AVNT
-  STRK TAO WIF FARTCOIN PEPE
-  PONS ELSA PAXG
+👀 WATCH (48)
+  PONS ARB ENA MON PUMP TIA
+  ROBO UNI ATOM STRK FIL TON
+  INJ BONK AVAX ICP PEPE
+  FARTCOIN PENGU OP ASTER DOGE
+  AERO ALGO RENDER QNT DOT ADA
+  LIGHTER TAO SOL HBAR ONDO
+  SUI WIF AVNT ETH PRIME TRUMP
+  TOSHI LTC KITE JUPITER XLM
+  BTC BCH CVX XRP
 
 15m/1h = price change
 vol = volume vs normal
