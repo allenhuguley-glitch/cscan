@@ -1,43 +1,33 @@
 CRYPTO SCAN
-Mon 5:20 PM CT
-56 flagged · 1 buy signal
+Mon 5:25 PM CT
+36 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-ZEC    15m  +2.3%  1h  +2.4%
-   vol 3.3x · $162M · on CB
+🟢 BUY SIGNALS
+  none right now
 
 🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  -7.2%  1h  -8.4%
-   vol 2.8x · $18M · on CB
+WLFI   15m  +1.1%  1h  -0.4%
+   vol 2.2x · $6.0M · on CB
 
-⚪ THIN (low volume) (2)
-PONS   15m  +2.7%  1h  +1.0%
-   vol 4.7x · $1.5M · on CB
-USELESS 15m  +2.2%  1h  +3.6%
-   vol 2.9x · $2.1M · on CB
+⚪ THIN (low volume) (1)
+PONS   15m  +2.7%  1h  +1.8%
+   vol 4.6x · $1.5M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-VVV    15m  +1.9%  1h  +1.6%
-   vol 1.1x · $8.1M · on CB
-HYPE   15m  +1.6%  1h  +1.9%
-   vol 1.9x · $52M · on CB
-NEAR   15m  +1.2%  1h  +1.8%
-   vol 1.6x · $14M · on CB
-WLFI   15m  +1.2%  1h  -0.5%
-   vol 0.4x · $5.9M · on CB
-EUL    15m  -2.5%  1h  +1.4%
-   vol 1.5x · $5.5M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+VVV    15m  +1.9%  1h  +2.6%
+   vol 0.7x · $8.1M · on CB
+ZEC    15m  +1.5%  1h  +1.7%
+   vol 1.1x · $162M · on CB
+EUL    15m  -1.1%  1h  +4.3%
+   vol 0.9x · $5.4M · on CB
 
-👀 WATCH (47)
-  MON ENA LIGHTER FARTCOIN
-  PRIME BONK TIA ELSA FET AVNT
-  UNI PUMP ARB ATOM STRK O FIL
-  CVX ASTER PEPE ADA AERO
-  RENDER TRUMP PENGU TAO OP
-  QNT ROBO AVAX HBAR DOT WIF
-  SUI DOGE ONDO TOSHI SOL LTC
-  TON PEARL CT LINK ICP BTC
-  XRP KITE
+👀 WATCH (31)
+  CVX PRIME BONK PEPE O RE
+  GEOD STRK PENGU SKY TRUMP
+  AVNT ATOM HYPE DRV WIF PEARL
+  LIGHTER CT ICP AERO FARTCOIN
+  HBAR TON FIL SPX AVAX KITE
+  ENA BNB XLM
 
 15m/1h = price change
 vol = volume vs normal
