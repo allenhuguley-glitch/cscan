@@ -1,33 +1,31 @@
 CRYPTO SCAN
-Mon 6:55 AM CT
-41 flagged · 0 buy signals
+Mon 7:00 AM CT
+46 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +1.3%  1h +30.1%
+   vol 2.3x · $20M · on CB
 
 ⚪ THIN (low volume) (5)
-EUL    15m  +6.5%  1h -17.6%
-   vol 1.8x · $3.9M · on CB
-TOSHI  15m  +3.5%  1h  +4.1%
-   vol 2.7x · $403K · on CB
-USELESS 15m  +2.1%  1h  +2.4%
-   vol 1.2x · $2.2M · on CB
-GEOD   15m  -5.3%  1h -10.1%
-   vol 0.7x · $943K · on CB
-RE     15m  -3.1%  1h  -8.3%
-   vol 0.2x · $1.5M · on CB
+EUL    15m  +4.2%  1h -12.1%
+   vol 0.5x · $3.9M · on CB
+PRIME  15m -12.8%  1h -16.2%
+   vol 2.4x · $428K · on CB
+RE     15m  -3.8%  1h -16.0%
+   vol 1.6x · $1.5M · on CB
+O      15m  -3.8%  1h  +3.4%
+   vol 1.4x · $868K · on CB
+GEOD   15m  -3.7%  1h  -9.7%
+   vol 0.2x · $943K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.7%  1h +27.0%
-   vol 0.9x · $19M · on CB
-
-👀 WATCH (35)
-  PONS ICNT VVV FET AVNT ONDO
-  ZEC SENT TRUMP ALGO CT KITE
-  SYRUP ADA SUI DOGE HBAR LINK
-  DRV ARB XRP AVAX BTC XCN
-  WLFI SOL LTC ETH ICP TON ENA
-  ZRO BNB MET PAXG
+👀 WATCH (40)
+  USELESS ENA MET ALIGN UNI CT
+  SENT ALGO NEAR PEPE KITE
+  TRUMP AAVE WIF ZRO DRV VVV
+  FET HBAR TAO ARB TIA PUMP OP
+  PONS XCN POL DOT AVNT PENGU
+  ICNT ZEC BNB BCH HYPE TOSHI
+  MANTLE ETH PAXG QNT
 
 15m/1h = price change
 vol = volume vs normal
