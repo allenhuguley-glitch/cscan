@@ -1,29 +1,39 @@
 CRYPTO SCAN
-Mon 7:40 AM CT
-48 flagged · 0 buy signals
+Mon 7:45 AM CT
+43 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
+🔴 REAL DROPS (1)
+WLFI   15m  -2.3%  1h  -3.0%
+   vol 2.3x · $5.0M · on CB
+
+⚪ THIN (low volume) (6)
 O      15m  +3.0%  1h  -0.3%
-   vol 0.4x · $938K · on CB
-EUL    15m  -7.6%  1h  +4.6%
-   vol 0.3x · $4.2M · on CB
+   vol 0.4x · $918K · on CB
+EUL    15m  -6.4%  1h  +1.1%
+   vol 0.5x · $4.1M · on CB
+PRIME  15m  -4.3%  1h -13.3%
+   vol 0.7x · $471K · on CB
+RE     15m  -3.2%  1h  -7.2%
+   vol 0.3x · $1.6M · on CB
 ROBO   15m  -3.1%  1h  -4.3%
    vol 3.9x · $1.4M · on CB
-PRIME  15m  -2.5%  1h  -6.8%
-   vol 2.3x · $470K · on CB
+ICNT   15m  -2.8%  1h  -5.6%
+   vol 1.5x · $1.0M · on CB
 
-👀 WATCH (44)
-  WLFI MON ICNT ALGO ELSA
-  USELESS SYRUP VVV ALIGN
-  LIGHTER GEOD AVAX UNI XCN
-  PONS HYPE NEAR ICP ETH TAO
-  ONDO SOL XRP ZRO AAVE BTC
-  HBAR PEARL RENDER DOGE SUI
-  ADA TOSHI FIGHT ARB LTC ENA
-  TIA PENGU OP FET BNB DOT ZEC
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.4%  1h  +3.1%
+   vol 1.6x · $21M · on CB
+
+👀 WATCH (35)
+  VVV ELSA MON GEOD INJ TOSHI
+  PEARL ALIGN ZRO AVAX PUMP
+  NEAR ARB ETH HYPE LIGHTER
+  UNI TAO BTC SOL HBAR OP DOT
+  PEPE RENDER ICP CT FET ALGO
+  TIA QNT AERO WIF ENA XLM
 
 15m/1h = price change
 vol = volume vs normal
