@@ -1,21 +1,25 @@
 CRYPTO SCAN
-Mon 3:50 AM CT
-31 flagged · 0 buy signals
+Mon 3:55 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +1.1%  1h  -0.1%
-   vol 0.5x · $5.0M · on CB
+⚪ THIN (low volume) (1)
+EUL    15m  +4.3%  1h  +3.1%
+   vol 0.7x · $3.2M · on CB
 
-👀 WATCH (30)
-  MET ICNT RE XCN O DRV EUL
-  SENT SEI USELESS GEOD KITE
-  ELSA NEAR PEPE SHIB PEARL
-  VVV DOT WIF ONDO ENA OP QNT
-  PENGU TRUMP LINK PAXG AAVE
-  XRP
+⚪ MOVED, NO VOLUME SPIKE (2)
+WLFI   15m  +2.6%  1h  +1.8%
+   vol 0.8x · $5.1M · on CB
+FIGHT  15m  +1.1%  1h +17.0%
+   vol 2.0x · $14M · on CB
+
+👀 WATCH (23)
+  KITE RE ICNT GEOD XCN DRV
+  VVV SENT ATOM SEI MON OP
+  TRUMP MET MANTLE DOGE ENA
+  ARB AVAX DOT SUI TON ELSA
 
 15m/1h = price change
 vol = volume vs normal
