@@ -1,24 +1,28 @@
 CRYPTO SCAN
-Mon 5:15 AM CT
-20 flagged · 0 buy signals
+Mon 5:20 AM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-O      15m  +5.1%  1h  +4.6%
-   vol 3.5x · $672K · on CB
-GEOD   15m  +4.5%  1h  +8.5%
-   vol 4.4x · $1.0M · on CB
-PRIME  15m  +2.7%  1h  -7.3%
-   vol 0.3x · $418K · on CB
-ICNT   15m  +2.0%  1h  +0.6%
-   vol 0.0x · $1.1M · on CB
+⚪ THIN (low volume) (3)
+O      15m  +5.7%  1h  +5.7%
+   vol 3.4x · $699K · on CB
+ICNT   15m  +3.1%  1h  +2.0%
+   vol 0.6x · $1.1M · on CB
+ROBO   15m  -2.0%  1h  -0.3%
+   vol 1.0x · $1.5M · on CB
 
-👀 WATCH (16)
-  MON RE EUL CT XCN ZRO HYPE
-  ELSA AVNT ROBO PEARL KITE
-  DRV SENT WLFI PAXG
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  +1.8%  1h  -1.9%
+   vol 1.2x · $5.2M · on CB
+
+👀 WATCH (25)
+  RE DRV EUL ELSA PRIME SENT
+  PONS LIGHTER XCN TON GEOD
+  ZRO TRUMP SYRUP MANTLE PEPE
+  USELESS FIGHT SUI TAO ZEC
+  WIF ATOM PAXG CT
 
 15m/1h = price change
 vol = volume vs normal
