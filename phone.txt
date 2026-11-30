@@ -1,28 +1,27 @@
 CRYPTO SCAN
-Mon 2:50 AM CT
-23 flagged · 0 buy signals
+Mon 2:55 AM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-RE     15m  +4.3%  1h  +4.8%
-   vol 1.6x · $435K · on CB
-EUL    15m  +3.7%  1h  +8.3%
-   vol 1.1x · $2.8M · on CB
-ICNT   15m  +3.2%  1h  +2.9%
-   vol 5.9x · $934K · on CB
-WLFI   15m  -3.0%  1h  -2.5%
-   vol 1.4x · $4.9M · on CB
+🟡 AGAINST TREND / FADING (1)
+FIGHT  15m  -1.1%  1h  -7.0%
+   vol 2.0x · $12M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.5%  1h  -6.2%
-   vol 0.8x · $11M · on CB
+⚪ THIN (low volume) (3)
+EUL    15m  +3.5%  1h  +7.3%
+   vol 1.2x · $2.9M · on CB
+ICNT   15m  +2.8%  1h  +2.2%
+   vol 2.0x · $937K · on CB
+ELSA   15m  -3.0%  1h  -4.6%
+   vol 0.2x · $670K · on CB
 
-👀 WATCH (18)
-  ELSA ROBO GEOD XCN SENT
-  TRUMP PONS MON INJ MET ZRO
-  OP CT DOGE AVAX WIF BNB ETH
+👀 WATCH (24)
+  RE O WLFI SENT XCN ROBO PONS
+  MET GEOD MON OP CRV WIF DOGE
+  INJ SEI TRUMP TIA RENDER ICP
+  SHIB ADA AVAX BNB
 
 15m/1h = price change
 vol = volume vs normal
