@@ -1,31 +1,33 @@
 CRYPTO SCAN
-Mon 7:00 AM CT
-46 flagged · 1 buy signal
+Mon 7:05 AM CT
+25 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-FIGHT  15m  +1.3%  1h +30.1%
-   vol 2.3x · $20M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (5)
-EUL    15m  +4.2%  1h -12.1%
-   vol 0.5x · $3.9M · on CB
-PRIME  15m -12.8%  1h -16.2%
-   vol 2.4x · $428K · on CB
-RE     15m  -3.8%  1h -16.0%
-   vol 1.6x · $1.5M · on CB
-O      15m  -3.8%  1h  +3.4%
-   vol 1.4x · $868K · on CB
+⚪ THIN (low volume) (6)
+EUL    15m +11.5%  1h  -1.9%
+   vol 1.1x · $4.2M · on CB
+RE     15m  +6.0%  1h -21.8%
+   vol 0.1x · $1.6M · on CB
+PRIME  15m  -9.1%  1h -10.1%
+   vol 3.2x · $426K · on CB
+O      15m  -3.7%  1h  +1.4%
+   vol 0.8x · $864K · on CB
 GEOD   15m  -3.7%  1h  -9.7%
    vol 0.2x · $943K · on CB
+TOSHI  15m  -3.3%  1h  +0.5%
+   vol 1.2x · $420K · on CB
 
-👀 WATCH (40)
-  USELESS ENA MET ALIGN UNI CT
-  SENT ALGO NEAR PEPE KITE
-  TRUMP AAVE WIF ZRO DRV VVV
-  FET HBAR TAO ARB TIA PUMP OP
-  PONS XCN POL DOT AVNT PENGU
-  ICNT ZEC BNB BCH HYPE TOSHI
-  MANTLE ETH PAXG QNT
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +3.3%  1h  +5.8%
+   vol 1.4x · $20M · on CB
+
+👀 WATCH (18)
+  ALIGN USELESS ROBO DRV MET
+  CT ZRO VVV SYRUP HYPE XCN
+  DOT AVNT ICNT SHIB TON PAXG
+  AERO
 
 15m/1h = price change
 vol = volume vs normal
