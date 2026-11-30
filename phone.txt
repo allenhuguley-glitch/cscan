@@ -1,19 +1,23 @@
 CRYPTO SCAN
-Mon 2:20 PM CT
-21 flagged · 0 buy signals
+Mon 2:25 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -1.5%  1h  -2.3%
-   vol 0.4x · $23M · on CB
+⚪ THIN (low volume) (1)
+EUL    15m  +3.8%  1h  +1.4%
+   vol 0.2x · $5.0M · on CB
 
-👀 WATCH (20)
-  PRIME MON RE VVV TRUMP SENT
-  WLFI TOSHI ASTER PEARL CT
-  ICNT HYPE GRVT DOGE PAXG XCN
-  TIA SOL SEI
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -4.3%  1h  -3.0%
+   vol 0.7x · $23M · on CB
+
+👀 WATCH (21)
+  ROBO CVX PEARL SYRUP SENT
+  PRIME RE TRUMP ICNT ZEC
+  LIGHTER WIF LTC CT XCN PUMP
+  USELESS RENDER ETH SKY PAXG
 
 15m/1h = price change
 vol = volume vs normal
