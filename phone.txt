@@ -1,35 +1,34 @@
 CRYPTO SCAN
-Mon 8:20 AM CT
-49 flagged · 0 buy signals
+Mon 8:25 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-RE     15m  -4.7%  1h  -9.5%
-   vol 0.5x · $1.5M · on CB
-PRIME  15m  -4.3%  1h  +1.6%
-   vol 1.3x · $462K · on CB
-EUL    15m  -2.7%  1h  -3.4%
-   vol 0.3x · $4.0M · on CB
+⚪ THIN (low volume) (6)
+SKY    15m  +3.7%  1h  +5.2%
+   vol 22.3x · $503K · on CB
+O      15m  +2.5%  1h  -0.7%
+   vol 0.7x · $900K · on CB
+EUL    15m  -4.5%  1h -10.6%
+   vol 3.1x · $4.1M · on CB
+RE     15m  -2.9%  1h  -8.9%
+   vol 1.1x · $1.6M · on CB
+PRIME  15m  -2.8%  1h  -2.9%
+   vol 0.2x · $468K · on CB
 SYRUP  15m  -2.6%  1h  -1.8%
-   vol 0.4x · $732K · on CB
+   vol 0.4x · $741K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m +11.9%  1h +12.2%
-   vol 1.5x · $26M · on CB
-WLFI   15m  -1.8%  1h  -5.4%
-   vol 0.6x · $5.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m +14.0%  1h +15.0%
+   vol 0.9x · $26M · on CB
 
-👀 WATCH (43)
-  CT USELESS SKY MET VVV PEARL
-  GEOD PONS SEI ZRO KITE ALIGN
-  O AVNT MON NEAR ZEC XLM CRV
-  PENGU BCH ICP ADA INJ PEPE
-  UNI TAO LTC ENA DOGE MANTLE
-  XRP ARB ETH BNB BTC ALGO
-  ATOM TRUMP AAVE AERO LINK
-  LIGHTER
+👀 WATCH (23)
+  CT ALIGN WLFI PEARL ZEC MET
+  VVV USELESS AVNT GEOD PONS
+  ATOM NEAR ARB ENA SUI TAO
+  INJ ALGO AAVE TRUMP AERO
+  LINK
 
 15m/1h = price change
 vol = volume vs normal
