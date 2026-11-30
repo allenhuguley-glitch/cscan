@@ -1,33 +1,31 @@
 CRYPTO SCAN
-Mon 11:15 AM CT
-47 flagged · 0 buy signals
+Mon 11:20 AM CT
+53 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
-
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +2.2%  1h  +2.0%
-   vol 2.8x · $5.5M · on CB
+🟢 BUY SIGNALS (1)
+ZEC    15m  +1.1%  1h  +1.1%
+   vol 2.8x · $123M · on CB
 
 ⚪ THIN (low volume) (2)
-O      15m  +3.6%  1h  -0.7%
-   vol 0.7x · $923K · on CB
-TRUMP  15m  +2.6%  1h  +5.8%
-   vol 1.2x · $2.4M · on CB
+TRUMP  15m  +5.1%  1h  +7.5%
+   vol 5.8x · $2.6M · on CB
+O      15m  +2.7%  1h  +1.9%
+   vol 0.1x · $904K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +2.2%  1h  -3.0%
-   vol 0.3x · $25M · on CB
+FIGHT  15m  -1.5%  1h  -0.1%
+   vol 0.5x · $25M · on CB
 
-👀 WATCH (43)
-  ROBO PRIME PONS EUL PEARL
-  USELESS PUMP SEI ELSA SUI RE
-  NEAR ARB VVV CRV ENA PEPE
-  PENGU ICP FET INJ WIF BERA
-  AVAX ZRO ICNT MON ADA CT QNT
-  DOT TIA XLM UNI RENDER TAO
-  DOGE SYRUP LINK AERO ETH XCN
-  XRP
+👀 WATCH (49)
+  ROBO BONK RE EUL USELESS
+  PUMP INJ NEAR ARB CRV BERA
+  ENA PEARL SUI LIGHTER SEI
+  WIF PEPE TIA ADA PENGU SENT
+  PONS AVAX XLM VVV DOGE UNI
+  ICP TAO AERO ETH ZRO HYPE
+  ICNT ONDO LINK DOT FET AAVE
+  WLFI SOL MON QNT LTC RENDER
+  ELSA XCN SYRUP
 
 15m/1h = price change
 vol = volume vs normal
