@@ -1,20 +1,20 @@
 CRYPTO SCAN
-Mon 1:20 PM CT
+Mon 1:25 PM CT
 26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +3.3%  1h +12.2%
-   vol 0.5x · $24M · on CB
+⚪ THIN (low volume) (1)
+GRVT   15m  +2.0%  1h  +4.8%
+   vol 0.2x · $420K · on CB
 
 👀 WATCH (25)
-  GRVT EUL ICNT O LIGHTER
-  USELESS TOSHI MON CT ELSA RE
-  TON KITE TAO ONDO BTC SKY
-  ALGO AAVE ADA SOL SUI TIA
-  DOT XCN
+  TRUMP ICNT RE PONS CT MON
+  SYRUP ELSA O DRV EUL AERO
+  UNI XRP XCN TAO AAVE TOSHI
+  BNB SUI SOL ONDO QNT LINK
+  BONK
 
 15m/1h = price change
 vol = volume vs normal
