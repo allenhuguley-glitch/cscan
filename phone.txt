@@ -1,27 +1,31 @@
 CRYPTO SCAN
-Mon 5:45 AM CT
-37 flagged · 0 buy signals
+Mon 5:50 AM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-RE     15m  +6.3%  1h  +3.8%
-   vol 2.1x · $1.0M · on CB
-EUL    15m  +4.3%  1h  +2.6%
-   vol 0.7x · $4.4M · on CB
-PRIME  15m  -4.2%  1h  -3.1%
-   vol 0.3x · $402K · on CB
-GEOD   15m  -3.3%  1h  -3.8%
-   vol 0.0x · $1.0M · on CB
+🟡 AGAINST TREND / FADING (1)
+FIGHT  15m  -3.0%  1h  -4.8%
+   vol 2.9x · $15M · on CB
 
-👀 WATCH (33)
-  XCN O ELSA SENT PEARL
-  USELESS PEPE INJ FIGHT DRV
-  LIGHTER FET KITE ROBO TON
-  ZEC LTC ALGO HYPE ENA TIA
-  MET UNI AVAX QNT VVV XRP ARB
-  BNB AERO BTC ONDO ICP
+⚪ THIN (low volume) (4)
+RE     15m  +8.4%  1h  +8.7%
+   vol 1.3x · $1.1M · on CB
+PRIME  15m  -2.9%  1h  -9.0%
+   vol 0.9x · $417K · on CB
+EUL    15m  -2.8%  1h  +3.1%
+   vol 0.6x · $4.3M · on CB
+GEOD   15m  -2.7%  1h  -3.6%
+   vol 0.2x · $1.0M · on CB
+
+👀 WATCH (28)
+  O ELSA XCN DRV SENT PONS
+  USELESS LIGHTER FET KITE
+  PEARL ALGO PEPE ENA INJ
+  PENGU PUMP MET VVV QNT UNI
+  AVAX SEI SPX POL ARB ICP
+  AAVE
 
 15m/1h = price change
 vol = volume vs normal
