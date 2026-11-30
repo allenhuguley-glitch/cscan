@@ -1,27 +1,26 @@
 CRYPTO SCAN
-Mon 4:55 AM CT
-26 flagged · 0 buy signals
+Mon 5:00 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-ELSA   15m  +2.4%  1h  +3.3%
-   vol 1.7x · $667K · on CB
-EUL    15m  -5.3%  1h +12.9%
-   vol 1.6x · $3.9M · on CB
+PRIME  15m  +4.5%  1h  +2.6%
+   vol 0.5x · $422K · on CB
+EUL    15m  -4.7%  1h +12.8%
+   vol 1.2x · $3.9M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +3.5%  1h  +4.6%
-   vol 1.2x · $15M · on CB
-WLFI   15m  -1.1%  1h  +0.7%
-   vol 0.7x · $5.1M · on CB
+FIGHT  15m  +1.1%  1h  +5.1%
+   vol 0.6x · $15M · on CB
+WLFI   15m  -1.7%  1h  -0.7%
+   vol 0.5x · $5.1M · on CB
 
-👀 WATCH (22)
-  PRIME GEOD ROBO AVNT O ICNT
-  RE CT ZEC WIF DOT PUMP TRUMP
-  HBAR QNT BCH SPX AVAX TON
-  TAO CRV PEPE
+👀 WATCH (17)
+  ELSA RE ROBO USELESS GEOD
+  ICP ZEC CT PUMP ARB HBAR ZRO
+  DOT LINK AVAX AERO TAO
 
 15m/1h = price change
 vol = volume vs normal
