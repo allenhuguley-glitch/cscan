@@ -1,41 +1,41 @@
 CRYPTO SCAN
-Mon 4:20 AM CT
-52 flagged · 0 buy signals
+Mon 4:25 AM CT
+53 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ZEC    15m  +1.8%  1h  +1.3%
-   vol 2.8x · $111M · on CB
-
 ⚪ THIN (low volume) (5)
 EUL    15m +12.1%  1h +12.1%
-   vol 1.6x · $3.6M · on CB
-RE     15m  +3.9%  1h  +6.7%
-   vol 2.9x · $630K · on CB
+   vol 1.6x · $3.7M · on CB
+GEOD   15m  +4.5%  1h  +6.4%
+   vol 3.3x · $1.1M · on CB
+RE     15m  +2.5%  1h  +6.7%
+   vol 1.0x · $638K · on CB
 USELESS 15m  +2.3%  1h  +1.6%
    vol 5.0x · $1.9M · on CB
 PONS   15m  +2.1%  1h  +1.2%
    vol 0.5x · $1.3M · on CB
-GEOD   15m  +2.0%  1h  -0.8%
-   vol 2.4x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +3.2%  1h  +8.4%
-   vol 1.3x · $15M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +4.2%  1h  +5.8%
+   vol 0.7x · $15M · on CB
+ZEC    15m  +1.3%  1h  +1.3%
+   vol 0.8x · $111M · on CB
+NEAR   15m  +1.1%  1h  +1.1%
+   vol 1.1x · $13M · on CB
 WLFI   15m  -2.7%  1h  +4.2%
    vol 0.8x · $5.2M · on CB
 
 👀 WATCH (44)
-  MON UNI MET TIA NEAR MANTLE
-  DOT AVAX KITE HBAR TRUMP SUI
-  ONDO ETH LINK DOGE ALGO AAVE
-  BCH PENGU FET XLM TAO CRV
-  PUMP AVNT LTC ICP BTC SOL
-  ROBO POL AERO ADA XRP PEARL
-  VVV QNT ICNT DRV CT PAXG OP
-  PEPE
+  ENA PEARL MON MET WIF PUMP
+  ARB PENGU DOT AVAX ICNT HBAR
+  TIA UNI LINK ICP AVNT ALGO
+  AAVE ADA BCH ONDO SENT
+  MANTLE TAO OP LTC CRV VVV
+  POL PEPE FET INJ AERO SUI
+  QNT XLM DOGE SOL ROBO XCN
+  KITE RENDER CT
 
 15m/1h = price change
 vol = volume vs normal
