@@ -1,27 +1,25 @@
 CRYPTO SCAN
-Mon 3:01 AM CT
-15 flagged · 0 buy signals
+Mon 3:05 AM CT
+32 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m +20.1%  1h +14.8%
+   vol 3.6x · $14M · on CB
 
 ⚪ THIN (low volume) (3)
 O      15m  +2.9%  1h  -0.3%
-   vol 0.6x · $621K · on CB
+   vol 0.6x · $625K · on CB
 GEOD   15m  +2.5%  1h  +1.6%
    vol 2.8x · $1.1M · on CB
-ELSA   15m  -2.8%  1h  -4.5%
-   vol 0.4x · $665K · on CB
+EUL    15m  -3.3%  1h  +2.5%
+   vol 1.2x · $2.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +3.0%  1h  -7.4%
-   vol 0.4x · $12M · on CB
-VVV    15m  +1.1%  1h  +0.1%
-   vol 0.4x · $5.1M · on CB
-
-👀 WATCH (10)
-  ROBO RE XCN USELESS ENA MET
-  SEI TRUMP ATOM SENT
+👀 WATCH (28)
+  ROBO ELSA SEI XCN TIA
+  USELESS ENA MET WLFI BTC ZEC
+  ETH ATOM RENDER AERO ARB XRP
+  AVAX LINK SOL LTC DOGE MON
+  SENT SUI ONDO ADA PAXG
 
 15m/1h = price change
 vol = volume vs normal
