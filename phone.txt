@@ -1,26 +1,25 @@
 CRYPTO SCAN
-Sun 10:45 PM CT
-27 flagged · 0 buy signals
+Sun 10:50 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-MON    15m  +2.8%  1h  +2.2%
-   vol 0.4x · $4.2M · on CB
+EUL    15m  +3.3%  1h +24.7%
+   vol 0.6x · $1.4M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
 HYPE   15m  +1.2%  1h  +0.3%
    vol 1.7x · $42M · on CB
-FIGHT  15m  -4.3%  1h -11.5%
-   vol 0.6x · $10M · on CB
+FIGHT  15m  -4.6%  1h -12.5%
+   vol 0.5x · $10M · on CB
 
-👀 WATCH (24)
-  ELSA PONS TRUMP SENT MET
-  ROBO VVV EUL ARB CT WLFI O
-  ZRO MANTLE BCH INJ QNT GEOD
-  NEAR AVAX PENGU PEARL FET
-  PUMP
+👀 WATCH (21)
+  ELSA TRUMP SENT ROBO LIGHTER
+  PEARL O GEOD MET AERO AAVE
+  ZRO VVV WLFI ATOM ARB MANTLE
+  PAXG ICNT ONDO PENGU
 
 15m/1h = price change
 vol = volume vs normal
