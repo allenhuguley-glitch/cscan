@@ -1,22 +1,33 @@
 CRYPTO SCAN
-Mon 5:40 PM CT
-33 flagged · 0 buy signals
+Mon 5:45 PM CT
+45 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +9.9%  1h  +0.7%
+   vol 3.9x · $20M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +8.5%  1h  -0.4%
-   vol 1.4x · $20M · on CB
+⚪ THIN (low volume) (2)
+ICNT   15m  +2.1%  1h  +2.2%
+   vol 0.0x · $617K · on CB
+FARTCOIN 15m  +2.1%  1h  +3.3%
+   vol 5.2x · $639K · on CB
 
-👀 WATCH (32)
-  ICNT O PEARL EUL BONK INJ
-  LIGHTER PRIME PEPE PUMP NEAR
-  PONS ZEC QNT ONDO ROBO
-  USELESS CVX ELSA SOL UNI
-  RENDER AAVE TOSHI WIF VVV
-  FARTCOIN DOGE SUI AVAX FIL
-  XPL
+⚪ MOVED, NO VOLUME SPIKE (3)
+NEAR   15m  +1.3%  1h  +3.0%
+   vol 0.7x · $14M · on CB
+VVV    15m  +1.1%  1h  +4.7%
+   vol 1.2x · $8.4M · on CB
+EUL    15m  -2.2%  1h  -4.3%
+   vol 0.5x · $5.3M · on CB
+
+👀 WATCH (39)
+  O PONS ARB ELSA GEOD PUMP
+  INJ PEPE QNT MON WLFI CT XPL
+  AAVE LIGHTER TON ATOM PENGU
+  RENDER SKY KITE TIA ONDO ADA
+  ENA DOGE TAO FIL FET PRIME
+  SUI ASTER WLD HBAR ZEC
+  USELESS AVNT WIF XCN
 
 15m/1h = price change
 vol = volume vs normal
