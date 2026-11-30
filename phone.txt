@@ -1,34 +1,32 @@
 CRYPTO SCAN
-Mon 6:15 AM CT
-39 flagged · 1 buy signal
+Mon 6:20 AM CT
+24 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-FIGHT  15m +17.6%  1h +14.7%
-   vol 2.7x · $18M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (7)
-RE     15m  +7.5%  1h +30.4%
-   vol 1.0x · $1.5M · on CB
-O      15m  +4.9%  1h  +8.4%
-   vol 0.9x · $833K · on CB
+⚪ THIN (low volume) (6)
+RE     15m  +2.8%  1h +36.6%
+   vol 2.8x · $1.7M · on CB
 ELSA   15m  +2.4%  1h  -0.2%
-   vol 0.5x · $629K · on CB
-XCN    15m  +2.1%  1h  +3.4%
-   vol 6.3x · $1.0M · on CB
-PRIME  15m  -9.0%  1h -14.8%
-   vol 1.2x · $392K · on CB
-GEOD   15m  -4.1%  1h  -8.5%
-   vol 0.4x · $981K · on CB
+   vol 0.5x · $626K · on CB
+PRIME  15m  -7.4%  1h -15.5%
+   vol 0.5x · $418K · on CB
+XCN    15m  -4.0%  1h  +0.2%
+   vol 0.2x · $1.0M · on CB
 EUL    15m  -3.6%  1h  -7.8%
-   vol 0.5x · $4.1M · on CB
+   vol 0.5x · $3.9M · on CB
+O      15m  -3.2%  1h  +0.8%
+   vol 1.9x · $792K · on CB
 
-👀 WATCH (31)
-  SENT PEARL MET WLFI ZRO
-  LIGHTER DRV USELESS KITE VVV
-  CRV BCH PONS NEAR TRUMP QNT
-  SPX LINK RENDER PAXG POL
-  AVAX ETH LTC AERO ARB BTC
-  XRP ADA DOGE ROBO
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -3.1%  1h +14.5%
+   vol 0.9x · $18M · on CB
+
+👀 WATCH (17)
+  ROBO WLFI PONS MET SENT
+  USELESS PEARL DRV ZRO CRV
+  QNT UNI NEAR OP AVAX ARB TIA
 
 15m/1h = price change
 vol = volume vs normal
