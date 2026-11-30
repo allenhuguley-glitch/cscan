@@ -1,28 +1,30 @@
 CRYPTO SCAN
-Sun 10:00 PM CT
-19 flagged · 0 buy signals
+Sun 10:05 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-EUL    15m +13.9%  1h +12.8%
-   vol 3.7x · $1.1M · on CB
-O      15m  -3.5%  1h  -7.1%
-   vol 4.5x · $795K · on CB
-ELSA   15m  -2.2%  1h  +1.6%
-   vol 5.1x · $657K · on CB
+⚪ THIN (low volume) (4)
+EUL    15m +17.3%  1h +20.1%
+   vol 1.8x · $1.2M · on CB
+GEOD   15m  +3.1%  1h  +3.0%
+   vol 6.3x · $816K · on CB
+ELSA   15m  -3.9%  1h  -0.5%
+   vol 1.4x · $644K · on CB
+O      15m  -2.8%  1h  -5.9%
+   vol 1.2x · $807K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -2.0%  1h  +1.5%
-   vol 1.0x · $11M · on CB
+FIGHT  15m  -5.4%  1h  +3.0%
+   vol 1.4x · $11M · on CB
 WLFI   15m  -1.7%  1h  -0.2%
-   vol 1.2x · $5.1M · on CB
+   vol 1.2x · $5.2M · on CB
 
 👀 WATCH (14)
-  ROBO GEOD DRV SENT CRV PONS
-  ONDO PEARL FET WLD VVV TON
-  SEI SHIB
+  ROBO ICNT SENT DRV MON TRUMP
+  PEARL ONDO ZRO ALGO CRV SEI
+  HBAR SHIB
 
 15m/1h = price change
 vol = volume vs normal
