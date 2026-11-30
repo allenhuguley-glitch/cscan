@@ -1,27 +1,29 @@
 CRYPTO SCAN
-Mon 12:25 PM CT
-25 flagged · 0 buy signals
+Mon 12:30 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (3)
+BEAM   15m  +2.3%  1h  +1.1%
+   vol 0.4x · $410K · on CB
 EUL    15m  +2.0%  1h  -2.0%
    vol 0.8x · $4.5M · on CB
+PRIME  15m  -2.9%  1h  -2.1%
+   vol 15.0x · $510K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-WLFI   15m  +1.2%  1h  +3.1%
-   vol 1.2x · $5.7M · on CB
-VVV    15m  +1.1%  1h  +0.1%
-   vol 1.6x · $6.2M · on CB
-FIGHT  15m  -7.4%  1h  -8.1%
-   vol 1.0x · $22M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  +2.5%  1h  -8.4%
+   vol 0.9x · $24M · on CB
+WLFI   15m  +2.3%  1h  +4.4%
+   vol 1.0x · $5.7M · on CB
 
-👀 WATCH (21)
-  RE O HBAR ZORA TON OP UNI
-  PEPE LTC TAO ARB PONS AERO
-  NEAR LIGHTER HYPE INJ AVAX
-  XPL ONDO BNB
+👀 WATCH (19)
+  PEPE VVV PONS TRUMP ELSA MON
+  SYRUP ARB DOT HBAR LTC AERO
+  LIGHTER NEAR ZEC TIA BCH XPL
+  HYPE
 
 15m/1h = price change
 vol = volume vs normal
