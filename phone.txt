@@ -1,29 +1,33 @@
 CRYPTO SCAN
-Mon 9:40 AM CT
-31 flagged · 1 buy signal
+Mon 9:45 AM CT
+35 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-FIGHT  15m  +4.1%  1h +11.3%
-   vol 2.1x · $26M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (1)
-ELSA   15m  +2.9%  1h  +6.1%
-   vol 1.9x · $569K · on CB
+⚪ THIN (low volume) (3)
+PRIME  15m  +3.1%  1h  +3.4%
+   vol 0.3x · $512K · on CB
+EUL    15m  -4.8%  1h  +4.7%
+   vol 1.8x · $4.5M · on CB
+O      15m  -2.7%  1h  -0.4%
+   vol 0.4x · $862K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-ZEC    15m  +1.0%  1h  -0.2%
-   vol 0.6x · $119M · on CB
-VVV    15m  -1.6%  1h  -4.8%
-   vol 2.0x · $5.3M · on CB
-WLFI   15m  -1.4%  1h  -2.4%
-   vol 0.8x · $5.2M · on CB
+FIGHT  15m  +4.7%  1h  +8.0%
+   vol 0.3x · $26M · on CB
+ZEC    15m  +1.8%  1h  +0.3%
+   vol 0.8x · $120M · on CB
+WLFI   15m  -1.1%  1h  -0.1%
+   vol 0.6x · $5.2M · on CB
 
-👀 WATCH (26)
-  ICNT RE CRV DRV KITE ARB
-  AAVE EUL XPL TIA QNT WLD
-  PUMP ZRO AVNT SEI TON PEARL
-  CT SYRUP FET GEOD O OP ONDO
-  LTC
+👀 WATCH (29)
+  GRVT RE SKY ICNT DRV PEPE
+  ZRO KITE CT ELSA ATOM HYPE
+  TIA WLD NEAR RENDER TRUMP
+  FET ONDO INJ ADA SYRUP TOSHI
+  TAO LIGHTER CRV SEI AAVE
+  PEARL
 
 15m/1h = price change
 vol = volume vs normal
