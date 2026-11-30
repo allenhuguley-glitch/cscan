@@ -1,29 +1,23 @@
 CRYPTO SCAN
-Mon 2:00 PM CT
-22 flagged · 0 buy signals
+Mon 2:05 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +1.5%  1h  +0.9%
-   vol 2.0x · $5.7M · on CB
-
-⚪ THIN (low volume) (2)
-GRVT   15m  +2.3%  1h  +3.6%
-   vol 0.5x · $434K · on CB
+⚪ THIN (low volume) (1)
 EUL    15m  -3.7%  1h  -4.3%
-   vol 0.3x · $4.9M · on CB
+   vol 0.3x · $4.8M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.1%  1h  -0.4%
-   vol 0.4x · $24M · on CB
+WLFI   15m  +1.3%  1h  +2.0%
+   vol 0.3x · $5.7M · on CB
 
-👀 WATCH (18)
-  O LIGHTER PEARL BERA
-  FARTCOIN SENT DRV CT PONS
-  ALGO KITE ROBO ENA ONDO MON
-  OP RENDER XLM
+👀 WATCH (19)
+  PONS ELSA GRVT TAO VVV ICNT
+  RE LIGHTER FET LINK FARTCOIN
+  ALGO SEI QNT AAVE BNB ETH
+  PUMP TON
 
 15m/1h = price change
 vol = volume vs normal
