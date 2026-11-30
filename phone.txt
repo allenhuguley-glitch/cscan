@@ -1,33 +1,27 @@
 CRYPTO SCAN
-Mon 7:05 AM CT
-25 flagged · 0 buy signals
+Mon 7:10 AM CT
+34 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +7.9%  1h +16.2%
+   vol 2.1x · $21M · on CB
 
-⚪ THIN (low volume) (6)
+⚪ THIN (low volume) (4)
 EUL    15m +11.5%  1h  -1.9%
-   vol 1.1x · $4.2M · on CB
-RE     15m  +6.0%  1h -21.8%
-   vol 0.1x · $1.6M · on CB
-PRIME  15m  -9.1%  1h -10.1%
-   vol 3.2x · $426K · on CB
-O      15m  -3.7%  1h  +1.4%
-   vol 0.8x · $864K · on CB
-GEOD   15m  -3.7%  1h  -9.7%
-   vol 0.2x · $943K · on CB
-TOSHI  15m  -3.3%  1h  +0.5%
-   vol 1.2x · $420K · on CB
+   vol 1.1x · $4.3M · on CB
+O      15m  -5.7%  1h  -1.1%
+   vol 0.9x · $861K · on CB
+TOSHI  15m  -3.2%  1h  +1.5%
+   vol 0.4x · $427K · on CB
+PRIME  15m  -2.8%  1h  -7.3%
+   vol 1.8x · $470K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +3.3%  1h  +5.8%
-   vol 1.4x · $20M · on CB
-
-👀 WATCH (18)
-  ALIGN USELESS ROBO DRV MET
-  CT ZRO VVV SYRUP HYPE XCN
-  DOT AVNT ICNT SHIB TON PAXG
-  AERO
+👀 WATCH (29)
+  ALIGN AVNT PONS FET ELSA MET
+  CT XCN TRUMP RE ADA LIGHTER
+  INJ ONDO HYPE ARB GEOD ROBO
+  SEI KITE ZEC QNT ICNT SYRUP
+  TON DOT PAXG AERO SHIB
 
 15m/1h = price change
 vol = volume vs normal
