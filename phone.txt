@@ -1,27 +1,24 @@
 CRYPTO SCAN
-Mon 3:10 AM CT
-37 flagged · 0 buy signals
+Mon 3:15 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-GEOD   15m  +3.4%  1h  +3.5%
-   vol 1.7x · $1.1M · on CB
+GEOD   15m  +2.6%  1h  +7.3%
+   vol 5.4x · $1.2M · on CB
 ELSA   15m  -2.1%  1h  -7.8%
-   vol 1.0x · $657K · on CB
+   vol 1.0x · $663K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m +13.6%  1h +17.4%
-   vol 0.9x · $13M · on CB
+FIGHT  15m +12.8%  1h +13.5%
+   vol 0.7x · $13M · on CB
 
-👀 WATCH (34)
-  ICNT PONS WLFI CT TRUMP RE
-  SEI MET TIA DRV ICP BTC FET
-  NEAR SPX RENDER AERO ARB BNB
-  AAVE XLM XRP AVAX SIGN ETH
-  ALGO XCN DOGE MON SENT TON
-  SUI ONDO PEPE
+👀 WATCH (18)
+  PONS ICNT ROBO KITE INJ EUL
+  TRUMP NEAR SEI RE BCH MET
+  DRV ZEC XRP SHIB HYPE SENT
 
 15m/1h = price change
 vol = volume vs normal
