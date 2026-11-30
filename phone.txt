@@ -1,30 +1,28 @@
 CRYPTO SCAN
-Sun 9:55 PM CT
-33 flagged · 0 buy signals
+Sun 10:00 PM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-VVV    15m  -1.0%  1h  -0.3%
-   vol 7.3x · $5.1M · on CB
-
-⚪ THIN (low volume) (1)
-EUL    15m  +3.0%  1h  +1.2%
-   vol 0.2x · $967K · on CB
+⚪ THIN (low volume) (3)
+EUL    15m +13.9%  1h +12.8%
+   vol 3.7x · $1.1M · on CB
+O      15m  -3.5%  1h  -7.1%
+   vol 4.5x · $795K · on CB
+ELSA   15m  -2.2%  1h  +1.6%
+   vol 5.1x · $657K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.4%  1h +10.4%
-   vol 1.1x · $12M · on CB
-WLFI   15m  -1.7%  1h  -2.4%
-   vol 1.3x · $5.1M · on CB
+FIGHT  15m  -2.0%  1h  +1.5%
+   vol 1.0x · $11M · on CB
+WLFI   15m  -1.7%  1h  -0.2%
+   vol 1.2x · $5.1M · on CB
 
-👀 WATCH (29)
-  MON ROBO ICNT CRV HYPE MET
-  PEARL SENT GEOD ETH NEAR DRV
-  DOGE AAVE BNB ICP SHIB AVAX
-  FIL AKT PUMP UNI ELSA PENGU
-  USELESS INJ DOT RENDER ARB
+👀 WATCH (14)
+  ROBO GEOD DRV SENT CRV PONS
+  ONDO PEARL FET WLD VVV TON
+  SEI SHIB
 
 15m/1h = price change
 vol = volume vs normal
