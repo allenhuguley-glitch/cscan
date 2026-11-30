@@ -1,25 +1,32 @@
 CRYPTO SCAN
-Sun 6:25 PM CT
-20 flagged · 1 buy signal
+Sun 6:30 PM CT
+34 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-FIGHT  15m  +6.9%  1h  +4.8%
-   vol 2.5x · $7.5M · on CB
+🟢 BUY SIGNALS
+  none right now
+
+🔴 REAL DROPS (1)
+WLFI   15m  -1.6%  1h  -8.3%
+   vol 3.2x · $5.3M · on CB
 
 ⚪ THIN (low volume) (2)
-O      15m  -5.7%  1h  -4.6%
-   vol 0.6x · $969K · on CB
-CFG    15m  -3.7%  1h  +0.5%
-   vol 1.9x · $564K · on CB
+O      15m  -5.0%  1h  -4.4%
+   vol 0.6x · $965K · on CB
+CFG    15m  -3.4%  1h  -1.0%
+   vol 1.2x · $562K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.3%  1h  -8.2%
-   vol 0.7x · $5.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m +13.2%  1h +10.8%
+   vol 1.0x · $7.8M · on CB
+NEAR   15m  -1.0%  1h  +1.4%
+   vol 0.9x · $12M · on CB
 
-👀 WATCH (16)
-  SENT ELSA NEAR HYPE MET PUMP
-  MON LIGHTER ROBO UNI WLD
-  PONS RENDER ATOM TIA PAXG
+👀 WATCH (29)
+  TRUMP MON LIGHTER SENT SEI
+  USELESS HYPE VVV MET CT ZEC
+  ALGO PUMP DRV ELSA FIL ZRO
+  ONDO TAO ROBO BCH UNI AVAX
+  TON RENDER BTC ATOM TIA PAXG
 
 15m/1h = price change
 vol = volume vs normal
