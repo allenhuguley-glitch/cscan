@@ -1,35 +1,34 @@
 CRYPTO SCAN
-Mon 8:00 AM CT
-50 flagged · 0 buy signals
+Mon 8:05 AM CT
+42 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-ZEC    15m  -1.7%  1h  -1.9%
-   vol 2.7x · $105M · on CB
+🟡 AGAINST TREND / FADING (1)
+ZEC    15m  -1.1%  1h  -2.0%
+   vol 3.2x · $106M · on CB
 
-⚪ THIN (low volume) (2)
-O      15m  -5.4%  1h  -3.1%
-   vol 0.6x · $862K · on CB
-PRIME  15m  -3.2%  1h  -4.5%
-   vol 0.2x · $462K · on CB
+⚪ THIN (low volume) (3)
+EUL    15m  +6.1%  1h  -5.0%
+   vol 0.3x · $4.4M · on CB
+PRIME  15m  -4.3%  1h  +1.6%
+   vol 1.3x · $459K · on CB
+O      15m  -2.2%  1h  -2.6%
+   vol 0.4x · $877K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +1.6%  1h  +3.4%
-   vol 0.6x · $22M · on CB
-WLFI   15m  -1.2%  1h  -4.4%
-   vol 1.5x · $5.1M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +1.1%  1h  +5.9%
+   vol 0.7x · $22M · on CB
 
-👀 WATCH (45)
-  USELESS SKY ICNT EUL AVNT
-  FET VVV RE ALIGN ROBO XCN
-  PEPE AAVE DRV PUMP ELSA KITE
-  ENA HYPE MET NEAR SENT CT
-  AERO SUI ETH TON UNI ONDO
-  PENGU XLM INJ SOL ALGO TAO
-  XRP SEI AVAX LINK ADA DOGE
-  BTC ZRO BNB MANTLE
+👀 WATCH (37)
+  SKY DRV FET ENA USELESS KITE
+  LIGHTER AVNT ROBO AERO XCN
+  PEPE SENT AAVE TIA PUMP ELSA
+  ALIGN ETH ONDO NEAR PONS XLM
+  CT TON PENGU ALGO HYPE TRUMP
+  PAXG SOL WIF ATOM LTC ZRO
+  ARB SYRUP
 
 15m/1h = price change
 vol = volume vs normal
