@@ -1,32 +1,29 @@
 CRYPTO SCAN
-Sun 8:50 PM CT
-41 flagged · 0 buy signals
+Sun 8:55 PM CT
+35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-EUL    15m  -2.4%  1h  -1.9%
-   vol 0.4x · $842K · on CB
+EUL    15m  -3.4%  1h  -6.5%
+   vol 0.7x · $848K · on CB
 ELSA   15m  -2.2%  1h  +0.1%
-   vol 0.4x · $631K · on CB
+   vol 0.4x · $630K · on CB
 O      15m  -2.1%  1h  +0.1%
-   vol 2.5x · $861K · on CB
+   vol 2.5x · $853K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -2.1%  1h  +2.2%
-   vol 0.8x · $10.0M · on CB
-WLFI   15m  -1.8%  1h  -0.6%
-   vol 0.3x · $5.3M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.1%  1h  +7.3%
+   vol 0.3x · $10M · on CB
 
-👀 WATCH (36)
-  GEOD MET ATOM ROBO ZRO AAVE
-  USELESS AKT FET TRUMP WIF
-  CRV WLD OP UNI PEPE BCH SENT
-  INJ ARB RENDER TON SPX SEI
-  ICP HBAR NEAR ICNT SHIB FIL
-  PENGU ONDO PEARL ALGO SOL
-  VVV
+👀 WATCH (31)
+  MET AKT ATOM PONS USELESS
+  ARB WLFI TRUMP PEPE FET AAVE
+  CT SENT SEI CRV PUMP ICP UNI
+  GEOD OP BCH SHIB FIL ROBO
+  XLM WIF ALGO VVV DRV PENGU
+  ENA
 
 15m/1h = price change
 vol = volume vs normal
