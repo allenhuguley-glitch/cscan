@@ -1,31 +1,23 @@
 CRYPTO SCAN
-Mon 12:50 PM CT
-24 flagged · 0 buy signals
+Mon 12:55 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-LIGHTER 15m  +5.3%  1h  +5.6%
-   vol 49.0x · $1.8M · on CB
-EUL    15m  +3.9%  1h  +0.1%
-   vol 2.2x · $4.6M · on CB
-RE     15m  +2.9%  1h  +1.7%
-   vol 1.3x · $1.9M · on CB
-O      15m  +2.3%  1h  +2.6%
-   vol 2.2x · $889K · on CB
+⚪ THIN (low volume) (1)
+EUL    15m  +6.1%  1h  +7.2%
+   vol 2.8x · $4.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-LTC    15m  +1.2%  1h  +0.6%
-   vol 1.0x · $8.9M · on CB
-FIGHT  15m  -3.0%  1h  -9.3%
-   vol 0.4x · $24M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +2.6%  1h  -6.5%
+   vol 0.3x · $25M · on CB
 
-👀 WATCH (18)
-  USELESS WLFI ZEC ICNT SENT
-  SKY XPL PRIME NEAR ENA SEI
-  HYPE WLD XLM WIF AVAX DOT
-  BNB
+👀 WATCH (19)
+  LIGHTER O ICNT USELESS WLFI
+  PUMP PRIME ZEC XPL ASTER
+  TOSHI BONK UNI LINK XRP SEI
+  DOT ATOM ALGO
 
 15m/1h = price change
 vol = volume vs normal
