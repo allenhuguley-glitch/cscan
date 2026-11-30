@@ -1,43 +1,43 @@
 CRYPTO SCAN
-Mon 5:15 PM CT
-57 flagged · 2 buy signals
+Mon 5:20 PM CT
+56 flagged · 1 buy signal
 
-🟢 BUY SIGNALS (2)
-ZEC    15m  +1.6%  1h  +3.3%
-   vol 2.4x · $156M · on CB
-HYPE   15m  +1.4%  1h  +1.8%
-   vol 3.4x · $51M · on CB
+🟢 BUY SIGNALS (1)
+ZEC    15m  +2.3%  1h  +2.4%
+   vol 3.3x · $162M · on CB
 
 🟡 AGAINST TREND / FADING (1)
-FIGHT  15m -10.0%  1h -10.1%
-   vol 6.1x · $18M · on CB
+FIGHT  15m  -7.2%  1h  -8.4%
+   vol 2.8x · $18M · on CB
 
 ⚪ THIN (low volume) (2)
-USELESS 15m  +3.1%  1h  +3.7%
-   vol 2.7x · $2.1M · on CB
-O      15m  -2.3%  1h  -7.4%
-   vol 0.2x · $955K · on CB
+PONS   15m  +2.7%  1h  +1.0%
+   vol 4.7x · $1.5M · on CB
+USELESS 15m  +2.2%  1h  +3.6%
+   vol 2.9x · $2.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-WLFI   15m  +1.4%  1h  +0.5%
-   vol 1.6x · $6.0M · on CB
-NEAR   15m  +1.3%  1h  +2.7%
-   vol 1.1x · $14M · on CB
-VVV    15m  +1.2%  1h  +1.7%
-   vol 1.6x · $8.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (5)
+VVV    15m  +1.9%  1h  +1.6%
+   vol 1.1x · $8.1M · on CB
+HYPE   15m  +1.6%  1h  +1.9%
+   vol 1.9x · $52M · on CB
+NEAR   15m  +1.2%  1h  +1.8%
+   vol 1.6x · $14M · on CB
+WLFI   15m  +1.2%  1h  -0.5%
+   vol 0.4x · $5.9M · on CB
 EUL    15m  -2.5%  1h  +1.4%
-   vol 1.5x · $5.3M · on CB
+   vol 1.5x · $5.5M · on CB
 
-👀 WATCH (48)
-  PONS ARB ENA MON PUMP TIA
-  ROBO UNI ATOM STRK FIL TON
-  INJ BONK AVAX ICP PEPE
-  FARTCOIN PENGU OP ASTER DOGE
-  AERO ALGO RENDER QNT DOT ADA
-  LIGHTER TAO SOL HBAR ONDO
-  SUI WIF AVNT ETH PRIME TRUMP
-  TOSHI LTC KITE JUPITER XLM
-  BTC BCH CVX XRP
+👀 WATCH (47)
+  MON ENA LIGHTER FARTCOIN
+  PRIME BONK TIA ELSA FET AVNT
+  UNI PUMP ARB ATOM STRK O FIL
+  CVX ASTER PEPE ADA AERO
+  RENDER TRUMP PENGU TAO OP
+  QNT ROBO AVAX HBAR DOT WIF
+  SUI DOGE ONDO TOSHI SOL LTC
+  TON PEARL CT LINK ICP BTC
+  XRP KITE
 
 15m/1h = price change
 vol = volume vs normal
