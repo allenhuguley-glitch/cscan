@@ -1,23 +1,24 @@
 CRYPTO SCAN
-Tue 4:55 AM CT
-19 flagged · 0 buy signals
+Tue 5:00 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-EUL    15m  +5.1%  1h  +6.1%
-   vol 0.8x · $4.2M · on CB
+EUL    15m  +6.4%  1h  +7.2%
+   vol 0.3x · $4.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.9%  1h  -1.2%
-   vol 0.4x · $8.0M · on CB
+FIGHT  15m  -1.7%  1h  -1.7%
+   vol 0.2x · $8.2M · on CB
 
-👀 WATCH (17)
-  PONS O ICNT TRUMP HONEY
-  USELESS BERA HYPE BCH AERO
-  XLM HBAR MON ENA XRP DOGE
-  STRK
+👀 WATCH (21)
+  O ICNT HONEY USELESS XCN
+  PEARL BERA TRUMP PEPE
+  JUPITER ARB WLD AAVE SOL
+  STRK HBAR UNI ETH AVAX XLM
+  BTC
 
 15m/1h = price change
 vol = volume vs normal
