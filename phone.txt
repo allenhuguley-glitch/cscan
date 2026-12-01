@@ -1,27 +1,25 @@
 CRYPTO SCAN
-Tue 9:55 AM CT
-54 flagged · 1 buy signal
+Tue 10:00 AM CT
+28 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-TRUMP  15m  +5.5%  1h +15.3%
-   vol 2.9x · $8.8M · on CB
+TRUMP  15m  +4.4%  1h +17.5%
+   vol 2.1x · $9.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-WLFI   15m  +1.2%  1h  +8.2%
-   vol 0.8x · $5.4M · on CB
-VVV    15m  +1.0%  1h  -2.2%
-   vol 0.3x · $12M · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  -5.7%  1h  +0.0%
+   vol 1.1x · $1.3M · on CB
 
-👀 WATCH (51)
-  HONEY PEARL STRK PONS EUL
-  ELSA ICNT ZRO JUPITER SYRUP
-  SPX NEAR SKY ENA INJ SENT
-  UNI TAO FARTCOIN PUMP ONDO
-  ADA SUI HBAR PENGU ALGO CHIP
-  LTC AVAX WLD ICP DASH BCH
-  XLM FIL SOL TIA LINK RENDER
-  QNT AERO BERA HYPE ZEC CRV
-  XPL XRP CT LIGHTER BNB PAXG
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  -2.3%  1h  +8.7%
+   vol 1.0x · $5.5M · on CB
+
+👀 WATCH (25)
+  SYRUP STRK PUMP JUPITER
+  FIGHT ELSA CT PEARL ZRO XPL
+  ICP DASH ENA CRV QNT WLD
+  NEAR BERA RENDER AERO INJ
+  APT ARB PAXG SENT
 
 15m/1h = price change
 vol = volume vs normal
