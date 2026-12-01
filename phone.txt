@@ -1,24 +1,23 @@
 CRYPTO SCAN
-Tue 1:55 PM CT
-19 flagged · 0 buy signals
+Tue 2:00 PM CT
+15 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m +10.7%  1h +10.4%
+   vol 2.2x · $11M · on CB
 
 ⚪ THIN (low volume) (1)
-HONEY  15m  +3.2%  1h  +6.2%
-   vol 0.1x · $1.7M · on CB
+HONEY  15m  -3.1%  1h  -2.1%
+   vol 1.4x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.6%  1h  +8.7%
-   vol 0.9x · $9.9M · on CB
-WLFI   15m  -1.8%  1h  +0.8%
-   vol 1.1x · $5.6M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+WLFI   15m  -1.6%  1h  +0.6%
+   vol 0.9x · $5.5M · on CB
 
-👀 WATCH (16)
-  HBAR ELSA ZEC JUPITER BERA
-  VVV SYRUP ATOM DOGE HYPE
-  GRASS PUMP TAO ASTER XCN XLM
+👀 WATCH (12)
+  DRV ELSA VVV MON ICP USELESS
+  GRASS LTC JUPITER DOGE
+  RENDER PAXG
 
 15m/1h = price change
 vol = volume vs normal
