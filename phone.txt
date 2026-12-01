@@ -1,29 +1,25 @@
 CRYPTO SCAN
-Mon 11:00 PM CT
-24 flagged · 0 buy signals
+Mon 11:05 PM CT
+13 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-EUL    15m  +4.1%  1h +17.2%
-   vol 1.0x · $4.6M · on CB
+⚪ THIN (low volume) (2)
+BERA   15m  +2.5%  1h  +4.1%
+   vol 1.5x · $560K · on CB
 ICNT   15m  -4.8%  1h  -2.8%
    vol 4.1x · $714K · on CB
-HONEY  15m  -2.1%  1h  -2.2%
-   vol 0.2x · $1.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-WLFI   15m  -1.1%  1h  -5.1%
-   vol 0.7x · $5.4M · on CB
+FIGHT  15m  +1.7%  1h  -2.9%
+   vol 1.0x · $11M · on CB
 VVV    15m  -1.0%  1h  +1.2%
-   vol 0.1x · $12M · on CB
+   vol 0.1x · $13M · on CB
 
-👀 WATCH (19)
-  BERA USELESS MON LIGHTER SKY
-  FARTCOIN RE WIF INJ ENA AERO
-  PEPE FIGHT PEARL GEOD SOL O
-  DRV ONDO
+👀 WATCH (9)
+  WLFI FARTCOIN HONEY WIF SKY
+  JUPITER O KITE QNT
 
 15m/1h = price change
 vol = volume vs normal
