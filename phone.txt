@@ -1,29 +1,24 @@
 CRYPTO SCAN
-Tue 11:45 AM CT
-37 flagged · 1 buy signal
+Tue 11:50 AM CT
+28 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-ZEC    15m  +1.1%  1h  +1.9%
-   vol 3.7x · $196M · on CB
+🟢 BUY SIGNALS
+  none right now
 
 ⚪ THIN (low volume) (1)
 HONEY  15m  +5.4%  1h  +5.4%
    vol 3.7x · $1.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-TRUMP  15m  +1.5%  1h -13.0%
-   vol 0.7x · $12M · on CB
-WLFI   15m  -1.8%  1h  -7.4%
-   vol 0.1x · $5.8M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +3.6%  1h +16.5%
+   vol 0.8x · $8.5M · on CB
 
-👀 WATCH (33)
-  USELESS MON ZRO WLD ATOM
-  STRK JUPITER ENA FARTCOIN
-  HYPE NEAR TAO PENGU SPX
-  SYRUP RENDER TIA PUMP EUL
-  ICP UNI XPL AAVE CRV SUI ADA
-  FIL AVAX SKL INJ ONDO SOL
-  PEARL
+👀 WATCH (26)
+  USELESS LIGHTER TRUMP WLD
+  ATOM WLFI HYPE SYRUP RENDER
+  ICP DASH DRV AAVE TIA SPX
+  JUPITER ARB FIL SKL INJ ENA
+  ADA ZRO AERO HBAR TAO
 
 15m/1h = price change
 vol = volume vs normal
