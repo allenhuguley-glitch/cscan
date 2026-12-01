@@ -1,24 +1,19 @@
 CRYPTO SCAN
-Tue 5:25 AM CT
-28 flagged · 0 buy signals
+Tue 5:30 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-FIGHT  15m  -1.2%  1h  -1.2%
-   vol 2.5x · $8.2M · on CB
-
 ⚪ THIN (low volume) (1)
-ICNT   15m  -3.0%  1h  -5.7%
-   vol 3.7x · $553K · on CB
+ICNT   15m  -3.0%  1h  -5.5%
+   vol 5.6x · $557K · on CB
 
-👀 WATCH (26)
-  MON O PONS PEARL SYRUP BERA
-  EUL FET WLD USELESS STRK TAO
-  UNI INJ ZEC PEPE ONDO XPL
-  ADA CT ENA DRV HYPE LTC XCN
-  FARTCOIN
+👀 WATCH (22)
+  PONS EUL USELESS PEARL TON
+  DRV FET FIGHT CVX TAO PUMP
+  ONDO XPL INJ FIL ADA CT CRV
+  WIF LIGHTER ENA FARTCOIN
 
 15m/1h = price change
 vol = volume vs normal
