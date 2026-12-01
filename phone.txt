@@ -1,31 +1,39 @@
 CRYPTO SCAN
-Mon 8:10 PM CT
-44 flagged · 1 buy signal
+Mon 8:15 PM CT
+55 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-NEAR   15m  +1.8%  1h  +0.9%
-   vol 3.9x · $16M · on CB
+NEAR   15m  +2.2%  1h  +1.5%
+   vol 4.1x · $17M · on CB
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +3.6%  1h  -1.6%
-   vol 2.2x · $16M · on CB
+⚪ THIN (low volume) (3)
+TRUMP  15m  +2.4%  1h  +2.6%
+   vol 3.0x · $3.1M · on CB
+O      15m  +2.4%  1h  +5.5%
+   vol 0.6x · $936K · on CB
+HONEY  15m  -9.2%  1h -19.5%
+   vol 0.6x · $911K · on CB
 
-⚪ THIN (low volume) (1)
-ICNT   15m  +2.7%  1h  +8.4%
-   vol 1.0x · $707K · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +7.0%  1h  +1.5%
+   vol 0.5x · $15M · on CB
+WLFI   15m  +4.3%  1h  +9.7%
+   vol 1.1x · $5.3M · on CB
+VVV    15m  +1.1%  1h  +1.8%
+   vol 0.3x · $8.8M · on CB
+HYPE   15m  +1.0%  1h  +0.2%
+   vol 1.4x · $47M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  +1.8%  1h  +9.8%
-   vol 1.9x · $5.3M · on CB
-
-👀 WATCH (40)
-  BERA RE TRUMP PONS KITE DRV
-  WIF O FET AVNT ENA TIA ADA
-  UNI USELESS PUMP ALGO ELSA
-  SOL CVX HYPE ASTER FARTCOIN
-  DOGE ONDO DOT AERO ZEC GEOD
-  XLM XRP TOSHI SHIB TAO SKY
-  HBAR BCH PENGU ARB QNT
+👀 WATCH (47)
+  PONS BERA PUMP ELSA RE KITE
+  DRV JUPITER AERO ICNT CVX
+  ENA EUL INJ SOL ADA UNI DOGE
+  ONDO ALGO GEOD ASTER FET ZEC
+  TAO DOT XLM ETH FIL ROBO
+  TOSHI QNT XRP AVNT SKY SUI
+  PEPE SHIB AVAX ARB RENDER
+  BCH LINK FARTCOIN BONK ATOM
+  CRV
 
 15m/1h = price change
 vol = volume vs normal
