@@ -1,26 +1,20 @@
 CRYPTO SCAN
-Tue 3:40 PM CT
-16 flagged · 0 buy signals
+Tue 3:45 PM CT
+14 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-EUL    15m  +6.1%  1h  +3.0%
-   vol 6.6x · $2.6M · on CB
-LMTS   15m  -8.5%  1h  +8.5%
-   vol 1.3x · $539K · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.2%  1h  -1.2%
-   vol 0.8x · $11M · on CB
-TRUMP  15m  -1.9%  1h  -2.3%
-   vol 0.4x · $12M · on CB
+EUL    15m  +4.5%  1h  +1.9%
+   vol 5.6x · $2.6M · on CB
+LMTS   15m  -7.4%  1h +10.5%
+   vol 0.6x · $551K · on CB
 
 👀 WATCH (12)
-  MON LIGHTER VVV JUPITER DRV
-  ELSA ZRO NEAR ARB BCH BERA
-  ONDO
+  MON LIGHTER JUPITER NEAR
+  PEARL CT STRK PYTH QNT AVAX
+  XRP PAXG
 
 15m/1h = price change
 vol = volume vs normal
