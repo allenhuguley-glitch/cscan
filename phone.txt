@@ -1,26 +1,17 @@
 CRYPTO SCAN
-Tue 6:55 AM CT
-31 flagged · 0 buy signals
+Tue 7:00 AM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-PONS   15m  +2.9%  1h  +3.6%
-   vol 6.1x · $1.3M · on CB
-TRUMP  15m  +2.4%  1h  +1.7%
-   vol 0.8x · $4.4M · on CB
-HONEY  15m  -5.4%  1h +16.8%
-   vol 0.8x · $1.3M · on CB
-O      15m  -2.9%  1h  -2.0%
-   vol 0.2x · $506K · on CB
-
-👀 WATCH (27)
-  ICNT WLFI RE USELESS ENA SKY
-  EUL ETH FET BCH STRK ALGO
-  SOL FARTCOIN AAVE DOGE AVAX
-  ZEC HBAR TON ICP DASH CT SPX
-  JUPITER FIL BONK
+👀 WATCH (28)
+  TRUMP HONEY PONS EUL O
+  USELESS MON BERA ICNT SKY
+  SPX AAVE TON INJ PEARL XPL
+  HYPE JUPITER ALGO DOGE ATOM
+  FET FLR PENGU DRV AVNT BONK
+  CT
 
 15m/1h = price change
 vol = volume vs normal
