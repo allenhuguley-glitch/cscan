@@ -1,33 +1,29 @@
 CRYPTO SCAN
-Mon 7:35 PM CT
-35 flagged · 0 buy signals
+Mon 7:40 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-VVV    15m  +1.5%  1h  +1.4%
-   vol 5.5x · $8.5M · on CB
+WLFI   15m  +2.3%  1h  +9.4%
+   vol 2.7x · $5.1M · on CB
 
-⚪ THIN (low volume) (3)
-HONEY  15m  -3.2%  1h +21.3%
-   vol 1.2x · $908K · on CB
-EUL    15m  -2.5%  1h -14.2%
-   vol 0.0x · $4.2M · on CB
-GEOD   15m  -2.2%  1h  -3.4%
-   vol 0.9x · $777K · on CB
+⚪ THIN (low volume) (2)
+HONEY  15m +12.0%  1h +18.8%
+   vol 1.2x · $948K · on CB
+O      15m  +6.6%  1h  +3.5%
+   vol 9.4x · $969K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +2.0%  1h  -8.3%
-   vol 0.6x · $16M · on CB
+VVV    15m  +1.8%  1h  +2.3%
+   vol 0.5x · $8.6M · on CB
 
-👀 WATCH (30)
-  DRV PONS O SYRUP USELESS
-  WLFI JUPITER PUMP STRK ATOM
-  HYPE ROBO SKY RENDER ALGO
-  XCN SHIB ZEC ARB TRUMP INJ
-  ICNT CVX NEAR UNI KITE BNB
-  SUI ADA BONK
+👀 WATCH (20)
+  DRV GEOD ROBO SYRUP PONS EUL
+  ICNT QNT USELESS JUPITER XCN
+  FIGHT FLR CVX PEPE NEAR FIL
+  CT XRP BONK
 
 15m/1h = price change
 vol = volume vs normal
