@@ -1,16 +1,26 @@
 CRYPTO SCAN
-Tue 6:45 AM CT
-27 flagged · 0 buy signals
+Tue 6:50 AM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (27)
-  EUL HONEY BERA O WLFI SPX
-  USELESS FIGHT LIGHTER AVNT
-  TON ZEC ICNT SKY INJ MON XLM
-  VVV SOL JUPITER DOT LINK
-  HYPE BCH ASTER BNB PENGU
+⚪ THIN (low volume) (1)
+HONEY  15m  -7.1%  1h +17.9%
+   vol 0.4x · $1.3M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +2.2%  1h  -5.0%
+   vol 0.4x · $7.5M · on CB
+
+👀 WATCH (37)
+  O ICNT BERA ZEC TRUMP
+  USELESS SKY RE AVNT PONS
+  WLFI SPX EUL ETH INJ VVV XLM
+  QNT SOL STRK PUMP AVAX ADA
+  BNB NEAR TON SUI ICP DOGE
+  AAVE ZRO ONDO DASH JUPITER
+  FIL BCH DOT
 
 15m/1h = price change
 vol = volume vs normal
