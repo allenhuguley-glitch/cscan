@@ -1,15 +1,22 @@
 CRYPTO SCAN
-Tue 11:25 AM CT
-17 flagged · 0 buy signals
+Tue 11:30 AM CT
+14 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (17)
-  HONEY USELESS LIGHTER EUL
-  PONS SENT VVV SYRUP PEARL
-  FIGHT XCN STRK DOT MON ZEC
-  RENDER DASH
+🟡 AGAINST TREND / FADING (1)
+FIGHT  15m  +6.4%  1h  +9.5%
+   vol 2.5x · $8.4M · on CB
+
+⚪ THIN (low volume) (1)
+HONEY  15m  -3.3%  1h  -2.6%
+   vol 0.7x · $1.3M · on CB
+
+👀 WATCH (12)
+  SENT TRUMP SYRUP JUPITER TIA
+  XCN USELESS DOT LTC XLM ZEC
+  DASH
 
 15m/1h = price change
 vol = volume vs normal
