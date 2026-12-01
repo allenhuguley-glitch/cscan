@@ -1,26 +1,19 @@
 CRYPTO SCAN
-Tue 1:25 PM CT
-31 flagged · 0 buy signals
+Tue 1:30 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-HONEY  15m  +2.7%  1h  +6.1%
-   vol 1.5x · $1.8M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -8.2%  1h +10.5%
+   vol 1.6x · $9.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-TRUMP  15m  -1.5%  1h  -2.6%
-   vol 0.5x · $12M · on CB
-FIGHT  15m  -1.1%  1h +21.4%
-   vol 0.5x · $9.5M · on CB
-
-👀 WATCH (28)
-  PONS STRK ELSA SYRUP LIGHTER
-  USELESS EUL NEAR ZEC TIA MON
-  ENA CHIP WLFI GRASS INJ RE
-  ZRO ATOM SUI JUPITER WLD DOT
-  BERA PEPE ASTER BNB AERO
+👀 WATCH (23)
+  MON LIGHTER ELSA EUL STRK
+  PONS WLFI GRASS INJ NEAR ZRO
+  USELESS ARB TIA HONEY QNT CT
+  DASH RENDER UNI ENA AAVE VVV
 
 15m/1h = price change
 vol = volume vs normal
