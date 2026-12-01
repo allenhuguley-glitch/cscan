@@ -1,23 +1,26 @@
 CRYPTO SCAN
-Tue 8:00 AM CT
-19 flagged · 0 buy signals
+Tue 8:05 AM CT
+45 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+HYPE   15m  +2.5%  1h  +1.3%
+   vol 17.9x · $53M · on CB
 
-⚪ THIN (low volume) (1)
-EUL    15m  +8.0%  1h  -0.2%
-   vol 2.3x · $3.2M · on CB
+⚪ THIN (low volume) (2)
+EUL    15m  +3.5%  1h  -3.4%
+   vol 1.4x · $3.1M · on CB
+O      15m  +2.1%  1h  +3.3%
+   vol 0.6x · $473K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.7%  1h  +0.6%
-   vol 0.1x · $6.8M · on CB
-
-👀 WATCH (17)
-  PONS RE SYRUP O TRUMP
-  LIGHTER CVX STRK ICNT BERA
-  PEPE TIA ZRO MON ATOM BONK
-  WLD
+👀 WATCH (42)
+  SYRUP SKY PONS CVX FIGHT
+  ASTER MON HONEY CT RE BERA
+  PEPE SHIB ZRO ICNT BONK WLFI
+  WLD ZEC PUMP ETH CRV AVAX
+  DOT BTC LTC ARB TIA ADA ATOM
+  STRK XCN SOL NEAR LIGHTER
+  FET FARTCOIN AERO WIF XRP
+  XLM INJ
 
 15m/1h = price change
 vol = volume vs normal
