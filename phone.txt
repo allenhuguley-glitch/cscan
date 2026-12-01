@@ -1,23 +1,35 @@
 CRYPTO SCAN
-Mon 6:00 PM CT
-32 flagged · 0 buy signals
+Mon 6:05 PM CT
+44 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-EUL    15m  +3.6%  1h  +0.5%
-   vol 0.8x · $5.7M · on CB
-FIGHT  15m  -1.3%  1h  -0.2%
-   vol 0.1x · $20M · on CB
+🔴 REAL DROPS (1)
+WLFI   15m  -1.7%  1h  -1.1%
+   vol 2.6x · $5.6M · on CB
 
-👀 WATCH (30)
-  FET PEARL INJ KITE PEPE PONS
-  HBAR ENA DOT LINK ALGO
-  FARTCOIN CVX TAO JUPITER
-  PENGU LTC AAVE QNT ATOM PUMP
-  DOGE PRIME ADA XCN WLFI ONDO
-  TRUMP MON WIF
+🟡 AGAINST TREND / FADING (1)
+EUL    15m  -1.6%  1h  -3.3%
+   vol 3.8x · $5.4M · on CB
+
+⚪ THIN (low volume) (1)
+GEOD   15m  +2.1%  1h  +1.6%
+   vol 6.3x · $1.1M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (1)
+VVV    15m  -1.1%  1h  +2.0%
+   vol 0.5x · $8.3M · on CB
+
+👀 WATCH (40)
+  O XCN FARTCOIN DRV FET FIL
+  PUMP PONS KITE INJ ZEC ZORA
+  PRIME FIGHT SYRUP ARB XLM
+  LINK AVNT QNT TAO ICNT
+  JUPITER XRP BTC ONDO HBAR
+  TIA TRUMP LIGHTER AAVE SUI
+  ICP SOL MON WIF RE PAXG ATOM
+  NEAR
 
 15m/1h = price change
 vol = volume vs normal
