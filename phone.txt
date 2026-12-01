@@ -1,50 +1,45 @@
 CRYPTO SCAN
-Tue 9:15 AM CT
+Tue 9:20 AM CT
 63 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +6.4%  1h +17.1%
-   vol 2.3x · $7.0M · on CB
+🟡 AGAINST TREND / FADING (2)
+FIGHT  15m +13.5%  1h +26.2%
+   vol 4.0x · $7.6M · on CB
+VVV    15m  -1.9%  1h  -1.9%
+   vol 3.4x · $12M · on CB
 
 ⚪ THIN (low volume) (3)
-HONEY  15m  +2.6%  1h  +6.7%
-   vol 0.9x · $1.3M · on CB
-PONS   15m  -3.3%  1h  -1.2%
-   vol 2.0x · $1.1M · on CB
-BERA   15m  -2.6%  1h  -3.3%
-   vol 0.2x · $784K · on CB
+HONEY  15m  +8.4%  1h  +8.7%
+   vol 0.8x · $1.4M · on CB
+BERA   15m  -2.7%  1h  -2.9%
+   vol 0.3x · $784K · on CB
+DRV    15m  -2.2%  1h  -2.2%
+   vol 7.6x · $2.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (8)
-NEAR   15m  -1.7%  1h  -1.1%
-   vol 1.5x · $22M · on CB
-VVV    15m  -1.7%  1h  -0.9%
-   vol 1.7x · $12M · on CB
-ZEC    15m  -1.5%  1h  -0.1%
-   vol 0.4x · $195M · on CB
-HYPE   15m  -1.4%  1h  -1.5%
-   vol 0.4x · $56M · on CB
-UNI    15m  -1.4%  1h  -0.6%
-   vol 0.3x · $5.7M · on CB
-TAO    15m  -1.2%  1h  -0.5%
-   vol 1.4x · $5.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+NEAR   15m  -1.2%  1h  -1.2%
+   vol 0.7x · $22M · on CB
+TRUMP  15m  -1.1%  1h  +4.7%
+   vol 1.2x · $6.0M · on CB
 PEPE   15m  -1.1%  1h  +0.0%
    vol 0.9x · $5.2M · on CB
-SUI    15m  -1.1%  1h  -0.5%
-   vol 0.7x · $7.9M · on CB
+HYPE   15m  -1.1%  1h  -2.0%
+   vol 0.8x · $56M · on CB
 
-👀 WATCH (51)
-  USELESS ICNT ENA RE FARTCOIN
-  ZRO SPX SYRUP PUMP XCN CRV
-  LIGHTER HBAR TIA PENGU SKY
-  CVX STRK INJ AERO WLFI FIL
-  ONDO ASTER AAVE ADA ETH MON
-  AVAX SOL RENDER XPL WLD BTC
-  ATOM TON PAXG DOT LINK ELSA
-  QNT ARB XLM XRP FET TRUMP
-  DOGE BNB DASH EUL SKL
+👀 WATCH (54)
+  EUL RE XCN CRV ENA PONS ICNT
+  LIGHTER SPX PENGU CVX XPL
+  SENT MON TAO WLD PUMP HBAR
+  ASTER TIA AERO INJ ZRO FET
+  SYRUP USELESS UNI QNT ARB
+  ZEC AVAX SUI SOL LINK
+  FARTCOIN RENDER ADA AAVE
+  DASH ETH TON ONDO STRK ALGO
+  XRP WIF DOT PAXG FIL ICP BNB
+  BCH WLFI SKL
 
 15m/1h = price change
 vol = volume vs normal
