@@ -1,33 +1,29 @@
 CRYPTO SCAN
-Tue 3:35 AM CT
-41 flagged · 0 buy signals
+Tue 3:40 AM CT
+46 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-HONEY  15m  +4.1%  1h  +7.3%
-   vol 0.6x · $1.1M · on CB
-EUL    15m  +3.8%  1h  -4.9%
-   vol 0.2x · $4.5M · on CB
-PONS   15m  +2.1%  1h  +4.3%
-   vol 1.4x · $1.3M · on CB
+⚪ THIN (low volume) (2)
+BERA   15m +10.4%  1h  +8.1%
+   vol 3.7x · $840K · on CB
+O      15m  +2.9%  1h  -1.7%
+   vol 0.2x · $700K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-FIGHT  15m  +2.2%  1h  +3.8%
-   vol 0.1x · $9.0M · on CB
-NEAR   15m  +1.3%  1h  +1.8%
-   vol 1.4x · $23M · on CB
-VVV    15m  +1.1%  1h  +1.1%
-   vol 1.5x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+NEAR   15m  +1.2%  1h  +1.8%
+   vol 0.8x · $23M · on CB
 
-👀 WATCH (35)
-  BERA TON TRUMP PUMP USELESS
-  INJ TIA ONDO PEPE FET ZEC
-  AVNT TAO SKY SOL ZRO DOT RE
-  UNI ARB HYPE SUI PENGU BTC
-  LIGHTER AAVE FARTCOIN WLFI
-  AVAX ENA XRP XLM ADA ICP FLR
+👀 WATCH (43)
+  SYRUP PONS JUPITER PUMP ZRO
+  ENA HONEY RENDER LIGHTER FET
+  TIA PEPE VVV AVNT HYPE TRUMP
+  ELSA TAO BTC ONDO AERO UNI
+  CRV SOL SUI INJ ETH AAVE ZEC
+  ATOM FARTCOIN SHIB ADA ASTER
+  WIF ICP XLM QNT LTC FLR
+  USELESS WLFI XCN
 
 15m/1h = price change
 vol = volume vs normal
