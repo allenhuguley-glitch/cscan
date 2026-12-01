@@ -1,23 +1,28 @@
 CRYPTO SCAN
-Tue 12:00 AM CT
-22 flagged · 0 buy signals
+Tue 12:05 AM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-BERA   15m  +4.6%  1h +10.6%
-   vol 3.2x · $693K · on CB
+⚪ THIN (low volume) (3)
+BERA   15m  +6.6%  1h +10.0%
+   vol 1.0x · $725K · on CB
+EUL    15m  +4.5%  1h  -3.6%
+   vol 0.3x · $4.3M · on CB
+HONEY  15m  +4.4%  1h  -0.6%
+   vol 0.9x · $1.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.5%  1h  -3.3%
-   vol 0.2x · $5.2M · on CB
+WLFI   15m  -1.9%  1h  -3.8%
+   vol 1.5x · $5.2M · on CB
 
-👀 WATCH (20)
-  O PEPE USELESS EUL ELSA
-  SYRUP HONEY MET AERO UNI
-  STRK FET PENGU PONS DRV ZEC
-  AVNT CRV GEOD BCH
+👀 WATCH (24)
+  O PEPE MET SYRUP USELESS
+  FIGHT WIF DRV CVX STRK AERO
+  ELSA JUPITER ENA NEAR ICP
+  SKY ADA ZEC GEOD LTC RE BCH
+  XCN
 
 15m/1h = price change
 vol = volume vs normal
