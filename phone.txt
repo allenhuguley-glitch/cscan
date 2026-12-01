@@ -1,18 +1,23 @@
 CRYPTO SCAN
-Tue 11:35 AM CT
-12 flagged · 0 buy signals
+Tue 11:40 AM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +5.2%  1h  +7.8%
-   vol 1.9x · $8.4M · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  -3.3%  1h  -0.5%
+   vol 0.8x · $1.3M · on CB
 
-👀 WATCH (11)
-  HONEY EUL SENT TRUMP WLFI
-  USELESS LIGHTER SYRUP FET
-  VVV DASH
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +2.9%  1h +13.0%
+   vol 1.0x · $8.3M · on CB
+
+👀 WATCH (22)
+  STRK WLFI XPL BONK ZRO ENA
+  USELESS ZEC SYRUP HYPE ATOM
+  EUL RENDER CRV PUMP TAO ICP
+  SPX FET LINK BNB SHIB
 
 15m/1h = price change
 vol = volume vs normal
