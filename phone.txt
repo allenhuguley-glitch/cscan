@@ -1,28 +1,22 @@
 CRYPTO SCAN
-Tue 4:25 PM CT
-20 flagged · 0 buy signals
+Tue 4:30 PM CT
+23 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
-
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m +13.8%  1h +19.4%
-   vol 2.8x · $13M · on CB
+🟢 BUY SIGNALS (1)
+FIGHT  15m +20.2%  1h +25.1%
+   vol 2.5x · $14M · on CB
 
 ⚪ THIN (low volume) (2)
-HONEY  15m  +3.3%  1h  +4.9%
-   vol 2.0x · $1.8M · on CB
-LMTS   15m  -4.0%  1h -13.8%
-   vol 1.0x · $526K · on CB
+EUL    15m  +2.3%  1h  +7.4%
+   vol 0.6x · $2.7M · on CB
+LMTS   15m  -3.8%  1h  -9.3%
+   vol 0.0x · $525K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.4%  1h  +0.9%
-   vol 0.6x · $5.6M · on CB
-
-👀 WATCH (16)
-  EUL GRASS PEARL BILL TRUMP
-  VVV DRV LIGHTER FET PONS ICP
-  SKY CHIP ELSA FARTCOIN PEPE
+👀 WATCH (20)
+  LIGHTER XCN MON STRK TRUMP
+  BILL VVV PEARL PEPE HONEY
+  CRV DOT ONDO TIA WLD ELSA
+  AVAX RENDER INJ FARTCOIN
 
 15m/1h = price change
 vol = volume vs normal
