@@ -1,28 +1,23 @@
 CRYPTO SCAN
-Tue 1:20 AM CT
-29 flagged · 0 buy signals
+Tue 1:25 AM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-MON    15m  +2.2%  1h  +2.0%
-   vol 2.9x · $3.2M · on CB
-HONEY  15m  -2.2%  1h -11.2%
-   vol 0.7x · $1.0M · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  +3.3%  1h -11.6%
+   vol 0.5x · $983K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -7.8%  1h -13.4%
-   vol 1.2x · $9.0M · on CB
-EUL    15m  -1.5%  1h  +7.7%
-   vol 1.2x · $5.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -4.0%  1h  -9.4%
+   vol 0.6x · $9.2M · on CB
 
-👀 WATCH (25)
-  PONS BERA USELESS LIGHTER
-  SYRUP ELSA ZEC O PEARL STRK
-  WLFI INJ ENA HYPE TRUMP RE
-  AVAX WIF PENGU ARB SOL LINK
-  XRP DOGE UNI
+👀 WATCH (19)
+  BERA PONS EUL INJ LIGHTER
+  PEARL ELSA VVV ICNT SKY MON
+  ASTER TRUMP AVNT RE WIF DOGE
+  LINK BCH
 
 15m/1h = price change
 vol = volume vs normal
