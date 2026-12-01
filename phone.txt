@@ -1,6 +1,6 @@
 CRYPTO SCAN
-Tue 2:30 AM CT
-21 flagged · 0 buy signals
+Tue 2:35 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
@@ -10,18 +10,14 @@ FIGHT  15m  -5.4%  1h  -7.3%
    vol 2.7x · $9.0M · on CB
 
 ⚪ THIN (low volume) (1)
-BERA   15m  +4.5%  1h  +3.2%
-   vol 1.0x · $748K · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-EUL    15m  -2.8%  1h  +8.4%
-   vol 0.5x · $5.0M · on CB
+BERA   15m  +2.6%  1h  +1.6%
+   vol 2.2x · $753K · on CB
 
 👀 WATCH (18)
-  SKY WLFI HONEY PONS ELSA O
-  RE ICP LIGHTER USELESS NEAR
-  AERO TRUMP ETH XCN ALGO TIA
-  BTC
+  HONEY SKY USELESS AERO
+  LIGHTER WLFI RE ELSA JUPITER
+  ICNT WIF O BNB HBAR XLM XCN
+  ENA AAVE
 
 15m/1h = price change
 vol = volume vs normal
