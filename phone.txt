@@ -1,23 +1,16 @@
 CRYPTO SCAN
-Tue 1:55 AM CT
-20 flagged · 0 buy signals
+Tue 2:00 AM CT
+25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-FIGHT  15m  -2.4%  1h  -8.4%
-   vol 4.1x · $9.4M · on CB
-
-⚪ THIN (low volume) (1)
-ICNT   15m  +2.3%  1h  +2.8%
-   vol 1.6x · $711K · on CB
-
-👀 WATCH (18)
-  MON EUL SYRUP USELESS AERO
-  DRV WLFI PONS AVNT PEPE SOL
-  LTC TOSHI AAVE TAO ZEC XLM
-  AVAX
+👀 WATCH (25)
+  MON O LIGHTER VVV PONS EUL
+  ELSA SYRUP USELESS TRUMP
+  PEPE WLFI DRV HBAR RE AVNT
+  TAO AVAX DOT AAVE SOL XRP
+  XLM WIF LINK
 
 15m/1h = price change
 vol = volume vs normal
