@@ -1,25 +1,23 @@
 CRYPTO SCAN
-Tue 4:45 AM CT
-22 flagged · 0 buy signals
+Tue 4:50 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-HONEY  15m  +2.7%  1h  -3.6%
-   vol 0.5x · $1.1M · on CB
-MON    15m  +2.1%  1h  +0.9%
-   vol 2.3x · $3.1M · on CB
+⚪ THIN (low volume) (3)
+EUL    15m  +5.1%  1h  +6.1%
+   vol 0.8x · $4.1M · on CB
+HONEY  15m  +2.2%  1h  +5.5%
+   vol 0.6x · $1.1M · on CB
+O      15m  -3.2%  1h  -4.3%
+   vol 10.7x · $668K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  +1.1%  1h  +0.4%
-   vol 1.6x · $196M · on CB
-
-👀 WATCH (19)
-  PONS WLFI BERA USELESS FIGHT
-  O AERO SKY RE SYRUP AAVE VVV
-  XRP TRUMP BTC ATOM CVX EUL
-  LINK
+👀 WATCH (20)
+  ICNT PONS BERA USELESS WLFI
+  NEAR ZEC AERO ATOM TRUMP
+  FARTCOIN INJ CVX PUMP MON
+  STRK SUI BCH UNI HBAR
 
 15m/1h = price change
 vol = volume vs normal
