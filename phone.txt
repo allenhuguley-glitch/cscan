@@ -1,26 +1,35 @@
 CRYPTO SCAN
-Tue 7:15 AM CT
-25 flagged · 0 buy signals
+Tue 7:20 AM CT
+48 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🟡 AGAINST TREND / FADING (1)
+PEPE   15m  -1.4%  1h  -1.4%
+   vol 29.0x · $5.0M · on CB
+
 ⚪ THIN (low volume) (2)
-ELSA   15m  +2.3%  1h  +2.0%
-   vol 0.7x · $470K · on CB
-HONEY  15m  -5.1%  1h  +7.3%
-   vol 1.6x · $1.3M · on CB
+HONEY  15m  -5.8%  1h  -6.4%
+   vol 1.9x · $1.2M · on CB
+PONS   15m  -2.2%  1h  -0.3%
+   vol 1.5x · $1.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-VVV    15m  -1.5%  1h  -0.9%
-   vol 1.5x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  -2.3%  1h  +0.1%
+   vol 0.3x · $7.1M · on CB
+VVV    15m  -1.1%  1h  -0.7%
+   vol 1.5x · $12M · on CB
 
-👀 WATCH (22)
-  ICNT MON PONS ENA EUL O BERA
-  CVX STRK JUPITER HYPE CT
-  SYRUP WLD FARTCOIN QNT
-  USELESS DOT WLFI POL ASTER
-  NEAR
+👀 WATCH (43)
+  ICNT ELSA SPX DRV LIGHTER
+  EUL JUPITER HYPE HBAR FET
+  TRUMP STRK ENA SUI XCN LINK
+  FARTCOIN TAO O ALGO SKY ONDO
+  TON SYRUP WLD CVX AVAX SOL
+  LTC UNI DOT DOGE BNB XRP ADA
+  ETH ZEC USELESS BTC SHIB
+  ATOM NEAR TIA
 
 15m/1h = price change
 vol = volume vs normal
