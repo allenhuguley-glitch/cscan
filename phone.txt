@@ -1,25 +1,26 @@
 CRYPTO SCAN
-Tue 4:30 AM CT
-20 flagged · 0 buy signals
+Tue 4:35 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-BERA   15m  -3.1%  1h  +3.3%
-   vol 0.9x · $945K · on CB
+⚪ THIN (low volume) (3)
+WLFI   15m  +2.2%  1h  +1.6%
+   vol 0.6x · $4.8M · on CB
+BERA   15m  -4.9%  1h  -0.3%
+   vol 0.4x · $942K · on CB
 EUL    15m  -2.3%  1h  -6.0%
    vol 0.2x · $4.0M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -1.1%  1h  -2.9%
-   vol 0.4x · $8.3M · on CB
+FIGHT  15m  -1.2%  1h  -3.1%
+   vol 0.4x · $8.2M · on CB
 
-👀 WATCH (17)
-  SKY ICNT MON USELESS PONS
-  TON PEARL WLFI AVNT RENDER
-  HONEY WIF XRP PENGU HYPE XLM
-  SHIB
+👀 WATCH (15)
+  TRUMP PONS CT VVV HONEY
+  PEARL WIF O ICP CVX AERO
+  ATOM XLM SUI DRV
 
 15m/1h = price change
 vol = volume vs normal
