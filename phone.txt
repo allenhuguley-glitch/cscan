@@ -1,25 +1,25 @@
 CRYPTO SCAN
-Mon 11:40 PM CT
-23 flagged · 0 buy signals
+Mon 11:45 PM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-ICNT   15m  +2.3%  1h  -4.7%
-   vol 2.3x · $730K · on CB
+ICNT   15m  +2.1%  1h  -3.5%
+   vol 0.2x · $737K · on CB
 HONEY  15m  -8.9%  1h  -8.3%
    vol 3.1x · $1.0M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -3.4%  1h  -6.9%
-   vol 1.3x · $11M · on CB
+FIGHT  15m  -4.3%  1h  -6.2%
+   vol 0.9x · $11M · on CB
 
-👀 WATCH (20)
-  EUL CVX ELSA SYRUP WLFI KITE
-  DRV MET PUMP PEARL O BERA
-  AERO BONK XPL ASTER ENA PAXG
-  ADA RE
+👀 WATCH (19)
+  CVX ELSA ZEC EUL SYRUP
+  FARTCOIN MET PUMP QNT BERA
+  TIA TRUMP CRV SKY FET XPL
+  PEPE ADA RE
 
 15m/1h = price change
 vol = volume vs normal
