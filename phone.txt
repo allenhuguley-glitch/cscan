@@ -1,29 +1,30 @@
 CRYPTO SCAN
-Tue 3:50 AM CT
-24 flagged · 0 buy signals
+Tue 3:55 AM CT
+27 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-BERA   15m  +7.7%  1h +12.9%
-   vol 5.6x · $923K · on CB
-SYRUP  15m  +2.7%  1h  +2.9%
-   vol 9.4x · $1.0M · on CB
-EUL    15m  -9.8%  1h -12.9%
-   vol 2.7x · $4.1M · on CB
-HONEY  15m  -4.9%  1h  -1.7%
-   vol 1.1x · $1.0M · on CB
+⚪ THIN (low volume) (3)
+BERA   15m  +3.1%  1h +13.6%
+   vol 10.3x · $980K · on CB
+HONEY  15m  -8.6%  1h  -7.7%
+   vol 2.0x · $1.1M · on CB
+EUL    15m  -4.9%  1h -11.0%
+   vol 1.4x · $4.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -3.2%  1h  -0.4%
-   vol 0.4x · $8.7M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  -4.3%  1h  -4.6%
+   vol 1.4x · $8.5M · on CB
+ZEC    15m  -1.1%  1h  -0.2%
+   vol 0.6x · $195M · on CB
 
-👀 WATCH (19)
-  PONS USELESS RE ICNT PEARL
-  AVNT TRUMP ZEC PUMP INJ XPL
-  WIF JUPITER LTC ONDO TAO
-  NEAR HBAR FIL
+👀 WATCH (22)
+  SYRUP RE O PONS ICNT LIGHTER
+  PEARL USELESS FARTCOIN FET
+  ZRO INJ TRUMP LINK JUPITER
+  HYPE AVNT SHIB DOGE HBAR XLM
+  FIL
 
 15m/1h = price change
 vol = volume vs normal
