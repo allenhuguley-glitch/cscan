@@ -1,27 +1,25 @@
 CRYPTO SCAN
-Tue 1:15 PM CT
+Tue 1:20 PM CT
 31 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-HONEY  15m  +6.3%  1h +11.5%
-   vol 1.4x · $1.7M · on CB
-EUL    15m  +3.7%  1h  +2.4%
-   vol 2.3x · $2.7M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +3.9%  1h +26.0%
-   vol 1.3x · $9.9M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+WLFI   15m  +2.9%  1h  +1.5%
+   vol 0.5x · $5.7M · on CB
+FIGHT  15m  -1.6%  1h +22.2%
+   vol 1.8x · $9.9M · on CB
+NEAR   15m  -1.1%  1h  -0.2%
+   vol 0.7x · $28M · on CB
 
 👀 WATCH (28)
-  SYRUP QNT USELESS GRASS ZEC
-  TRUMP MON RE WLFI INJ
-  JUPITER HYPE FIL BCH FET
-  ATOM VVV ELSA DASH ALGO ZRO
-  STRK DOGE SOL DOT APT PEPE
-  WLD
+  HONEY CHIP EUL PONS SYRUP
+  ARB STRK GRASS ZRO RE ASTER
+  ENA JUPITER TIA BCH FET
+  TRUMP WLD AAVE USELESS PUMP
+  APT PEPE VVV ELSA HYPE BNB
+  AERO
 
 15m/1h = price change
 vol = volume vs normal
