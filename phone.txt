@@ -1,29 +1,28 @@
 CRYPTO SCAN
-Mon 6:55 PM CT
-25 flagged · 0 buy signals
+Mon 7:00 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-HONEY  15m +17.6%  1h +33.1%
-   vol 1.4x · $770K · on CB
-ICNT   15m  +2.8%  1h  +5.3%
-   vol 2.3x · $664K · on CB
-EUL    15m  -6.2%  1h -14.2%
-   vol 5.9x · $4.6M · on CB
+HONEY  15m  +8.5%  1h +41.3%
+   vol 2.3x · $843K · on CB
+EUL    15m  -2.7%  1h -12.6%
+   vol 0.9x · $4.6M · on CB
+O      15m  -2.2%  1h  -5.9%
+   vol 0.1x · $898K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-WLFI   15m  +1.8%  1h  -3.1%
-   vol 1.0x · $5.2M · on CB
-FIGHT  15m  -3.4%  1h  -6.3%
-   vol 0.8x · $17M · on CB
+WLFI   15m  +2.4%  1h  -1.1%
+   vol 1.2x · $5.1M · on CB
+FIGHT  15m  -1.7%  1h  -7.9%
+   vol 0.6x · $17M · on CB
 
-👀 WATCH (20)
-  ELSA LIGHTER DRV JUPITER
-  TRUMP SYRUP O KITE CVX CT
-  FARTCOIN FET GEOD AVNT NEAR
-  XCN ALGO TON WIF QNT
+👀 WATCH (15)
+  ICNT DRV ELSA SYRUP ROBO
+  JUPITER PUMP FARTCOIN AVNT
+  SHIB TRUMP XCN RE SOL LINK
 
 15m/1h = price change
 vol = volume vs normal
