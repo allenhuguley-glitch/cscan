@@ -1,29 +1,26 @@
 CRYPTO SCAN
-Mon 7:40 PM CT
-24 flagged · 0 buy signals
+Mon 7:45 PM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-WLFI   15m  +2.3%  1h  +9.4%
-   vol 2.7x · $5.1M · on CB
-
 ⚪ THIN (low volume) (2)
-HONEY  15m +12.0%  1h +18.8%
-   vol 1.2x · $948K · on CB
-O      15m  +6.6%  1h  +3.5%
-   vol 9.4x · $969K · on CB
+O      15m  +6.1%  1h  +4.1%
+   vol 1.3x · $963K · on CB
+HONEY  15m  +4.7%  1h  +2.8%
+   vol 0.3x · $956K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-VVV    15m  +1.8%  1h  +2.3%
-   vol 0.5x · $8.6M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+WLFI   15m  +7.0%  1h +12.1%
+   vol 1.6x · $5.1M · on CB
+VVV    15m  +1.3%  1h  +1.7%
+   vol 0.8x · $8.5M · on CB
 
-👀 WATCH (20)
-  DRV GEOD ROBO SYRUP PONS EUL
-  ICNT QNT USELESS JUPITER XCN
-  FIGHT FLR CVX PEPE NEAR FIL
-  CT XRP BONK
+👀 WATCH (14)
+  SYRUP ROBO DRV TRUMP EUL
+  FIGHT ASTER FET ICNT KITE
+  FLR PUMP PEPE TOSHI
 
 15m/1h = price change
 vol = volume vs normal
