@@ -1,31 +1,32 @@
 CRYPTO SCAN
-Mon 9:10 PM CT
-33 flagged · 1 buy signal
+Mon 9:15 PM CT
+40 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-VVV    15m  +2.6%  1h  +7.2%
-   vol 4.1x · $11M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (4)
-HONEY  15m  +8.1%  1h  +7.8%
-   vol 0.7x · $1.1M · on CB
-USELESS 15m  +3.6%  1h  +7.9%
-   vol 1.6x · $2.2M · on CB
-O      15m  -4.7%  1h  -4.0%
-   vol 1.1x · $861K · on CB
-EUL    15m  -3.6%  1h  -4.5%
-   vol 1.7x · $3.8M · on CB
+🟡 AGAINST TREND / FADING (2)
+VVV    15m  +1.6%  1h  +5.9%
+   vol 2.1x · $11M · on CB
+FIGHT  15m  +1.4%  1h  -9.4%
+   vol 2.7x · $13M · on CB
+
+⚪ THIN (low volume) (1)
+HONEY  15m  +3.1%  1h  +8.5%
+   vol 1.4x · $1.0M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-WLFI   15m  -1.2%  1h  +3.6%
-   vol 0.5x · $5.8M · on CB
+NEAR   15m  +1.1%  1h  +4.4%
+   vol 0.4x · $21M · on CB
 
-👀 WATCH (27)
-  SKY DRV PUMP SYRUP TRUMP
-  JUPITER ICNT NEAR AERO ENA
-  RE AAVE PRIME LINK BERA PEPE
-  ZEC CT ETH FARTCOIN LIGHTER
-  AVAX DOGE FIL ATOM WIF PAXG
+👀 WATCH (36)
+  ICNT USELESS ELSA SKY SYRUP
+  EUL BERA JUPITER GEOD DRV
+  KITE TRUMP PONS PUMP RE AAVE
+  AERO CT WLFI ENA PRIME PEPE
+  O TON UNI ETH TAO STRK DOGE
+  FET LIGHTER ARB DOT PEARL
+  FIL PAXG
 
 15m/1h = price change
 vol = volume vs normal
