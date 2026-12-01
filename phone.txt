@@ -1,24 +1,25 @@
 CRYPTO SCAN
-Mon 11:35 PM CT
-21 flagged · 0 buy signals
+Mon 11:40 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-BERA   15m  +3.9%  1h  +7.1%
-   vol 0.3x · $641K · on CB
-HONEY  15m  -4.9%  1h  -8.1%
-   vol 1.7x · $1.0M · on CB
-EUL    15m  -3.7%  1h  -6.6%
-   vol 0.7x · $4.3M · on CB
-ICNT   15m  -2.3%  1h  -6.5%
-   vol 0.3x · $706K · on CB
+⚪ THIN (low volume) (2)
+ICNT   15m  +2.3%  1h  -4.7%
+   vol 2.3x · $730K · on CB
+HONEY  15m  -8.9%  1h  -8.3%
+   vol 3.1x · $1.0M · on CB
 
-👀 WATCH (17)
-  ELSA DRV SYRUP ALGO DOGE
-  PUMP O MET WLFI RENDER ONDO
-  PAXG RE XPL ASTER TOSHI PEPE
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -3.4%  1h  -6.9%
+   vol 1.3x · $11M · on CB
+
+👀 WATCH (20)
+  EUL CVX ELSA SYRUP WLFI KITE
+  DRV MET PUMP PEARL O BERA
+  AERO BONK XPL ASTER ENA PAXG
+  ADA RE
 
 15m/1h = price change
 vol = volume vs normal
