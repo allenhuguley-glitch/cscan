@@ -1,53 +1,33 @@
 CRYPTO SCAN
-Tue 4:50 PM CT
-68 flagged · 0 buy signals
+Tue 4:55 PM CT
+37 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (2)
-UNI    15m  -1.4%  1h  -1.6%
-   vol 13.1x · $5.1M · on CB
-ETH    15m  -1.1%  1h  -1.1%
-   vol 2.7x · $189M · on CB
-
-⚪ THIN (low volume) (5)
-LMTS   15m  +5.5%  1h  +0.4%
-   vol 0.4x · $564K · on CB
-BILL   15m  -3.1%  1h  -6.3%
-   vol 0.2x · $579K · on CB
-DRV    15m  -2.5%  1h  -2.1%
-   vol 9.8x · $2.2M · on CB
+⚪ THIN (low volume) (4)
+LMTS   15m  +3.2%  1h  +3.8%
+   vol 0.8x · $566K · on CB
+HONEY  15m  -2.2%  1h  +3.9%
+   vol 0.8x · $1.8M · on CB
+EUL    15m  -2.2%  1h  +4.3%
+   vol 0.8x · $2.7M · on CB
 STRK   15m  -2.1%  1h  -3.6%
-   vol 1.3x · $683K · on CB
-USELESS 15m  -2.1%  1h  -2.5%
-   vol 6.7x · $4.4M · on CB
+   vol 1.3x · $701K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-FIGHT  15m  +6.5%  1h +27.4%
-   vol 0.5x · $14M · on CB
-TRUMP  15m  -1.9%  1h  -0.4%
-   vol 0.3x · $12M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  -3.9%  1h +15.4%
+   vol 1.7x · $14M · on CB
 WLFI   15m  -1.6%  1h  -1.1%
    vol 0.5x · $5.5M · on CB
-PEPE   15m  -1.4%  1h  -1.7%
-   vol 0.3x · $5.0M · on CB
-LINK   15m  -1.2%  1h  -1.4%
-   vol 0.3x · $7.9M · on CB
-SUI    15m  -1.0%  1h  -1.2%
-   vol 0.9x · $8.3M · on CB
 
-👀 WATCH (55)
-  ENA PONS SYRUP WLD FET PUMP
-  LIGHTER PENGU ONDO APT CHIP
-  INJ FARTCOIN ARB AAVE ATOM
-  BCH TIA HBAR AERO FIL TAO
-  ZRO MON SKY BNB AVAX ALGO
-  SPX DOT DOGE BONK NEAR CRV
-  QNT VVV PEARL ADA SOL XLM
-  XPL ICP LTC ASTER BTC XRP
-  RENDER GRASS XCN RE ZEC HYPE
-  BERA CT TON
+👀 WATCH (31)
+  PUMP FARTCOIN BONK ZRO CHIP
+  PENGU DRV GRASS DOGE CRV
+  PEARL LIGHTER ATOM ALGO INJ
+  MON FET TRUMP AERO TIA CT
+  ARB WLD AAVE SYRUP TON DOT
+  VVV NEAR RENDER PONS
 
 15m/1h = price change
 vol = volume vs normal
