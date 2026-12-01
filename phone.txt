@@ -1,23 +1,23 @@
 CRYPTO SCAN
-Tue 1:50 AM CT
-21 flagged · 0 buy signals
+Tue 1:55 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +2.2%  1h  +1.2%
-   vol 4.2x · $9.5M · on CB
+🔴 REAL DROPS (1)
+FIGHT  15m  -2.4%  1h  -8.4%
+   vol 4.1x · $9.4M · on CB
 
 ⚪ THIN (low volume) (1)
-HONEY  15m  +3.9%  1h  -7.3%
-   vol 0.0x · $995K · on CB
+ICNT   15m  +2.3%  1h  +2.8%
+   vol 1.6x · $711K · on CB
 
-👀 WATCH (19)
-  EUL BERA ICNT AERO DRV MON
-  AVNT ELSA PEPE SYRUP JUPITER
-  CVX TAO BNB ENA ASTER AAVE
-  AVAX HBAR
+👀 WATCH (18)
+  MON EUL SYRUP USELESS AERO
+  DRV WLFI PONS AVNT PEPE SOL
+  LTC TOSHI AAVE TAO ZEC XLM
+  AVAX
 
 15m/1h = price change
 vol = volume vs normal
