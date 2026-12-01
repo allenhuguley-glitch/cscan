@@ -1,38 +1,30 @@
 CRYPTO SCAN
-Tue 12:45 PM CT
-52 flagged · 0 buy signals
+Tue 12:50 PM CT
+53 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-VVV    15m  +1.9%  1h  +1.2%
-   vol 3.5x · $11M · on CB
-
 ⚪ THIN (low volume) (2)
+STRK   15m  +2.2%  1h  +1.7%
+   vol 1.0x · $758K · on CB
 PONS   15m  +2.0%  1h  +3.4%
    vol 1.9x · $1.0M · on CB
-HONEY  15m  -3.3%  1h +13.0%
-   vol 0.9x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-FIGHT  15m  +7.0%  1h  +9.1%
-   vol 0.9x · $8.5M · on CB
-UNI    15m  +1.0%  1h  +0.1%
-   vol 0.7x · $5.8M · on CB
-WLFI   15m  -1.2%  1h  -4.6%
-   vol 0.4x · $5.5M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +4.0%  1h  +5.4%
+   vol 0.6x · $8.5M · on CB
 
-👀 WATCH (46)
-  XCN INJ TIA PUMP HBAR ARB
-  WLD LIGHTER SOL CRV SYRUP
-  RENDER STRK ADA QNT MON AAVE
-  FET PENGU BCH FIL NEAR SPX
-  TAO GRASS USELESS XRP AERO
-  ICP DOT XLM SUI FARTCOIN
-  LINK AVAX LTC ENA DOGE ONDO
-  DASH SHIB ETH XPL JUPITER
-  ELSA BERA
+👀 WATCH (50)
+  GRASS SYRUP LIGHTER HONEY
+  XCN BCH HBAR QNT WLD TIA ARB
+  FET RENDER FARTCOIN PEPE ADA
+  UNI ZEC SPX BERA INJ PUMP
+  VVV LTC ASTER POL NEAR SOL
+  AAVE USELESS SKY ONDO TAO
+  SUI PENGU MON CRV ALGO ENA
+  DOT APT AVAX ICP LINK SHIB
+  ZRO BONK BTC SKL WLFI
 
 15m/1h = price change
 vol = volume vs normal
