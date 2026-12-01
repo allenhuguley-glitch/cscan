@@ -1,45 +1,31 @@
 CRYPTO SCAN
-Tue 9:20 AM CT
-63 flagged · 0 buy signals
+Tue 9:25 AM CT
+37 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (2)
-FIGHT  15m +13.5%  1h +26.2%
-   vol 4.0x · $7.6M · on CB
-VVV    15m  -1.9%  1h  -1.9%
-   vol 3.4x · $12M · on CB
+⚪ THIN (low volume) (2)
+HONEY  15m  +5.8%  1h  +4.4%
+   vol 3.4x · $1.4M · on CB
+DRV    15m  -2.0%  1h  -2.3%
+   vol 1.9x · $2.2M · on CB
 
-⚪ THIN (low volume) (3)
-HONEY  15m  +8.4%  1h  +8.7%
-   vol 0.8x · $1.4M · on CB
-BERA   15m  -2.7%  1h  -2.9%
-   vol 0.3x · $784K · on CB
-DRV    15m  -2.2%  1h  -2.2%
-   vol 7.6x · $2.2M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +3.2%  1h +22.4%
+   vol 1.7x · $7.4M · on CB
+VVV    15m  -1.6%  1h  -1.3%
+   vol 1.0x · $12M · on CB
+PEPE   15m  -1.4%  1h  -1.1%
+   vol 2.0x · $5.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-NEAR   15m  -1.2%  1h  -1.2%
-   vol 0.7x · $22M · on CB
-TRUMP  15m  -1.1%  1h  +4.7%
-   vol 1.2x · $6.0M · on CB
-PEPE   15m  -1.1%  1h  +0.0%
-   vol 0.9x · $5.2M · on CB
-HYPE   15m  -1.1%  1h  -2.0%
-   vol 0.8x · $56M · on CB
-
-👀 WATCH (54)
-  EUL RE XCN CRV ENA PONS ICNT
-  LIGHTER SPX PENGU CVX XPL
-  SENT MON TAO WLD PUMP HBAR
-  ASTER TIA AERO INJ ZRO FET
-  SYRUP USELESS UNI QNT ARB
-  ZEC AVAX SUI SOL LINK
-  FARTCOIN RENDER ADA AAVE
-  DASH ETH TON ONDO STRK ALGO
-  XRP WIF DOT PAXG FIL ICP BNB
-  BCH WLFI SKL
+👀 WATCH (32)
+  RE LIGHTER CVX JUPITER WLFI
+  PUMP ASTER ENA ATOM FARTCOIN
+  XPL SYRUP QNT NEAR ZEC HYPE
+  ICNT ZRO TON PONS MON DASH
+  WIF WLD BERA TRUMP TAO ELSA
+  PAXG FIL BCH XLM
 
 15m/1h = price change
 vol = volume vs normal
