@@ -1,24 +1,38 @@
 CRYPTO SCAN
-Tue 12:35 PM CT
-21 flagged · 2 buy signals
+Tue 12:40 PM CT
+49 flagged · 1 buy signal
 
-🟢 BUY SIGNALS (2)
-FIGHT  15m  +5.0%  1h  +5.0%
-   vol 2.8x · $8.4M · on CB
-ZEC    15m  +1.2%  1h  +2.5%
-   vol 2.5x · $201M · on CB
+🟢 BUY SIGNALS (1)
+ZEC    15m  +2.0%  1h  +2.4%
+   vol 4.3x · $203M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-TRUMP  15m  -1.2%  1h  -3.3%
-   vol 0.6x · $12M · on CB
-WLFI   15m  -1.2%  1h  -4.3%
-   vol 0.4x · $5.6M · on CB
+🟡 AGAINST TREND / FADING (1)
+VVV    15m  +1.9%  1h  +1.2%
+   vol 3.5x · $11M · on CB
 
-👀 WATCH (17)
-  PONS SYRUP VVV ELSA JUPITER
-  EUL SKY TON HONEY LIGHTER
-  XPL SENT DOGE USELESS BCH
-  TIA XCN
+⚪ THIN (low volume) (2)
+PONS   15m  +2.3%  1h  +3.3%
+   vol 1.0x · $997K · on CB
+HONEY  15m  -3.3%  1h +13.0%
+   vol 0.9x · $1.6M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +3.4%  1h  +3.8%
+   vol 0.5x · $8.2M · on CB
+NEAR   15m  +1.7%  1h  +1.5%
+   vol 0.8x · $26M · on CB
+WLFI   15m  -1.2%  1h  -4.6%
+   vol 0.4x · $5.5M · on CB
+
+👀 WATCH (42)
+  SYRUP XCN FIL JUPITER INJ
+  ZRO FARTCOIN USELESS PUMP
+  EUL ARB WLD LIGHTER ICP TIA
+  SUI TAO ENA SOL AERO DOT ADA
+  HBAR FET QNT PENGU BCH AAVE
+  XLM APT ONDO XPL LTC UNI XRP
+  DOGE ETH HYPE AVAX LINK
+  RENDER ELSA
 
 15m/1h = price change
 vol = volume vs normal
