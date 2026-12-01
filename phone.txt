@@ -1,16 +1,27 @@
 CRYPTO SCAN
-Tue 5:45 AM CT
-25 flagged · 0 buy signals
+Tue 5:50 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (25)
-  O USELESS TRUMP HONEY TON
-  LIGHTER VVV BERA FIGHT AAVE
-  JUPITER SKY TIA PONS CVX
-  FARTCOIN RE CRV PAXG ATOM
-  ARB ALGO ADA ICP PEPE
+🟡 AGAINST TREND / FADING (2)
+FIGHT  15m  +4.1%  1h  +3.2%
+   vol 2.6x · $8.3M · on CB
+VVV    15m  -1.5%  1h  -2.2%
+   vol 24.1x · $13M · on CB
+
+⚪ THIN (low volume) (2)
+SKY    15m  +2.4%  1h  +4.0%
+   vol 6.5x · $1.5M · on CB
+EUL    15m  -3.9%  1h  -2.9%
+   vol 0.7x · $3.8M · on CB
+
+👀 WATCH (19)
+  USELESS O ZRO TRUMP WLFI
+  HONEY HYPE TAO SYRUP ARB
+  RENDER RE ATOM JUPITER DRV
+  AVAX PAXG ICP NEAR
 
 15m/1h = price change
 vol = volume vs normal
