@@ -1,25 +1,24 @@
 CRYPTO SCAN
-Tue 5:05 PM CT
-34 flagged · 0 buy signals
+Tue 5:10 PM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-LMTS   15m  +3.1%  1h  +7.0%
-   vol 1.5x · $567K · on CB
+EUL    15m  +2.6%  1h  +5.6%
+   vol 0.5x · $2.7M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m -14.0%  1h  +6.9%
-   vol 1.6x · $13M · on CB
+FIGHT  15m  -2.8%  1h +10.4%
+   vol 0.6x · $14M · on CB
 
-👀 WATCH (32)
-  DRV PEARL PYTH PONS ASTER
-  DOGE QNT WLD WLFI MON ARB
-  ALGO RENDER HYPE HBAR CRV
-  ADA USELESS ETH AVAX HONEY
-  PUMP RE ENA SOL NEAR LINK
-  ZEC BNB ELSA BTC PAXG
+👀 WATCH (27)
+  HONEY LMTS MON CHIP BILL
+  ELSA DOGE PONS DRV ASTER ZRO
+  GRASS HBAR WLD BERA ADA
+  USELESS PUMP ENA ETH ONDO
+  CRV TAO BNB DASH ATOM BTC
 
 15m/1h = price change
 vol = volume vs normal
