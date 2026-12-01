@@ -1,30 +1,28 @@
 CRYPTO SCAN
-Mon 9:30 PM CT
+Mon 9:35 PM CT
 29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-O      15m  +3.5%  1h  -1.4%
-   vol 0.8x · $896K · on CB
-PEPE   15m  +2.5%  1h  +3.0%
-   vol 0.4x · $3.4M · on CB
-HONEY  15m  -2.3%  1h  +0.0%
-   vol 0.5x · $1.0M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (2)
-WLFI   15m  +1.4%  1h  +1.4%
-   vol 0.4x · $5.9M · on CB
-ZEC    15m  -1.0%  1h  -0.4%
-   vol 1.4x · $170M · on CB
+⚪ THIN (low volume) (5)
+O      15m  +3.9%  1h  -1.2%
+   vol 0.1x · $877K · on CB
+PEPE   15m  +3.0%  1h  +3.8%
+   vol 0.9x · $3.5M · on CB
+HONEY  15m  +2.5%  1h  +3.1%
+   vol 0.3x · $1.1M · on CB
+ICNT   15m  -2.1%  1h  -3.7%
+   vol 0.7x · $709K · on CB
+DRV    15m  -2.1%  1h  -0.2%
+   vol 0.2x · $2.2M · on CB
 
 👀 WATCH (24)
-  DRV PONS XCN LIGHTER BERA
-  ELSA KITE EUL FARTCOIN FIGHT
-  BONK ARB HYPE UNI CVX ICNT
-  FET ALGO PRIME SUI SHIB AVAX
-  TIA STRK
+  MON ARB FET ELSA ENA UNI
+  LIGHTER BERA FIGHT EUL BONK
+  AERO PRIME NEAR RENDER SUI
+  ZEC HBAR SKY WLFI LINK LTC
+  DOGE STRK
 
 15m/1h = price change
 vol = volume vs normal
