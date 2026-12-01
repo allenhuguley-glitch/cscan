@@ -1,5 +1,5 @@
 CRYPTO SCAN
-Tue 4:15 AM CT
+Tue 4:20 AM CT
 20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
@@ -7,15 +7,15 @@ Tue 4:15 AM CT
 
 ⚪ THIN (low volume) (2)
 EUL    15m  +3.0%  1h  +1.6%
-   vol 1.1x · $4.2M · on CB
-SKY    15m  +2.1%  1h  +1.8%
-   vol 2.2x · $1.3M · on CB
+   vol 1.1x · $4.3M · on CB
+ICNT   15m  -2.0%  1h  -2.1%
+   vol 13.2x · $586K · on CB
 
 👀 WATCH (18)
-  HONEY PEARL AVNT BERA RENDER
-  FIGHT ICNT SYRUP XCN AERO
-  CRV TON WIF O FIL ONDO HBAR
-  PUMP
+  BERA HONEY SKY PEARL AERO
+  RENDER AVNT SYRUP O WLFI
+  PONS TON WIF WLD ONDO PAXG
+  FET PUMP
 
 15m/1h = price change
 vol = volume vs normal
