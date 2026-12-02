@@ -1,26 +1,26 @@
 CRYPTO SCAN
-Wed 4:25 AM CT
-18 flagged · 0 buy signals
+Wed 4:30 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-WHUF   15m +10.7%  1h  +7.6%
-   vol 6.9x · $935K · on CB
-RARE   15m  -3.9%  1h -10.0%
-   vol 0.8x · $1.0M · on CB
+⚪ THIN (low volume) (1)
+RARE   15m  -3.6%  1h -12.1%
+   vol 0.7x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-RITUAL 15m  +5.6%  1h -12.4%
-   vol 1.4x · $7.3M · on CB
-MON    15m  -2.5%  1h  -0.7%
-   vol 0.5x · $6.9M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+RITUAL 15m +22.8%  1h  -3.5%
+   vol 1.3x · $8.2M · on CB
+FIGHT  15m  -2.3%  1h  +3.8%
+   vol 0.3x · $12M · on CB
+TRUMP  15m  -1.3%  1h  -1.8%
+   vol 0.6x · $12M · on CB
 
-👀 WATCH (14)
-  HONEY SPK BERA FIGHT ZRO ARB
-  SYRUP TRUMP XCN HBAR VVV ENA
-  DOT BCH
+👀 WATCH (15)
+  EUL BERA TREE MON BILL CT
+  ICNT USELESS ARB WHUF WLFI
+  PONS VVV HBAR ALGO
 
 15m/1h = price change
 vol = volume vs normal
