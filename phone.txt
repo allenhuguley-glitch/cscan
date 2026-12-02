@@ -1,25 +1,19 @@
 CRYPTO SCAN
-Tue 11:30 PM CT
-24 flagged · 0 buy signals
+Tue 11:35 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-RITUAL 15m +10.5%  1h +306.2%
-   vol 0.4x · $1.1M · on CB
-EUL    15m  -2.8%  1h  -1.6%
-   vol 0.5x · $2.3M · on CB
-
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.8%  1h  +8.1%
-   vol 0.8x · $14M · on CB
+FIGHT  15m  -1.6%  1h  +8.5%
+   vol 1.0x · $14M · on CB
 
-👀 WATCH (21)
-  CT BERA XCN SYRUP PEARL ICNT
-  HONEY QNT USELESS PONS STRK
-  BILL DOGE LINK PEPE FIL PAXG
-  OP ETH BCH ZEC
+👀 WATCH (22)
+  MON LMTS XCN ICNT USELESS
+  SYRUP VVV TRUMP SPK BERA
+  PONS BILL PEPE PAXG OP DOGE
+  RENDER STRK SPX BTC ATOM XLM
 
 15m/1h = price change
 vol = volume vs normal
