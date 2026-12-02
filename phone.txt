@@ -1,26 +1,30 @@
 CRYPTO SCAN
-Tue 5:55 PM CT
-15 flagged · 0 buy signals
+Tue 6:00 PM CT
+17 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🔴 REAL DROPS (1)
+NEAR   15m  -1.5%  1h  -1.4%
+   vol 3.1x · $29M · on CB
+
 ⚪ THIN (low volume) (2)
-EUL    15m  +3.2%  1h  +5.4%
-   vol 1.9x · $2.8M · on CB
-HONEY  15m  -2.9%  1h  -6.2%
-   vol 0.7x · $1.5M · on CB
+EUL    15m  +2.9%  1h  +4.9%
+   vol 3.1x · $2.9M · on CB
+HONEY  15m  -2.6%  1h  -5.9%
+   vol 0.2x · $1.6M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +4.1%  1h  -2.5%
-   vol 0.9x · $14M · on CB
-NEAR   15m  -1.0%  1h  -0.5%
-   vol 0.7x · $29M · on CB
+VVV    15m  +1.3%  1h  +1.1%
+   vol 1.7x · $8.8M · on CB
+FIGHT  15m  -2.6%  1h  -1.9%
+   vol 0.5x · $14M · on CB
 
-👀 WATCH (11)
-  VVV LMTS TRUMP BILL ZEC
-  USELESS GRASS PEARL RENDER
-  BERA ZRO
+👀 WATCH (12)
+  STRK BILL LMTS WLFI SYRUP
+  LIGHTER OP USELESS GRASS
+  ASTER PAXG RE
 
 15m/1h = price change
 vol = volume vs normal
