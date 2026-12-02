@@ -1,19 +1,28 @@
 CRYPTO SCAN
-Tue 7:25 PM CT
-23 flagged · 0 buy signals
+Tue 7:30 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (4)
+EUL    15m  +3.5%  1h  +3.3%
+   vol 0.4x · $2.5M · on CB
+HONEY  15m  +2.3%  1h  +6.8%
+   vol 0.1x · $1.2M · on CB
 LMTS   15m  -5.1%  1h  -1.3%
    vol 0.6x · $588K · on CB
+PEARL  15m  -2.7%  1h  -3.2%
+   vol 4.4x · $764K · on CB
 
-👀 WATCH (22)
-  HONEY PEARL EUL BERA FIGHT
-  PONS TRUMP STRK ELSA WLFI
-  CHIP PEPE VVV ASTER SPX ARB
-  QNT PAXG OP TAO XCN ALGO
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +6.2%  1h  +3.4%
+   vol 0.3x · $14M · on CB
+
+👀 WATCH (15)
+  WHUF WLFI CT STRK TRUMP PEPE
+  BERA BILL PONS QNT BNB XPL
+  WLD TIA INJ
 
 15m/1h = price change
 vol = volume vs normal
