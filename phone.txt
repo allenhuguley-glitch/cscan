@@ -1,23 +1,23 @@
 CRYPTO SCAN
-Wed 3:00 AM CT
-19 flagged · 1 buy signal
+Wed 3:03 AM CT
+18 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
 FIGHT  15m  +3.7%  1h  +4.3%
    vol 6.4x · $12M · on CB
 
 ⚪ THIN (low volume) (1)
-LMTS   15m  +3.2%  1h  -2.0%
-   vol 0.1x · $651K · on CB
+LMTS   15m  +4.1%  1h  -0.7%
+   vol 0.6x · $652K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
 RITUAL 15m +11.9%  1h +147.2%
-   vol 0.7x · $9.1M · on CB
+   vol 0.7x · $8.7M · on CB
 
-👀 WATCH (16)
-  CT HONEY PONS RARE TRUMP SPK
-  BILL QNT LIGHTER TON BCH
-  CHIP AERO PEARL ATOM SUI
+👀 WATCH (15)
+  HONEY CT PONS RARE TRUMP
+  BERA QNT AAVE LIGHTER SPK
+  BCH ATOM PEARL SUI AERO
 
 15m/1h = price change
 vol = volume vs normal
