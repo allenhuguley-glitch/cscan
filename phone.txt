@@ -1,39 +1,31 @@
 CRYPTO SCAN
-Wed 9:20 AM CT
-62 flagged · 0 buy signals
+Wed 9:25 AM CT
+48 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-ZEC    15m  -1.3%  1h  -1.6%
-   vol 2.9x · $100M · on CB
-TRUMP  15m  -1.3%  1h  -1.0%
-   vol 2.6x · $11M · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  -2.2%  1h  -1.4%
+   vol 3.4x · $654K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-FIGHT  15m  +1.4%  1h -12.3%
-   vol 1.5x · $11M · on CB
-RITUAL 15m -10.7%  1h  -8.9%
-   vol 1.9x · $10M · on CB
-MON    15m  -4.2%  1h  -3.2%
-   vol 1.8x · $7.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+RITUAL 15m  -7.4%  1h -14.9%
+   vol 0.7x · $11M · on CB
+MON    15m  -2.2%  1h  -3.8%
+   vol 1.5x · $7.6M · on CB
 WLFI   15m  -1.5%  1h  -0.8%
    vol 1.2x · $5.3M · on CB
-HYPE   15m  -1.1%  1h  -0.3%
-   vol 1.4x · $27M · on CB
 
-👀 WATCH (55)
-  SENT HONEY PUMP FET PONS
-  STRK ENA ZRO AERO RARE ARB
-  UNI INJ ONDO QNT PEPE
-  FARTCOIN FIL BILL DOT WHUF
-  WLD ATOM OP CT BERA SPK XPL
-  WIF VVV SYRUP APT TAO NEAR
-  SUI HBAR CVX EUL DOGE XLM
-  AAVE ASTER ADA LIGHTER AVAX
-  USELESS LTC ICP ALGO ETC XAN
-  BCH LINK PEARL XCN
+👀 WATCH (44)
+  XAN SENT STRK FET FARTCOIN
+  TREE PONS ALIGN SPK CAP PUMP
+  WIF SYRUP USELESS CVX EUL
+  TRUMP ZRO TON LIGHTER ASTER
+  WLD ATOM ONDO ARB ZEC AERO
+  ENA QNT UNI PEPE DOT AAVE
+  FIGHT ALGO XPL HYPE OP HBAR
+  DOGE XLM AVAX SOL ETH
 
 15m/1h = price change
 vol = volume vs normal
