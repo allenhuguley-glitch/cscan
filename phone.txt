@@ -1,28 +1,27 @@
 CRYPTO SCAN
-Tue 7:15 PM CT
-33 flagged · 0 buy signals
+Tue 7:20 PM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
+⚪ THIN (low volume) (1)
 LMTS   15m  -7.2%  1h  -0.8%
-   vol 8.4x · $579K · on CB
-PONS   15m  -2.7%  1h  -3.3%
-   vol 5.5x · $747K · on CB
+   vol 8.4x · $575K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -7.6%  1h  -0.5%
-   vol 0.8x · $13M · on CB
-TRUMP  15m  -1.1%  1h  +1.3%
-   vol 1.7x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+TRUMP  15m  -2.0%  1h  -0.2%
+   vol 0.5x · $13M · on CB
+FIGHT  15m  -2.0%  1h  +6.0%
+   vol 0.6x · $14M · on CB
+WLFI   15m  -1.9%  1h  +1.9%
+   vol 1.2x · $5.7M · on CB
 
-👀 WATCH (29)
-  MON DRV RE USELESS EUL BERA
-  ZEC ENA NEAR HONEY XRP SPX
-  STRK XLM FIL WLFI AERO HBAR
-  ASTER XPL SOL ETH TIA BTC
-  PEPE SYRUP APT BILL CT
+👀 WATCH (22)
+  EUL PONS DRV RE MON BERA
+  STRK ZEC ELSA CHIP UNI PEPE
+  ARB HBAR ASTER XPL XRP TAO
+  SPX PYTH BILL QNT
 
 15m/1h = price change
 vol = volume vs normal
