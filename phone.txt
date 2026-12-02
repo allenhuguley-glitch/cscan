@@ -1,21 +1,18 @@
 CRYPTO SCAN
-Wed 11:15 AM CT
-30 flagged · 0 buy signals
+Wed 11:20 AM CT
+17 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +6.8%  1h  +8.9%
-   vol 1.2x · $11M · on CB
+RITUAL 15m  -4.0%  1h  +0.8%
+   vol 0.7x · $10M · on CB
 
-👀 WATCH (29)
-  WHUF BILL AMP XAN PONS
-  USELESS SPK FIL DRV ALIGN
-  HYPE QNT AERO PEPE ETH BTC
-  SOL ZEC LIGHTER RARE ADA UNI
-  NEAR TAO WIF ASTER HONEY OP
-  ATOM
+👀 WATCH (16)
+  HONEY WHUF USELESS SPK XAN
+  LIGHTER VVV PONS DRV PEARL
+  WIF EUL BTC LTC ETH ALGO
 
 15m/1h = price change
 vol = volume vs normal
