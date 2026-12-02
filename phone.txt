@@ -1,24 +1,26 @@
 CRYPTO SCAN
-Wed 4:40 PM CT
-17 flagged · 0 buy signals
+Wed 4:45 PM CT
+21 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+MON    15m  +1.2%  1h  +1.5%
+   vol 2.3x · $7.9M · on CB
 
 ⚪ THIN (low volume) (2)
-BILL   15m  +3.2%  1h  +4.1%
-   vol 2.6x · $1.5M · on CB
-EUL    15m  +2.4%  1h  +3.3%
-   vol 0.4x · $1.3M · on CB
+BILL   15m  +4.8%  1h  +7.9%
+   vol 2.1x · $1.5M · on CB
+AURORA 15m  -2.1%  1h -11.2%
+   vol 0.0x · $439K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +1.7%  1h  +3.6%
-   vol 0.5x · $12M · on CB
+FIGHT  15m  +1.6%  1h  +2.8%
+   vol 1.5x · $11M · on CB
 
-👀 WATCH (14)
-  ALIGN PONS ELSA LIGHTER
-  PEARL XAN WLFI VVV RARE TON
-  SPK AURORA DOT CAP
+👀 WATCH (17)
+  HONEY EUL PEARL LIGHTER
+  USELESS NEAR ALIGN CAP
+  RITUAL TON APE SPK TRUMP BNB
+  DOGE HBAR PONS
 
 15m/1h = price change
 vol = volume vs normal
