@@ -1,20 +1,22 @@
 CRYPTO SCAN
-Wed 12:25 AM CT
-25 flagged · 0 buy signals
+Wed 12:30 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +3.0%  1h  -1.3%
-   vol 0.2x · $14M · on CB
+⚪ THIN (low volume) (3)
+RITUAL 15m +27.3%  1h +41.6%
+   vol 1.8x · $1.8M · on CB
+RARE   15m  +7.8%  1h +11.2%
+   vol 1.4x · $430K · on CB
+HONEY  15m  +2.5%  1h  -2.3%
+   vol 1.2x · $836K · on CB
 
-👀 WATCH (24)
-  MON BERA ICNT RITUAL RE WLFI
-  HONEY STRK USELESS PONS WIF
-  ATOM SPX FET WLD SUI NEAR
-  ENA XLM XRP AAVE BNB LTC
-  BILL
+👀 WATCH (16)
+  BERA EUL ICNT LMTS CT MON
+  ZEC WLFI SPK PEARL BCH ASTER
+  HBAR ICP BNB WIF
 
 15m/1h = price change
 vol = volume vs normal
