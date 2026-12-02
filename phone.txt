@@ -1,32 +1,32 @@
 CRYPTO SCAN
-Tue 6:25 PM CT
-18 flagged · 0 buy signals
+Tue 6:30 PM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-ZEC    15m  -1.4%  1h  -1.4%
-   vol 3.9x · $156M · on CB
+🟡 AGAINST TREND / FADING (1)
+TRUMP  15m  +1.3%  1h  +0.4%
+   vol 3.1x · $13M · on CB
 
 ⚪ THIN (low volume) (2)
-LMTS   15m  +3.2%  1h  +0.6%
-   vol 3.7x · $573K · on CB
-HONEY  15m  -4.4%  1h -13.9%
-   vol 4.7x · $1.4M · on CB
+LMTS   15m  +2.8%  1h  +2.3%
+   vol 2.2x · $584K · on CB
+HONEY  15m  -5.4%  1h -13.5%
+   vol 2.9x · $1.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-WLFI   15m  +2.3%  1h  +2.0%
-   vol 0.8x · $5.6M · on CB
-TRUMP  15m  +1.5%  1h  +0.3%
-   vol 1.5x · $13M · on CB
-FIGHT  15m  -1.9%  1h  -6.2%
-   vol 1.0x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  +2.3%  1h +11.2%
+   vol 1.0x · $14M · on CB
+ZEC    15m  -1.1%  1h  -1.4%
+   vol 1.3x · $156M · on CB
 
-👀 WATCH (12)
-  EUL BERA DRV NEAR ZRO
-  USELESS MON XCN DASH AVAX
-  ATOM SOL
+👀 WATCH (31)
+  BILL EUL BERA ZRO WLFI PEARL
+  RE ELSA NEAR VVV USELESS ENA
+  XCN MON SKL DRV HYPE PYTH
+  WLD TAO INJ SUI BCH XLM ADA
+  SPX AVAX ALGO DOT SOL ATOM
 
 15m/1h = price change
 vol = volume vs normal
