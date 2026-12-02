@@ -1,2 +1,2 @@
 open_time,coin,entry,entry_spread_pct,tp,sl,status,exit_time,exit,exit_spread_pct,reason,net_$,total_cost_pct
-2026-12-02T00:05:53+00:00,EUL,1.171,1.03,1.22955,1.14758,OPEN,,,,,,
+2026-12-02T00:05:53+00:00,EUL,1.171,1.03,1.22955,1.14758,CLOSED,2026-12-02T00:20:56+00:00,1.14758,0.175,stop,-0.3782,3.005
