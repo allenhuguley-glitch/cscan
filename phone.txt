@@ -1,30 +1,26 @@
 CRYPTO SCAN
-Wed 11:05 AM CT
-34 flagged · 0 buy signals
+Wed 11:10 AM CT
+34 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+RITUAL 15m +18.5%  1h  +2.5%
+   vol 2.8x · $11M · on CB
 
-⚪ THIN (low volume) (2)
-USELESS 15m  +3.8%  1h  +4.8%
-   vol 3.9x · $3.4M · on CB
-WHUF   15m  -3.5%  1h  -2.4%
-   vol 0.0x · $1.1M · on CB
+⚪ THIN (low volume) (1)
+WHUF   15m  -2.4%  1h  +1.7%
+   vol 0.1x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-RITUAL 15m  +8.5%  1h  -8.3%
-   vol 0.3x · $10M · on CB
-FIGHT  15m  +3.8%  1h  +8.6%
-   vol 0.5x · $11M · on CB
-MON    15m  +1.0%  1h  +2.2%
-   vol 0.9x · $8.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  +2.8%  1h +13.3%
+   vol 0.7x · $12M · on CB
 
-👀 WATCH (29)
-  PONS ALGO WLFI AERO SENT XPL
-  ARB TRUMP AMP ALIGN ADA ZRO
-  WIF NEAR FIL CAP XCN SPK
-  HYPE ZEC CT ENA QNT CVX WLD
-  ONDO ETH BTC UNI
+👀 WATCH (31)
+  USELESS HONEY BILL ALGO PONS
+  RARE SPK DRV AMP ALIGN FIL
+  AERO WIF PEARL ZEC BTC ARB
+  ADA LIGHTER WLFI SUI NEAR
+  MON ETH ENA XRP TAO XPL DOGE
+  TRUMP BNB
 
 15m/1h = price change
 vol = volume vs normal
