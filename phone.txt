@@ -1,26 +1,35 @@
 CRYPTO SCAN
-Wed 1:10 PM CT
-31 flagged · 0 buy signals
+Wed 1:15 PM CT
+41 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🟡 AGAINST TREND / FADING (2)
+MON    15m  +1.3%  1h  +1.6%
+   vol 2.6x · $8.2M · on CB
+HYPE   15m  +1.2%  1h  +1.0%
+   vol 2.4x · $32M · on CB
+
 ⚪ THIN (low volume) (2)
-ALIGN  15m  +4.6%  1h  +4.2%
-   vol 12.9x · $744K · on CB
-APE    15m  +3.9%  1h  -5.0%
-   vol 2.8x · $1.1M · on CB
+USELESS 15m  +2.5%  1h  +2.3%
+   vol 1.0x · $3.6M · on CB
+AMP    15m  -2.1%  1h  -1.8%
+   vol 3.0x · $756K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -3.1%  1h +11.0%
-   vol 0.5x · $12M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+RITUAL 15m  +2.6%  1h  -0.8%
+   vol 0.6x · $10.0M · on CB
+ZEC    15m  +1.1%  1h  +0.6%
+   vol 0.7x · $95M · on CB
 
-👀 WATCH (28)
-  USELESS RARE PONS BILL SPK
-  WHUF ZEC PUMP AMP WLFI EUL
-  CT HONEY XAN HYPE ENA CTR
-  TAO NEAR SUI BTC INJ LTC WIF
-  BCH BNB STRK ASTER
+👀 WATCH (35)
+  PONS PUMP FARTCOIN TAO SPK
+  WHUF SOL UNI NEAR ARB FET
+  ALIGN EUL DOGE ETH BILL XRP
+  XAN WLD XLM AAVE CT VVV ONDO
+  ENA BTC AVAX DOT XPL BERA
+  LTC PEPE SENT PAXG BCH
 
 15m/1h = price change
 vol = volume vs normal
