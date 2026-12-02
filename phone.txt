@@ -1,24 +1,31 @@
 CRYPTO SCAN
-Wed 5:45 AM CT
-27 flagged · 0 buy signals
+Wed 5:50 AM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-RITUAL 15m  -5.6%  1h -39.2%
-   vol 3.3x · $6.0M · on CB
+🟡 AGAINST TREND / FADING (2)
+NEAR   15m  +1.1%  1h  +2.0%
+   vol 3.9x · $25M · on CB
+RITUAL 15m  +9.6%  1h -36.8%
+   vol 2.0x · $5.8M · on CB
+
+⚪ THIN (low volume) (1)
+HONEY  15m  -2.2%  1h  -4.2%
+   vol 1.8x · $745K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -5.0%  1h  -7.0%
-   vol 0.9x · $12M · on CB
+FIGHT  15m  -4.1%  1h  -7.7%
+   vol 1.8x · $12M · on CB
 
-👀 WATCH (25)
-  CT EUL WHUF NEAR HONEY MON
-  XAN RARE PEARL PONS CHIP
-  ALGO RENDER PUMP SKY ATOM
-  ICNT ASTER WLD AAVE TAO BNB
-  DOT HYPE DOGE
+👀 WATCH (32)
+  WHUF RARE CT UNI OP TRUMP
+  RENDER PONS TAO VVV SUI ICNT
+  ONDO ENA ARB AERO AAVE ALGO
+  ADA EUL SOL ETH XLM AVAX
+  DOGE BTC ZRO BNB APT SYRUP
+  ASTER LTC
 
 15m/1h = price change
 vol = volume vs normal
