@@ -1,45 +1,32 @@
 CRYPTO SCAN
-Wed 8:55 AM CT
-56 flagged · 0 buy signals
+Wed 9:00 AM CT
+42 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (3)
-HYPE   15m  +1.4%  1h  +1.1%
-   vol 2.5x · $28M · on CB
-NEAR   15m  +1.1%  1h  +0.7%
-   vol 5.1x · $24M · on CB
-ZEC    15m  +1.0%  1h  +0.2%
-   vol 4.8x · $101M · on CB
-
-⚪ THIN (low volume) (4)
-PONS   15m  +3.2%  1h  +3.0%
-   vol 3.1x · $700K · on CB
-HONEY  15m  +2.1%  1h  -0.4%
-   vol 0.1x · $689K · on CB
-RARE   15m  -2.8%  1h  +1.1%
-   vol 0.5x · $1.2M · on CB
+⚪ THIN (low volume) (2)
+PONS   15m  +2.8%  1h  +2.8%
+   vol 3.0x · $706K · on CB
 LMTS   15m  -2.2%  1h  -3.5%
-   vol 0.1x · $443K · on CB
+   vol 0.1x · $440K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-WLFI   15m  +1.4%  1h  +3.6%
-   vol 0.3x · $5.5M · on CB
-FIGHT  15m  -9.5%  1h  -4.9%
-   vol 0.6x · $11M · on CB
-RITUAL 15m  -1.8%  1h +12.1%
-   vol 0.7x · $11M · on CB
+RITUAL 15m  +1.3%  1h  +4.6%
+   vol 0.4x · $11M · on CB
+FIGHT  15m  -4.4%  1h  -7.1%
+   vol 1.0x · $11M · on CB
+MON    15m  -1.1%  1h  +3.3%
+   vol 0.3x · $7.9M · on CB
 
-👀 WATCH (46)
-  ENA VVV INJ WLD SENT UNI ZRO
-  FIL AERO PUMP TAO TRUMP FET
-  XAN AAVE APT XLM MON STRK
-  CAP ONDO ATOM SUI LINK AVAX
-  SPK DOT XRP HBAR SOL ETH BTC
-  ASTER DOGE CT XPL LTC
-  USELESS TON DRV BERA ADA
-  LIGHTER ALGO ICP SYRUP
+👀 WATCH (37)
+  SENT ALIGN ZRO TREE XAN BERA
+  BILL XPL STRK HYPE WLD VVV
+  SPK NEAR ASTER LIGHTER INJ
+  ENA WIF PEPE TON PUMP DRV
+  TAO FET TRUMP ONDO XLM ICP
+  SOL CAP DOT ALGO SUI DOGE
+  WLFI SYRUP
 
 15m/1h = price change
 vol = volume vs normal
