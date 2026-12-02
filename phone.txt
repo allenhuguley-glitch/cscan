@@ -1,28 +1,31 @@
 CRYPTO SCAN
-Wed 2:10 AM CT
-55 flagged · 0 buy signals
+Wed 2:15 AM CT
+50 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-RITUAL 15m  +5.5%  1h  +7.8%
-   vol 0.6x · $3.3M · on CB
-EUL    15m  -2.4%  1h  -1.8%
-   vol 3.8x · $1.9M · on CB
-RARE   15m  -2.0%  1h  -0.2%
-   vol 0.7x · $825K · on CB
+RITUAL 15m +13.1%  1h +14.5%
+   vol 0.8x · $3.8M · on CB
+RARE   15m  -3.4%  1h  -2.9%
+   vol 0.4x · $831K · on CB
+EUL    15m  -2.4%  1h  -2.0%
+   vol 4.3x · $1.8M · on CB
 
-👀 WATCH (52)
-  PONS CT ENA QNT PUMP TAO UNI
-  SPK AERO HONEY APT STRK FIL
-  WLD FET ADA SUI ALGO AVAX
-  SOL INJ ARB PEPE NEAR ONDO
-  DASH XRP RENDER WLFI ATOM
-  ETH ZEC DOT AAVE LINK
-  USELESS SYRUP BILL TON XLM
-  DOGE OP ZRO XPL WIF BCH RE
-  CHIP BTC FIGHT VVV PAXG
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.4%  1h  +0.3%
+   vol 0.8x · $11M · on CB
+
+👀 WATCH (46)
+  CT ICNT SPK PUMP ENA QNT WLD
+  FET ARB UNI AERO DASH TAO
+  BILL APT FIL VVV ATOM ADA
+  SOL XRP ONDO SUI AVAX TON
+  AAVE MON SYRUP USELESS DOGE
+  INJ XPL ZEC ETH PEPE ALGO
+  BCH XLM DOT RE RENDER NEAR
+  LINK CHIP ZRO ASTER
 
 15m/1h = price change
 vol = volume vs normal
