@@ -1,28 +1,31 @@
 CRYPTO SCAN
-Wed 6:30 AM CT
-31 flagged · 0 buy signals
+Wed 6:35 AM CT
+27 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🟡 AGAINST TREND / FADING (1)
+FIGHT  15m  -3.1%  1h  -7.1%
+   vol 3.4x · $11M · on CB
+
 ⚪ THIN (low volume) (1)
-WHUF   15m  +3.2%  1h  -3.2%
-   vol 0.0x · $954K · on CB
+RARE   15m  +2.6%  1h  +2.7%
+   vol 4.7x · $1.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-RITUAL 15m +14.2%  1h  -5.6%
-   vol 0.1x · $7.1M · on CB
-WLFI   15m  +1.7%  1h  +0.9%
-   vol 0.6x · $5.6M · on CB
-FIGHT  15m  -4.5%  1h  -7.7%
-   vol 1.6x · $12M · on CB
+RITUAL 15m +27.3%  1h +24.4%
+   vol 0.7x · $7.8M · on CB
+WLFI   15m  +2.2%  1h  +1.8%
+   vol 1.5x · $5.6M · on CB
+TRUMP  15m  +1.2%  1h  +2.7%
+   vol 0.7x · $12M · on CB
 
-👀 WATCH (27)
-  TON HONEY BILL TRUMP MON CT
-  EUL TREE SENT XAN INJ SYRUP
-  SKY PONS BONK UNI LTC WLD
-  BTC ETH AAVE DRV VVV OP ICP
-  ZRO QNT
+👀 WATCH (22)
+  SENT BILL HONEY WHUF TREE CT
+  VVV EUL SYRUP XAN CHIP MON
+  STRK WIF HBAR DOT TON ALGO
+  RENDER ICP ZRO ASTER
 
 15m/1h = price change
 vol = volume vs normal
