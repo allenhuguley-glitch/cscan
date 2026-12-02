@@ -1,33 +1,30 @@
 CRYPTO SCAN
-Wed 11:00 AM CT
-27 flagged · 0 buy signals
+Wed 11:05 AM CT
+34 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-MON    15m  +1.3%  1h  +1.4%
-   vol 5.8x · $7.9M · on CB
-
-⚪ THIN (low volume) (3)
-USELESS 15m  +2.3%  1h  +2.9%
-   vol 2.8x · $3.2M · on CB
+⚪ THIN (low volume) (2)
+USELESS 15m  +3.8%  1h  +4.8%
+   vol 3.9x · $3.4M · on CB
 WHUF   15m  -3.5%  1h  -2.4%
    vol 0.0x · $1.1M · on CB
-AMP    15m  -2.9%  1h  -2.3%
-   vol 0.2x · $686K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +5.2%  1h  +7.5%
-   vol 1.2x · $12M · on CB
-RITUAL 15m  -1.6%  1h  -8.5%
-   vol 0.4x · $9.6M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+RITUAL 15m  +8.5%  1h  -8.3%
+   vol 0.3x · $10M · on CB
+FIGHT  15m  +3.8%  1h  +8.6%
+   vol 0.5x · $11M · on CB
+MON    15m  +1.0%  1h  +2.2%
+   vol 0.9x · $8.0M · on CB
 
-👀 WATCH (21)
-  BILL EUL TREE WLFI VVV SPK
-  BERA XCN INJ SENT ZRO
-  FARTCOIN CT CVX WLD ALGO QNT
-  DOT TAO ATOM HYPE
+👀 WATCH (29)
+  PONS ALGO WLFI AERO SENT XPL
+  ARB TRUMP AMP ALIGN ADA ZRO
+  WIF NEAR FIL CAP XCN SPK
+  HYPE ZEC CT ENA QNT CVX WLD
+  ONDO ETH BTC UNI
 
 15m/1h = price change
 vol = volume vs normal
