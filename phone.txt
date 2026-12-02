@@ -1,26 +1,25 @@
 CRYPTO SCAN
-Wed 6:15 AM CT
-28 flagged · 0 buy signals
+Wed 6:20 AM CT
+35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-RARE   15m  +3.0%  1h  -0.1%
-   vol 0.5x · $1.0M · on CB
-HONEY  15m  +2.7%  1h  -4.9%
-   vol 0.4x · $748K · on CB
+⚪ THIN (low volume) (1)
+HONEY  15m  +3.5%  1h  -3.8%
+   vol 0.8x · $752K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m -13.1%  1h -26.1%
-   vol 1.6x · $5.8M · on CB
+RITUAL 15m -13.7%  1h -15.6%
+   vol 1.4x · $6.1M · on CB
 
-👀 WATCH (25)
-  USELESS TON EUL QNT CT SYRUP
-  WHUF WLFI UNI PEARL MON BERA
-  SKY VVV ICNT STRK INJ ZRO
-  TAO AAVE APT LTC ONDO ADA
-  DOT
+👀 WATCH (33)
+  CT XAN EUL USELESS BILL TON
+  WHUF SYRUP TRUMP SKY PONS
+  UNI ENA WIF SENT RARE ARB
+  INJ PEARL PUMP WLFI OP ZRO
+  DOGE LTC AERO RENDER ZEC ADA
+  AAVE VVV STRK ONDO
 
 15m/1h = price change
 vol = volume vs normal
