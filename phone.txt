@@ -1,30 +1,26 @@
 CRYPTO SCAN
-Wed 10:35 AM CT
-22 flagged · 0 buy signals
+Wed 10:40 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m +10.5%  1h +10.1%
-   vol 6.7x · $11M · on CB
+⚪ THIN (low volume) (2)
+WHUF   15m  +2.9%  1h +19.4%
+   vol 2.3x · $1.2M · on CB
+AMP    15m  -7.7%  1h  +9.6%
+   vol 0.4x · $613K · on CB
 
-⚪ THIN (low volume) (3)
-WHUF   15m  +2.4%  1h +15.7%
-   vol 0.4x · $1.1M · on CB
-BILL   15m  +2.3%  1h  +7.8%
-   vol 5.9x · $858K · on CB
-AMP    15m  -7.4%  1h +12.5%
-   vol 1.0x · $619K · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  +3.4%  1h  +1.7%
+   vol 1.7x · $11M · on CB
+MON    15m  -1.3%  1h  -0.8%
+   vol 0.5x · $7.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  -5.5%  1h -22.0%
-   vol 0.6x · $9.1M · on CB
-
-👀 WATCH (17)
-  USELESS PONS EUL CT XCN
-  ALIGN XAN WLFI FIL PEARL APT
-  HBAR ARB OP ICP FARTCOIN XRP
+👀 WATCH (16)
+  USELESS HONEY PONS PEPE XCN
+  CT ALIGN ARB XAN WLFI EUL
+  TREE HBAR OP ICP BILL
 
 15m/1h = price change
 vol = volume vs normal
