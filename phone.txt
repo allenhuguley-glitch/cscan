@@ -1,25 +1,27 @@
 CRYPTO SCAN
-Wed 5:00 PM CT
-22 flagged · 0 buy signals
+Wed 5:05 PM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-AURORA 15m  -3.1%  1h  -4.6%
-   vol 0.3x · $439K · on CB
+BILL   15m  -4.7%  1h  +4.3%
+   vol 2.2x · $1.7M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.2%  1h  +5.8%
-   vol 1.4x · $11M · on CB
-RITUAL 15m  -2.7%  1h  -3.7%
-   vol 0.5x · $11M · on CB
+FIGHT  15m  +4.2%  1h  +7.5%
+   vol 0.4x · $11M · on CB
+MON    15m  -1.2%  1h  -0.5%
+   vol 0.7x · $7.9M · on CB
 
-👀 WATCH (19)
-  EUL RARE APE PONS ELSA HONEY
-  WLFI BERA PEARL BILL CAP VVV
-  SPK STRK ALIGN QNT FET
-  FARTCOIN LIGHTER
+👀 WATCH (29)
+  WLFI APE PONS HONEY BERA FET
+  STRK RITUAL RARE NEAR PEARL
+  FIL USELESS UNI TAO VVV
+  AURORA EUL CAP FARTCOIN ENA
+  SPK ADA ETH DOT LTC XPL ZRO
+  BNB
 
 15m/1h = price change
 vol = volume vs normal
