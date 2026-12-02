@@ -1,21 +1,21 @@
 CRYPTO SCAN
-Wed 4:25 PM CT
-21 flagged · 0 buy signals
+Wed 4:30 PM CT
+13 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +1.9%  1h  -3.2%
-   vol 0.1x · $10M · on CB
-RITUAL 15m  -1.6%  1h  -6.1%
-   vol 0.2x · $12M · on CB
+⚪ THIN (low volume) (1)
+AURORA 15m  -2.2%  1h -17.3%
+   vol 0.1x · $436K · on CB
 
-👀 WATCH (19)
-  AURORA AMP EUL WLFI RARE ZEC
-  APE XAN SENT PONS ENA SPK
-  QNT FET BILL AERO BERA XPL
-  LINK
+⚪ MOVED, NO VOLUME SPIKE (1)
+RITUAL 15m  -3.0%  1h  -0.7%
+   vol 0.5x · $12M · on CB
+
+👀 WATCH (11)
+  EUL WLFI RARE FIGHT BERA XAN
+  AERO PONS QNT AMP XPL
 
 15m/1h = price change
 vol = volume vs normal
