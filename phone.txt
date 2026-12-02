@@ -1,27 +1,21 @@
 CRYPTO SCAN
-Tue 11:20 PM CT
-24 flagged · 0 buy signals
+Tue 11:25 PM CT
+17 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +3.1%  1h +10.2%
+   vol 2.7x · $14M · on CB
 
-⚪ THIN (low volume) (3)
-RITUAL 15m +17.3%  1h +294.5%
-   vol 0.4x · $982K · on CB
-CT     15m  +2.0%  1h  +2.4%
-   vol 36.2x · $601K · on CB
+⚪ THIN (low volume) (2)
+RITUAL 15m  +6.1%  1h +288.7%
+   vol 0.2x · $999K · on CB
 BERA   15m  -2.8%  1h  -0.9%
    vol 0.4x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.6%  1h  +7.6%
-   vol 1.2x · $14M · on CB
-
-👀 WATCH (20)
-  HONEY PEARL ZEC EUL USELESS
-  INJ TRUMP ASTER WLD SPK BCH
-  AVAX QNT SOL ETH FIL PAXG
-  TAO LINK XRP
+👀 WATCH (14)
+  CT EUL PEARL ZEC USELESS XCN
+  OP AVAX SPX ALGO ONDO TAO
+  QNT ZRO
 
 15m/1h = price change
 vol = volume vs normal
