@@ -1,19 +1,26 @@
 CRYPTO SCAN
-Wed 9:35 AM CT
-20 flagged · 0 buy signals
+Wed 9:40 AM CT
+27 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +8.7%  1h  -3.6%
-   vol 1.2x · $11M · on CB
+⚪ THIN (low volume) (1)
+CAP    15m  +2.3%  1h  +0.8%
+   vol 0.7x · $588K · on CB
 
-👀 WATCH (19)
-  XAN CAP HONEY RARE USELESS
-  TREE MON SPK ALIGN SENT PUMP
-  CHIP FIGHT LTC ONDO PAXG
-  HBAR XCN ASTER
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  +7.7%  1h  -2.9%
+   vol 0.6x · $11M · on CB
+RITUAL 15m  +5.1%  1h  -3.3%
+   vol 1.1x · $11M · on CB
+
+👀 WATCH (24)
+  XAN RARE HONEY ALIGN USELESS
+  SPK AERO HYPE CHIP ENA QNT
+  XPL ICNT INJ CVX FET SUI
+  BILL DOGE XLM HBAR APT ASTER
+  XCN
 
 15m/1h = price change
 vol = volume vs normal
