@@ -1,30 +1,31 @@
 CRYPTO SCAN
-Wed 2:30 PM CT
-29 flagged · 1 buy signal
+Wed 2:35 PM CT
+28 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-NEAR   15m  +4.3%  1h  +5.9%
-   vol 4.7x · $22M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (3)
-APE    15m  +5.0%  1h  -0.7%
-   vol 1.2x · $2.2M · on CB
-BILL   15m  +3.3%  1h  +4.8%
-   vol 1.0x · $1.2M · on CB
-WHUF   15m  +2.7%  1h  -2.6%
-   vol 1.3x · $989K · on CB
+🟡 AGAINST TREND / FADING (2)
+RITUAL 15m  -6.1%  1h  +6.4%
+   vol 2.0x · $11M · on CB
+NEAR   15m  +3.0%  1h  +5.5%
+   vol 2.8x · $22M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-RITUAL 15m  +7.3%  1h  +4.9%
-   vol 0.7x · $11M · on CB
-MON    15m  +1.4%  1h  +1.2%
-   vol 0.8x · $8.1M · on CB
+⚪ THIN (low volume) (2)
+BILL   15m  +3.1%  1h  +4.4%
+   vol 1.9x · $1.2M · on CB
+APE    15m  +2.9%  1h  +0.0%
+   vol 0.9x · $2.2M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (1)
+MON    15m  +1.1%  1h  +1.1%
+   vol 0.5x · $8.1M · on CB
 
 👀 WATCH (23)
-  INJ STRK ALIGN ENA WLFI
-  FARTCOIN PONS SUI FIGHT AMP
-  EUL WLD ARB ADA XPL HBAR FIL
-  ZEC ETC ATOM HONEY QNT ICP
+  HONEY PONS STRK ALIGN WLD
+  FIGHT ENA WIF HBAR WLFI XAN
+  INJ ICP RARE SENT ETC FIL
+  ARB ASTER BCH SPK CVX ATOM
 
 15m/1h = price change
 vol = volume vs normal
