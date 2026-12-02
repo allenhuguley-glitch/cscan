@@ -1,31 +1,33 @@
 CRYPTO SCAN
-Wed 2:15 AM CT
-50 flagged · 0 buy signals
+Wed 2:20 AM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-RITUAL 15m +13.1%  1h +14.5%
-   vol 0.8x · $3.8M · on CB
-RARE   15m  -3.4%  1h  -2.9%
-   vol 0.4x · $831K · on CB
-EUL    15m  -2.4%  1h  -2.0%
-   vol 4.3x · $1.8M · on CB
+⚪ THIN (low volume) (4)
+RITUAL 15m +31.6%  1h +37.5%
+   vol 1.8x · $4.5M · on CB
+EUL    15m  -3.2%  1h  -4.9%
+   vol 5.8x · $1.8M · on CB
+RARE   15m  -2.7%  1h  -1.3%
+   vol 0.7x · $840K · on CB
+BILL   15m  -2.2%  1h  +5.1%
+   vol 0.5x · $797K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.4%  1h  +0.3%
-   vol 0.8x · $11M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  -5.2%  1h  +0.1%
+   vol 1.3x · $11M · on CB
+MON    15m  -1.5%  1h  -0.3%
+   vol 1.0x · $5.7M · on CB
 
-👀 WATCH (46)
-  CT ICNT SPK PUMP ENA QNT WLD
-  FET ARB UNI AERO DASH TAO
-  BILL APT FIL VVV ATOM ADA
-  SOL XRP ONDO SUI AVAX TON
-  AAVE MON SYRUP USELESS DOGE
-  INJ XPL ZEC ETH PEPE ALGO
-  BCH XLM DOT RE RENDER NEAR
-  LINK CHIP ZRO ASTER
+👀 WATCH (30)
+  ICNT CT WLFI AERO WLD
+  USELESS HONEY DASH APT ATOM
+  SPK FET STRK PUMP BCH DOT RE
+  SYRUP LIGHTER WIF BERA CHIP
+  AAVE PEPE VVV INJ ALGO UNI
+  PONS RENDER
 
 15m/1h = price change
 vol = volume vs normal
