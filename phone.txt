@@ -1,22 +1,28 @@
 CRYPTO SCAN
-Wed 7:45 AM CT
-40 flagged · 0 buy signals
+Wed 7:50 AM CT
+31 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-WHUF   15m  -2.5%  1h  +0.3%
-   vol 1.9x · $910K · on CB
+⚪ THIN (low volume) (2)
+WHUF   15m  -4.2%  1h  -4.5%
+   vol 0.1x · $928K · on CB
+XAN    15m  -2.5%  1h  +0.8%
+   vol 0.4x · $648K · on CB
 
-👀 WATCH (39)
-  LMTS XAN EUL SENT MON FIGHT
-  QNT SKY PAXG CAP VVV PEARL
-  RARE TON XCN USELESS ARB WIF
-  ENA OP FET DOGE ALGO APT INJ
-  AAVE XPL SUI ADA PUMP SOL
-  DOT PONS ICP AVAX BNB HYPE
-  ETH BTC
+⚪ MOVED, NO VOLUME SPIKE (2)
+RITUAL 15m  -4.5%  1h +10.9%
+   vol 0.1x · $9.1M · on CB
+FIGHT  15m  -2.4%  1h  -9.7%
+   vol 0.2x · $11M · on CB
+
+👀 WATCH (27)
+  FIL CAP EUL SENT QNT LMTS
+  PAXG PONS USELESS RARE HONEY
+  CT MON ARB WLFI ENA OP PUMP
+  PEPE XCN WIF DOGE AAVE SUI
+  ATOM AVAX ADA
 
 15m/1h = price change
 vol = volume vs normal
