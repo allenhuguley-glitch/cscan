@@ -1,30 +1,28 @@
 CRYPTO SCAN
-Wed 5:30 PM CT
-33 flagged · 0 buy signals
+Wed 5:35 PM CT
+34 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +1.4%  1h  +4.7%
+   vol 2.1x · $10M · on CB
 
-⚪ THIN (low volume) (4)
-DIMO   15m  +6.8%  1h  +1.9%
-   vol 1.7x · $397K · on CB
-BILL   15m  -4.5%  1h  +0.5%
-   vol 1.2x · $2.0M · on CB
-AURORA 15m  -2.4%  1h  -4.0%
-   vol 0.3x · $444K · on CB
-PEARL  15m  -2.2%  1h  -5.4%
-   vol 14.2x · $966K · on CB
+⚪ THIN (low volume) (2)
+DIMO   15m  +6.0%  1h  +3.0%
+   vol 0.9x · $405K · on CB
+PEARL  15m  -2.9%  1h  -5.9%
+   vol 11.0x · $1.0M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  -1.4%  1h  -2.1%
+RITUAL 15m  -2.0%  1h  -5.6%
    vol 0.8x · $12M · on CB
 
-👀 WATCH (28)
-  HONEY APE LIGHTER ARB FIGHT
-  TREE APT UNI SUI AERO HYPE
-  PEPE ENA SOL INJ ELSA DOT
-  TON NEAR STRK DRV XAN ETH
-  FARTCOIN PUMP ONDO AAVE CT
+👀 WATCH (30)
+  HONEY APE SENT AURORA BILL
+  ZRO STRK HYPE APT INJ AERO
+  PEPE ARB FIL DRV NEAR UNI
+  TREE AVAX BERA SOL AAVE
+  TRUMP ZEC ICP XAN PAXG BNB
+  ONDO QNT
 
 15m/1h = price change
 vol = volume vs normal
