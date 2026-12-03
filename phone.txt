@@ -1,88 +1,75 @@
 CRYPTO SCAN
-Thu 3:25 PM CT
-72 flagged · 15 buy signals
+Thu 3:30 PM CT
+70 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (15)
-ENA    15m  +5.2%  1h  +5.7%
-   vol 4.8x · $12M · on CB
-HYPE   15m  +4.0%  1h  +4.1%
-   vol 4.2x · $147M · on CB
-NEAR   15m  +3.5%  1h  +6.3%
-   vol 3.1x · $81M · on CB
-SUI    15m  +3.4%  1h  +4.1%
-   vol 8.8x · $30M · on CB
-PEPE   15m  +3.4%  1h  +4.0%
-   vol 2.6x · $7.0M · on CB
-DOGE   15m  +3.3%  1h  +3.9%
-   vol 6.4x · $12M · on CB
-ETH    15m  +3.3%  1h  +3.4%
-   vol 4.9x · $802M · on CB
-AAVE   15m  +3.2%  1h  +4.0%
-   vol 6.1x · $6.5M · on CB
-AVAX   15m  +3.2%  1h  +3.6%
-   vol 5.1x · $9.6M · on CB
-VVV    15m  +3.2%  1h  +3.5%
-   vol 3.2x · $19M · on CB
-  +5 more
+🟢 BUY SIGNALS
+  none right now
 
-🟡 AGAINST TREND / FADING (12)
-USELESS 15m  +7.2%  1h  +7.4%
-   vol 6.2x · $5.4M · on CB
-LIGHTER 15m  +4.6%  1h  +3.5%
-   vol 4.0x · $5.4M · on CB
-BTC    15m  +4.3%  1h  +3.6%
-   vol 3.7x · $3.8B · on CB
-UNI    15m  +3.8%  1h  +3.8%
-   vol 5.5x · $15M · on CB
-ONDO   15m  +3.8%  1h  +4.6%
-   vol 4.5x · $6.5M · on CB
-PUMP   15m  +3.3%  1h  +3.1%
-   vol 8.0x · $6.8M · on CB
-ADA    15m  +3.3%  1h  +4.0%
-   vol 12.9x · $21M · on CB
-LINK   15m  +3.1%  1h  +3.3%
-   vol 7.3x · $25M · on CB
-QNT    15m  +2.8%  1h  +2.5%
-   vol 3.2x · $8.5M · on CB
-XRP    15m  +2.8%  1h  +2.3%
-   vol 7.6x · $228M · on CB
-  +2 more
+🟡 AGAINST TREND / FADING (6)
+LIGHTER 15m  +3.7%  1h  +3.5%
+   vol 3.7x · $5.4M · on CB
+VVV    15m  +3.0%  1h  +3.5%
+   vol 5.6x · $20M · on CB
+XRP    15m  +2.4%  1h  +2.3%
+   vol 2.1x · $231M · on CB
+TAO    15m  +2.3%  1h  +3.6%
+   vol 2.6x · $19M · on CB
+XLM    15m  +2.1%  1h  +2.3%
+   vol 2.2x · $17M · on CB
+PEPE   15m  +1.8%  1h  +2.8%
+   vol 2.1x · $7.0M · on CB
 
-⚪ THIN (low volume) (37)
-PONS   15m  +6.5%  1h  +8.6%
-   vol 10.0x · $1.7M · on CB
-DOT    15m  +4.2%  1h  +5.1%
-   vol 9.9x · $2.7M · on CB
-TIA    15m  +4.1%  1h  +3.9%
-   vol 2.4x · $1.2M · on CB
-ARB    15m  +4.1%  1h  +5.0%
-   vol 2.7x · $1.1M · on CB
-FIL    15m  +4.1%  1h  +4.9%
-   vol 2.7x · $3.5M · on CB
-FARTCOIN 15m  +4.1%  1h  +4.5%
-   vol 2.2x · $1.6M · on CB
-PENGU  15m  +3.9%  1h  +4.9%
-   vol 6.3x · $2.2M · on CB
-WLD    15m  +3.9%  1h  +4.3%
-   vol 16.3x · $1.4M · on CB
-DASH   15m  +3.8%  1h  +4.3%
-   vol 2.6x · $1.1M · on CB
-SEI    15m  +3.8%  1h  +4.2%
-   vol 6.7x · $928K · on CB
-  +27 more
+⚪ THIN (low volume) (21)
+PONS   15m  +4.7%  1h  +7.2%
+   vol 0.8x · $1.7M · on CB
+CBETH  15m  +3.4%  1h  +3.5%
+   vol 2.6x · $1.8M · on CB
+STX    15m  +3.4%  1h  +3.4%
+   vol 0.4x · $866K · on CB
+PENGU  15m  +3.2%  1h  +4.6%
+   vol 14.6x · $2.3M · on CB
+SEI    15m  +3.2%  1h  +4.1%
+   vol 2.9x · $932K · on CB
+DOT    15m  +3.1%  1h  +4.6%
+   vol 1.3x · $2.7M · on CB
+TIA    15m  +3.0%  1h  +3.4%
+   vol 4.5x · $1.2M · on CB
+BCH    15m  +2.9%  1h  +4.3%
+   vol 0.5x · $4.2M · on CB
+FARTCOIN 15m  +2.6%  1h  +4.2%
+   vol 0.5x · $1.6M · on CB
+FIL    15m  +2.6%  1h  +4.2%
+   vol 1.3x · $3.5M · on CB
+  +11 more
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  +6.1%  1h  +9.2%
-   vol 0.2x · $7.0M · on CB
-MON    15m  +3.0%  1h  +5.4%
-   vol 1.4x · $5.4M · on CB
-STRK   15m  +2.8%  1h  +4.0%
-   vol 1.1x · $18M · on CB
-ALGO   15m  +1.9%  1h  -0.5%
-   vol 0.7x · $11M · on CB
+⚪ MOVED, NO VOLUME SPIKE (25)
+USELESS 15m  +6.5%  1h  +7.6%
+   vol 1.5x · $5.4M · on CB
+BTC    15m  +3.9%  1h  +3.3%
+   vol 1.3x · $3.8B · on CB
+ENA    15m  +3.6%  1h  +4.6%
+   vol 0.3x · $12M · on CB
+NEAR   15m  +3.1%  1h  +6.2%
+   vol 1.2x · $81M · on CB
+UNI    15m  +2.9%  1h  +3.2%
+   vol 1.4x · $15M · on CB
+ONDO   15m  +2.8%  1h  +3.8%
+   vol 0.9x · $6.5M · on CB
+SUI    15m  +2.6%  1h  +3.6%
+   vol 1.1x · $30M · on CB
+DOGE   15m  +2.6%  1h  +3.5%
+   vol 1.6x · $12M · on CB
+HYPE   15m  +2.5%  1h  +3.0%
+   vol 1.6x · $146M · on CB
+PUMP   15m  +2.5%  1h  +3.2%
+   vol 1.0x · $6.8M · on CB
+  +15 more
 
-👀 WATCH (4)
-  BILL APE XPL ALIGN
+👀 WATCH (18)
+  GRASS SKY ATOM MORPHO CT
+  RITUAL RENDER POL CRO ICP
+  EIGEN TRUMP TON PEARL WLFI
+  APE BILL PAXG
 
 15m/1h = price change
 vol = volume vs normal
