@@ -1,30 +1,38 @@
 CRYPTO SCAN
-Thu 1:50 PM CT
-31 flagged · 0 buy signals
+Thu 1:55 PM CT
+42 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+ALGO   15m  +2.6%  1h  +3.2%
+   vol 4.3x · $11M · on CB
 
 🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +7.6%  1h  +9.6%
-   vol 8.5x · $7.5M · on CB
+FIGHT  15m  +3.2%  1h  +6.8%
+   vol 4.4x · $7.3M · on CB
 
-⚪ THIN (low volume) (1)
-PEARL  15m  +3.4%  1h  +2.5%
-   vol 0.4x · $3.7M · on CB
+⚪ THIN (low volume) (2)
+PEARL  15m  +3.1%  1h  +4.7%
+   vol 0.3x · $3.8M · on CB
+RITUAL 15m  +2.6%  1h  +2.6%
+   vol 0.2x · $1.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  +2.6%  1h  +2.9%
-   vol 0.6x · $18M · on CB
-VVV    15m  +1.0%  1h  -1.1%
-   vol 0.5x · $19M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+HYPE   15m  +1.5%  1h  -2.6%
+   vol 1.1x · $132M · on CB
+ZEC    15m  +1.3%  1h  -1.6%
+   vol 0.5x · $382M · on CB
+XRP    15m  +1.1%  1h  +0.1%
+   vol 1.0x · $195M · on CB
+VVV    15m  +1.1%  1h  -0.5%
+   vol 0.6x · $19M · on CB
 
-👀 WATCH (27)
-  RITUAL POL DASH XRP ZRO HYPE
-  USELESS CT ONDO ALGO DRV INJ
-  ALIGN CVX GRASS TRUMP WLFI
-  SHIB TIA DOGE HBAR FIL BTC
-  MORPHO XPL PENGU SKY
+👀 WATCH (34)
+  POL ALIGN BILL TRUMP APE
+  RENDER INJ ARB CVX PUMP TON
+  CT FIL WIF MON GRASS ZRO WLD
+  CBETH STX TIA EIGEN DOT SHIB
+  ENA SEI XLM ICP XPL ONDO
+  ASTER FARTCOIN SKY LTC
 
 15m/1h = price change
 vol = volume vs normal
