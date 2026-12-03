@@ -1,42 +1,28 @@
 CRYPTO SCAN
-Thu 3:25 AM CT
-59 flagged · 0 buy signals
+Thu 3:30 AM CT
+51 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-XLM    15m  -1.4%  1h  -2.3%
-   vol 3.4x · $7.0M · on CB
+⚪ THIN (low volume) (1)
+AURORA 15m  -2.3%  1h  -3.1%
+   vol 11.0x · $539K · on CB
 
-⚪ THIN (low volume) (4)
-ELSA   15m  +2.5%  1h  +0.4%
-   vol 0.2x · $729K · on CB
-ALGO   15m  -2.6%  1h  -0.5%
-   vol 0.7x · $3.5M · on CB
-BILL   15m  -2.3%  1h  -3.1%
-   vol 0.3x · $3.3M · on CB
-INJ    15m  -2.1%  1h  -3.3%
-   vol 0.2x · $2.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -4.9%  1h  +4.3%
+   vol 0.5x · $9.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-RITUAL 15m  -3.6%  1h  -3.4%
-   vol 1.6x · $6.5M · on CB
-HYPE   15m  -1.1%  1h  -1.4%
-   vol 1.2x · $59M · on CB
-BTC    15m  -1.1%  1h  -1.7%
-   vol 1.3x · $1.2B · on CB
-
-👀 WATCH (51)
-  AURORA STRK CRV TRUMP ICP
-  PONS APE ENA EUL HBAR DOT
-  TIA ONDO ALIGN PENGU AAVE
-  NEAR BNB WLFI WIF EIGEN SUI
-  WLD TAO FIL PEPE ADA SOL FET
-  XAN DOGE AMP ETH CBETH PUMP
-  UNI CT LINK RENDER QNT MON
-  AVAX FARTCOIN XRP ATOM DRV
-  RARE BCH FIGHT AERO PAXG
+👀 WATCH (49)
+  FIL ELSA AAVE ASTER CHIP AMP
+  WLD ICP RENDER HBAR USELESS
+  ENA BTC WIF DOT PEPE PONS
+  PEARL CRV TRUMP XAN TIA
+  EIGEN CBETH SOL BILL ADA XLM
+  UNI NEAR XRP CT ONDO
+  FARTCOIN SUI ALGO TAO FET
+  PENGU DRV AVAX DOGE AERO INJ
+  ETH BCH ALIGN HYPE EUL
 
 15m/1h = price change
 vol = volume vs normal
