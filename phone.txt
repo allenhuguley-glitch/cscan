@@ -1,31 +1,25 @@
 CRYPTO SCAN
-Thu 2:35 PM CT
-49 flagged · 0 buy signals
+Thu 2:40 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-STRK   15m  +2.3%  1h  -5.2%
-   vol 0.2x · $17M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +2.8%  1h  -5.3%
+   vol 0.9x · $6.7M · on CB
+ZEC    15m  +1.4%  1h  +2.4%
+   vol 0.6x · $397M · on CB
+VVV    15m  +1.4%  1h  +3.3%
+   vol 1.3x · $19M · on CB
 LIGHTER 15m  -1.4%  1h  +0.4%
-   vol 0.5x · $5.3M · on CB
-VVV    15m  -1.3%  1h  +1.3%
-   vol 0.7x · $19M · on CB
-HYPE   15m  -1.3%  1h  -0.1%
-   vol 0.3x · $137M · on CB
-PUMP   15m  -1.2%  1h  -0.5%
-   vol 0.1x · $6.4M · on CB
+   vol 0.5x · $5.4M · on CB
 
-👀 WATCH (44)
-  DASH PEARL INJ SKY FARTCOIN
-  TRUMP FET DOT QNT EIGEN
-  MORPHO ASTER ICP XRP USELESS
-  RITUAL CBETH ZRO BTC MON XLM
-  STX LTC WLD ARB WIF SEI FIL
-  AVAX ONDO PEPE SOL SHIB CT
-  SUI POL TAO UNI TIA DOGE
-  AAVE ADA ENA RENDER
+👀 WATCH (20)
+  PEARL FARTCOIN ICP RENDER
+  ZRO STX XPL PONS GRASS PEPE
+  MON XRP SHIB PENGU CT CRO
+  RITUAL TRUMP AAVE CBETH
 
 15m/1h = price change
 vol = volume vs normal
