@@ -1,30 +1,29 @@
 CRYPTO SCAN
-Thu 2:05 AM CT
-38 flagged · 1 buy signal
+Thu 2:10 AM CT
+34 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-FIGHT  15m  +1.6%  1h  +2.7%
-   vol 5.5x · $9.4M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (5)
-STRK   15m  +6.9%  1h +13.9%
-   vol 6.6x · $1.3M · on CB
-PEARL  15m  +3.0%  1h  -2.5%
-   vol 0.2x · $1.6M · on CB
-DRV    15m  -2.8%  1h  -2.6%
-   vol 1.8x · $1.1M · on CB
-BILL   15m  -2.7%  1h  -3.0%
-   vol 0.4x · $3.3M · on CB
-EIGEN  15m  -2.5%  1h  -3.3%
-   vol 25.3x · $596K · on CB
+⚪ THIN (low volume) (3)
+STRK   15m  +6.4%  1h +13.2%
+   vol 2.1x · $1.4M · on CB
+PEARL  15m  +3.1%  1h  -2.2%
+   vol 1.1x · $1.6M · on CB
+DRV    15m  -2.2%  1h  -3.2%
+   vol 1.4x · $1.1M · on CB
 
-👀 WATCH (32)
-  SENT PONS INJ ALGO XAN TRUMP
-  AMP FARTCOIN NEAR FIL XPL
-  CRV LTC GRASS WLD WLFI RARE
-  AERO PENGU ZEC XRP HBAR
-  ASTER USELESS RENDER APE FET
-  QNT DOT HYPE AAVE LINK
+⚪ MOVED, NO VOLUME SPIKE (1)
+RITUAL 15m  -4.2%  1h  -5.3%
+   vol 0.5x · $7.2M · on CB
+
+👀 WATCH (30)
+  EIGEN BILL INJ SENT TRUMP
+  ASTER AMP FIGHT NEAR FIL
+  CHIP CRV SPK PUMP HBAR XRP
+  PENGU RARE WLFI SUI WLD
+  FARTCOIN ICP PONS TIA DOT
+  FET EUL BNB XPL
 
 15m/1h = price change
 vol = volume vs normal
