@@ -1,35 +1,28 @@
 CRYPTO SCAN
-Wed 10:50 PM CT
-41 flagged · 0 buy signals
+Wed 10:55 PM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-VVV    15m  -1.4%  1h  -2.1%
-   vol 7.9x · $6.7M · on CB
-ZEC    15m  -1.1%  1h  -2.0%
-   vol 4.9x · $75M · on CB
-
-⚪ THIN (low volume) (2)
-BILL   15m  -2.9%  1h  -5.0%
-   vol 0.7x · $3.2M · on CB
+⚪ THIN (low volume) (1)
 ALIGN  15m  -2.7%  1h  -2.7%
    vol 0.0x · $831K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
+⚪ MOVED, NO VOLUME SPIKE (3)
 RITUAL 15m  +2.7%  1h  +5.9%
    vol 1.9x · $11M · on CB
-NEAR   15m  -1.1%  1h  +0.4%
-   vol 0.4x · $26M · on CB
+VVV    15m  -1.5%  1h  -2.1%
+   vol 0.8x · $6.7M · on CB
+ZEC    15m  -1.1%  1h  -2.0%
+   vol 1.2x · $76M · on CB
 
-👀 WATCH (35)
-  ENA ZRO AERO LIGHTER USELESS
-  AURORA AMP AAVE PUMP TAO UNI
-  INJ PENGU FIGHT ALGO QNT
-  HYPE XAN JTO APT EUL FIL
-  SENT SUI WLD ADA BTC DOGE
-  SOL LINK XRP ARB RENDER ATOM
+👀 WATCH (28)
+  AURORA PEARL ZRO ENA CT
+  LIGHTER USELESS AMP QNT PONS
+  TAO INJ PENGU PUMP FARTCOIN
+  HYPE PEPE ELSA MON BILL AERO
+  WLD ADA DOGE STRK AAVE TRUMP
   RARE
 
 15m/1h = price change
