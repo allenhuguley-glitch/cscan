@@ -1,25 +1,29 @@
 CRYPTO SCAN
-Thu 4:20 PM CT
-41 flagged · 0 buy signals
+Thu 4:25 PM CT
+35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ZEC    15m  +1.1%  1h  -0.4%
-   vol 0.5x · $439M · on CB
-FIGHT  15m  -2.6%  1h  -3.8%
-   vol 0.7x · $6.8M · on CB
+⚪ THIN (low volume) (2)
+RITUAL 15m  +2.9%  1h  +4.5%
+   vol 1.9x · $1.6M · on CB
+ZRO    15m  +2.8%  1h  +0.2%
+   vol 5.3x · $2.3M · on CB
 
-👀 WATCH (39)
-  ZRO ASTER TRUMP RITUAL POL
-  ALGO EIGEN PENGU CRV ONDO
-  SEI USELESS PEARL ICP DASH
-  SOL UNI AVAX WLD RENDER QNT
-  TIA DOT INJ ATOM FET FIL
-  AAVE CT DOGE FARTCOIN
-  LIGHTER ENA PUMP APE WLFI
-  MORPHO XPL VVV
+⚪ MOVED, NO VOLUME SPIKE (2)
+VVV    15m  +1.7%  1h  -0.1%
+   vol 1.4x · $19M · on CB
+FIGHT  15m  -2.3%  1h  -1.1%
+   vol 1.2x · $6.9M · on CB
+
+👀 WATCH (31)
+  TRUMP PONS ASTER DASH EIGEN
+  POL WIF PUMP STRK CT FIL ZEC
+  FET AERO SEI MORPHO USELESS
+  CRV RENDER WLD ICP SOL PENGU
+  ATOM FARTCOIN INJ APE XPL
+  QNT WLFI PAXG
 
 15m/1h = price change
 vol = volume vs normal
