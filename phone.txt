@@ -1,32 +1,44 @@
 CRYPTO SCAN
-Thu 1:25 PM CT
-54 flagged · 0 buy signals
+Thu 1:30 PM CT
+58 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-USELESS 15m  -2.4%  1h  -1.1%
-   vol 2.1x · $4.8M · on CB
+⚪ THIN (low volume) (2)
+USELESS 15m  -3.1%  1h  -3.0%
+   vol 1.3x · $4.7M · on CB
+WLFI   15m  -2.2%  1h  -2.9%
+   vol 1.6x · $2.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +3.1%  1h  -2.9%
-   vol 1.0x · $17M · on CB
-NEAR   15m  -1.9%  1h  +0.2%
-   vol 1.2x · $77M · on CB
-ENA    15m  -1.4%  1h  +0.7%
-   vol 0.6x · $9.5M · on CB
+⚪ MOVED, NO VOLUME SPIKE (8)
+STRK   15m  +3.5%  1h  -1.8%
+   vol 0.5x · $17M · on CB
+FIGHT  15m  +1.0%  1h  +1.6%
+   vol 0.0x · $6.9M · on CB
+ZEC    15m  -2.9%  1h  +3.5%
+   vol 0.8x · $374M · on CB
+NEAR   15m  -1.5%  1h  -0.1%
+   vol 0.8x · $77M · on CB
+ENA    15m  -1.4%  1h  -0.1%
+   vol 0.4x · $9.5M · on CB
+ALGO   15m  -1.2%  1h  -0.3%
+   vol 1.0x · $11M · on CB
+UNI    15m  -1.1%  1h  -0.1%
+   vol 0.6x · $13M · on CB
+VVV    15m  -1.1%  1h  -0.7%
+   vol 0.7x · $19M · on CB
 
-👀 WATCH (50)
-  TRUMP RENDER PENGU GRASS
-  WLFI POL PONS CRV UNI ICP
-  FET ZRO ZEC ARB ATOM STX
-  FARTCOIN XPL TIA CVX QNT INJ
-  SKY DOT ONDO AERO ALIGN SOL
-  WLD AAVE BCH ASTER HBAR
-  MORPHO PEPE TAO SEI FIGHT
-  SHIB TON XRP SUI AVAX ETH
-  DOGE LINK PUMP APE LTC ALGO
+👀 WATCH (48)
+  GRASS PONS PENGU POL RENDER
+  DOT ARB TIA ASTER CRV WLD
+  ZRO TRUMP ONDO RITUAL PEPE
+  SKY MORPHO INJ LIGHTER
+  FARTCOIN TAO QNT SOL CVX STX
+  EIGEN ATOM XPL ALIGN LINK
+  MON BCH AAVE AVAX SUI ADA
+  AERO ICP SHIB TON WIF BTC
+  HBAR FET PUMP APE CRO
 
 15m/1h = price change
 vol = volume vs normal
