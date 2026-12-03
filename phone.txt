@@ -1,34 +1,26 @@
 CRYPTO SCAN
-Wed 6:40 PM CT
-30 flagged · 0 buy signals
+Wed 6:45 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-HONEY  15m  +6.2%  1h  +7.9%
-   vol 2.8x · $405K · on CB
-EUL    15m  +3.0%  1h  +0.3%
-   vol 0.8x · $1.0M · on CB
-BILL   15m  +2.8%  1h  +5.0%
-   vol 0.3x · $2.4M · on CB
+⚪ THIN (low volume) (2)
 XAN    15m  +2.1%  1h  +1.8%
-   vol 0.9x · $754K · on CB
+   vol 0.9x · $757K · on CB
+APE    15m  -2.9%  1h  -0.5%
+   vol 0.5x · $2.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-RITUAL 15m  -2.3%  1h  +3.5%
-   vol 1.4x · $12M · on CB
-FIGHT  15m  -2.1%  1h  -4.0%
-   vol 1.0x · $9.3M · on CB
-VVV    15m  -1.1%  1h  +0.8%
-   vol 0.6x · $5.3M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.3%  1h  -3.9%
+   vol 1.8x · $9.3M · on CB
 
-👀 WATCH (23)
-  DIMO SPK INJ USELESS BERA
-  ELSA TRUMP TREE CT WLFI
-  FARTCOIN ALGO AMP APE TON
-  WLD DOT TAO ICP XPL UNI DOGE
-  LIGHTER
+👀 WATCH (20)
+  RARE PEARL DIMO EUL SPK
+  AURORA CT NEAR RITUAL
+  FARTCOIN ELSA LIGHTER ALGO
+  AMP PONS BERA SENT PUMP
+  TRUMP XPL
 
 15m/1h = price change
 vol = volume vs normal
