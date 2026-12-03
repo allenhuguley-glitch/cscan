@@ -1,33 +1,34 @@
 CRYPTO SCAN
-Thu 2:20 AM CT
-29 flagged · 0 buy signals
+Thu 2:25 AM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-MON    15m  +1.6%  1h  +1.9%
-   vol 4.7x · $6.3M · on CB
+MON    15m  +1.8%  1h  +2.0%
+   vol 2.1x · $6.3M · on CB
 
 ⚪ THIN (low volume) (3)
-STRK   15m  +5.5%  1h +20.3%
-   vol 4.5x · $1.7M · on CB
-ALGO   15m  +2.9%  1h  +8.5%
-   vol 0.9x · $2.7M · on CB
-PEARL  15m  +2.2%  1h  -0.3%
-   vol 0.2x · $1.6M · on CB
+ALGO   15m  +4.6%  1h +10.3%
+   vol 1.8x · $2.8M · on CB
+STRK   15m  +2.9%  1h +17.6%
+   vol 2.1x · $1.7M · on CB
+ELSA   15m  -2.9%  1h  -3.6%
+   vol 5.0x · $700K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -7.8%  1h  -4.3%
-   vol 1.1x · $8.8M · on CB
-RITUAL 15m  -7.4%  1h  -8.9%
-   vol 0.5x · $6.9M · on CB
+FIGHT  15m  -4.5%  1h  -5.5%
+   vol 1.0x · $8.8M · on CB
+RITUAL 15m  -1.1%  1h  -5.7%
+   vol 0.6x · $7.2M · on CB
 
-👀 WATCH (23)
-  RARE XAN GRASS PONS EUL HBAR
-  SPK ZEC SENT DRV XPL CVX CT
-  INJ NEAR AERO BILL APE TRUMP
-  WLD PAXG ATOM LTC
+👀 WATCH (26)
+  BILL PEARL EUL PONS SPK ZEC
+  SENT ASTER NEAR HBAR INJ TAO
+  AMP XPL CVX CT WLD PEPE APE
+  PUMP RENDER AERO BNB PAXG
+  ATOM PENGU
 
 15m/1h = price change
 vol = volume vs normal
