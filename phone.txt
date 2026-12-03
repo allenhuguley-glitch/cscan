@@ -1,67 +1,35 @@
 CRYPTO SCAN
-Thu 7:55 AM CT
-67 flagged · 0 buy signals
+Thu 8:00 AM CT
+31 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-XRP    15m  +1.2%  1h  +1.7%
-   vol 2.4x · $131M · on CB
+⚪ THIN (low volume) (3)
+DRV    15m  +3.6%  1h  +5.6%
+   vol 0.4x · $2.0M · on CB
+LIGHTER 15m  +3.0%  1h  +5.9%
+   vol 2.6x · $4.6M · on CB
+RITUAL 15m  +2.5%  1h  -6.0%
+   vol 0.5x · $3.1M · on CB
 
-⚪ THIN (low volume) (11)
-DRV    15m  +4.0%  1h  +4.7%
-   vol 1.2x · $1.9M · on CB
-PONS   15m  +2.8%  1h  +3.6%
-   vol 2.2x · $1.4M · on CB
-LIGHTER 15m  +2.6%  1h  +5.5%
-   vol 0.7x · $4.5M · on CB
-WLFI   15m  +2.6%  1h  +2.9%
-   vol 6.4x · $2.6M · on CB
-GRASS  15m  +2.5%  1h  +8.5%
-   vol 1.1x · $800K · on CB
-FARTCOIN 15m  +2.5%  1h  +5.1%
-   vol 0.1x · $1.1M · on CB
-ASTER  15m  +2.4%  1h  +4.1%
-   vol 0.7x · $2.0M · on CB
-USELESS 15m  +2.3%  1h  +2.8%
-   vol 0.3x · $4.5M · on CB
-PEPE   15m  +2.2%  1h  +4.8%
-   vol 1.0x · $4.9M · on CB
-TRUMP  15m  +2.2%  1h  +5.6%
-   vol 0.9x · $2.8M · on CB
-  +1 more
+⚪ MOVED, NO VOLUME SPIKE (5)
+ZEC    15m  +1.4%  1h  +8.6%
+   vol 1.6x · $170M · on CB
+HYPE   15m  +1.2%  1h  +5.6%
+   vol 0.2x · $104M · on CB
+SOL    15m  +1.1%  1h  +3.1%
+   vol 0.5x · $156M · on CB
+STRK   15m  -6.9%  1h  +3.1%
+   vol 0.9x · $7.3M · on CB
+ALGO   15m  -5.1%  1h  -5.7%
+   vol 0.5x · $7.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (22)
-ZEC    15m  +2.4%  1h  +8.1%
-   vol 1.1x · $165M · on CB
-SOL    15m  +2.2%  1h  +3.6%
-   vol 1.1x · $155M · on CB
-VVV    15m  +2.1%  1h  +6.4%
-   vol 0.5x · $15M · on CB
-PUMP   15m  +2.0%  1h  +4.4%
-   vol 0.6x · $5.1M · on CB
-HYPE   15m  +1.7%  1h  +5.7%
-   vol 0.4x · $103M · on CB
-BTC    15m  +1.7%  1h  +3.1%
-   vol 0.8x · $2.2B · on CB
-UNI    15m  +1.7%  1h  +3.8%
-   vol 0.7x · $11M · on CB
-NEAR   15m  +1.6%  1h  +7.5%
-   vol 0.8x · $54M · on CB
-SUI    15m  +1.6%  1h  +3.9%
-   vol 1.1x · $17M · on CB
-ENA    15m  +1.4%  1h  +4.1%
-   vol 0.5x · $6.9M · on CB
-  +12 more
-
-👀 WATCH (33)
-  ARB WLD AAVE PENGU MORPHO
-  DASH FET BCH CBETH TIA CRV
-  FIL POL RITUAL DOT BILL
-  ALIGN BNB SENT RENDER ATOM
-  ICP ONDO HBAR MON XPL CT INJ
-  SPK ZRO CVX EIGEN SKY
+👀 WATCH (23)
+  ASTER WLFI INJ GRASS EIGEN
+  MON PEARL PONS DASH QNT APE
+  CRV ICP XPL SKY CT WLD FIL
+  BTC AMP ONDO LINK VVV
 
 15m/1h = price change
 vol = volume vs normal
