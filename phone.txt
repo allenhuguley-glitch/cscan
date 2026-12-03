@@ -1,75 +1,50 @@
 CRYPTO SCAN
-Thu 3:50 AM CT
+Thu 3:55 AM CT
 70 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (3)
-ADA    15m  -1.9%  1h  -3.9%
-   vol 2.7x · $7.6M · on CB
-TAO    15m  -1.8%  1h  -3.8%
-   vol 2.0x · $8.7M · on CB
-LINK   15m  -1.6%  1h  -3.0%
-   vol 3.2x · $9.4M · on CB
+🔴 REAL DROPS (4)
+BTC    15m  -2.5%  1h  -5.9%
+   vol 3.9x · $1.3B · on CB
+HYPE   15m  -1.2%  1h  -2.9%
+   vol 4.2x · $62M · on CB
+ETH    15m  -1.2%  1h  -3.3%
+   vol 5.5x · $301M · on CB
+TAO    15m  -1.2%  1h  -4.8%
+   vol 13.2x · $9.3M · on CB
 
-🟡 AGAINST TREND / FADING (1)
-XRP    15m  -1.1%  1h  -2.5%
-   vol 2.9x · $74M · on CB
+⚪ THIN (low volume) (5)
+PEARL  15m  -3.6%  1h  -7.0%
+   vol 3.6x · $1.6M · on CB
+GRASS  15m  -2.2%  1h  -4.3%
+   vol 0.1x · $674K · on CB
+ATOM   15m  -2.1%  1h  -4.1%
+   vol 4.0x · $767K · on CB
+USELESS 15m  -2.1%  1h  -4.3%
+   vol 2.5x · $4.3M · on CB
+ICP    15m  -2.0%  1h  -5.7%
+   vol 5.1x · $1.7M · on CB
 
-⚪ THIN (low volume) (20)
-DOT    15m  -3.2%  1h  -4.8%
-   vol 7.3x · $1.0M · on CB
-FIL    15m  -3.1%  1h  -4.7%
-   vol 1.3x · $2.3M · on CB
-ICP    15m  -3.0%  1h  -4.4%
-   vol 1.7x · $1.6M · on CB
-PENGU  15m  -2.6%  1h  -3.9%
-   vol 6.7x · $1.1M · on CB
-CRV    15m  -2.6%  1h  -3.5%
-   vol 0.3x · $809K · on CB
-APE    15m  -2.6%  1h  -1.4%
-   vol 1.2x · $3.3M · on CB
-PEARL  15m  -2.4%  1h  -6.7%
-   vol 11.9x · $1.6M · on CB
-TIA    15m  -2.4%  1h  -4.2%
-   vol 0.5x · $791K · on CB
-PUMP   15m  -2.4%  1h  -3.0%
-   vol 2.0x · $3.2M · on CB
-SENT   15m  -2.4%  1h  -3.7%
-   vol 1.4x · $765K · on CB
-  +10 more
+⚪ MOVED, NO VOLUME SPIKE (2)
+RITUAL 15m  -3.4%  1h  -3.5%
+   vol 1.6x · $6.7M · on CB
+FIGHT  15m  -2.2%  1h  +1.5%
+   vol 0.3x · $8.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (14)
-BTC    15m  -2.8%  1h  -4.3%
-   vol 1.4x · $1.3B · on CB
-FIGHT  15m  -2.0%  1h  -0.4%
-   vol 0.3x · $8.7M · on CB
-SUI    15m  -1.9%  1h  -3.4%
-   vol 1.5x · $5.9M · on CB
-UNI    15m  -1.9%  1h  -3.2%
-   vol 1.1x · $6.0M · on CB
-RITUAL 15m  -1.9%  1h  -1.4%
-   vol 0.7x · $6.7M · on CB
-DOGE   15m  -1.9%  1h  -3.2%
-   vol 1.2x · $6.7M · on CB
-NEAR   15m  -1.8%  1h  -3.3%
-   vol 0.4x · $36M · on CB
-ETH    15m  -1.6%  1h  -2.5%
-   vol 1.3x · $292M · on CB
-AERO   15m  -1.5%  1h  -2.3%
-   vol 0.8x · $5.2M · on CB
-LTC    15m  -1.5%  1h  -2.4%
-   vol 1.9x · $8.4M · on CB
-  +4 more
-
-👀 WATCH (32)
-  ENA WIF TON XAN RENDER FET
-  QNT AVAX FARTCOIN CBETH INJ
-  BNB ONDO PEPE PONS CVX ELSA
-  BILL BCH CT DRV ASTER EUL
-  AMP RARE TRUMP ALGO AURORA
-  LIGHTER ALIGN ZEC XPL
+👀 WATCH (59)
+  TON BNB FIL PENGU CRV PONS
+  STRK HBAR PUMP CBETH DOT APE
+  CVX FARTCOIN AMP AVAX TIA
+  ENA EIGEN WLD ARB QNT SUI
+  DOGE BILL FET WIF SOL LINK
+  ONDO AAVE ZRO UNI DRV EUL
+  BCH WLFI XPL XLM AURORA CT
+  ELSA XRP ADA ZEC LTC PAXG
+  RENDER ALIGN PEPE AERO SENT
+  XAN SPK ASTER MON VVV RARE
+  LIGHTER
 
 15m/1h = price change
 vol = volume vs normal
