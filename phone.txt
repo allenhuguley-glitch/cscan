@@ -1,33 +1,28 @@
 CRYPTO SCAN
-Thu 4:35 PM CT
-36 flagged · 1 buy signal
+Thu 4:40 PM CT
+31 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-ENA    15m  +1.1%  1h  +1.4%
-   vol 4.7x · $13M · on CB
+🟢 BUY SIGNALS
+  none right now
 
 ⚪ THIN (low volume) (1)
-RITUAL 15m +10.5%  1h +11.0%
-   vol 6.4x · $1.7M · on CB
+RITUAL 15m  +5.1%  1h  +5.8%
+   vol 1.2x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-MON    15m  +1.6%  1h  +0.4%
-   vol 0.2x · $5.3M · on CB
-ZEC    15m  +1.4%  1h  +2.5%
-   vol 0.6x · $450M · on CB
-PUMP   15m  +1.4%  1h  +1.5%
-   vol 1.1x · $6.8M · on CB
-HYPE   15m  +1.3%  1h  +2.3%
-   vol 0.6x · $150M · on CB
-NEAR   15m  +1.2%  1h  +1.9%
-   vol 0.6x · $82M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ZEC    15m  +1.5%  1h  +3.8%
+   vol 0.4x · $451M · on CB
+FIGHT  15m  -1.7%  1h  -2.0%
+   vol 0.0x · $6.7M · on CB
+ALGO   15m  -1.0%  1h  -2.4%
+   vol 1.2x · $11M · on CB
 
-👀 WATCH (29)
-  PONS ZRO VVV FET INJ CRV POL
-  GRASS DASH MORPHO AERO TRUMP
-  TIA QNT FIL CRO SUI ASTER
-  LIGHTER WLFI ATOM EIGEN ALGO
-  SKY PEARL TAO PENGU WLD CT
+👀 WATCH (27)
+  PONS EIGEN GRASS PUMP MON CT
+  CRV INJ DASH ENA NEAR CRO
+  TIA USELESS WIF FARTCOIN SKY
+  FIL HYPE LIGHTER STX APE
+  TRUMP BCH MORPHO ZRO BNB
 
 15m/1h = price change
 vol = volume vs normal
