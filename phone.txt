@@ -1,39 +1,30 @@
 CRYPTO SCAN
-Thu 9:50 AM CT
-41 flagged · 0 buy signals
+Thu 9:55 AM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ALIGN  15m  -3.4%  1h  +2.1%
-   vol 0.3x · $982K · on CB
-APE    15m  -2.0%  1h  +1.1%
-   vol 0.8x · $3.7M · on CB
+⚪ MOVED, NO VOLUME SPIKE (6)
+NEAR   15m  +1.4%  1h  +2.3%
+   vol 0.6x · $71M · on CB
+LTC    15m  +1.1%  1h  +1.7%
+   vol 0.4x · $13M · on CB
+ALGO   15m  +1.0%  1h  +5.4%
+   vol 0.4x · $11M · on CB
+BTC    15m  +1.0%  1h  +3.8%
+   vol 0.8x · $2.7B · on CB
+FIGHT  15m  -1.4%  1h  -6.0%
+   vol 0.9x · $6.2M · on CB
+USELESS 15m  -1.1%  1h  -2.8%
+   vol 0.2x · $5.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (7)
-STRK   15m  -2.8%  1h  +2.8%
-   vol 0.4x · $10M · on CB
-USELESS 15m  -2.4%  1h  -1.0%
-   vol 1.0x · $5.4M · on CB
-ALGO   15m  -2.0%  1h  +3.4%
-   vol 0.3x · $10M · on CB
-VVV    15m  -1.5%  1h  +0.6%
-   vol 1.4x · $18M · on CB
-HBAR   15m  -1.5%  1h  +2.6%
-   vol 0.5x · $8.8M · on CB
-ZEC    15m  -1.3%  1h  +5.4%
-   vol 1.1x · $290M · on CB
-ENA    15m  -1.1%  1h  +0.8%
-   vol 0.5x · $7.4M · on CB
-
-👀 WATCH (32)
-  EIGEN BILL ZRO PONS FET INJ
-  XPL WLD TIA WIF TRUMP TON
-  PUMP GRASS DASH DOT ASTER
-  CRV ONDO LIGHTER QNT FIL
-  AERO BCH PENGU SHIB ICP ADA
-  CT AAVE SPK AVAX
+👀 WATCH (27)
+  BILL ARB AMP PONS GRASS STRK
+  APE ZEC TRUMP HBAR SUI EIGEN
+  DOGE SOL ASTER LINK ALIGN
+  RITUAL ETH SKY PEARL LIGHTER
+  CRV ENA BNB FARTCOIN MON
 
 15m/1h = price change
 vol = volume vs normal
