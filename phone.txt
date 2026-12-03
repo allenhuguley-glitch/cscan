@@ -1,55 +1,29 @@
 CRYPTO SCAN
-Thu 5:30 PM CT
-59 flagged · 0 buy signals
+Thu 5:35 PM CT
+48 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-FIGHT  15m  -1.9%  1h  -4.1%
-   vol 2.8x · $6.3M · on CB
-BTC    15m  -1.5%  1h  -2.7%
-   vol 2.4x · $3.9B · on CB
+⚪ THIN (low volume) (2)
+RITUAL 15m  +6.9%  1h  +0.2%
+   vol 1.9x · $1.7M · on CB
+SEI    15m  -2.4%  1h  -3.0%
+   vol 11.6x · $981K · on CB
 
-🟡 AGAINST TREND / FADING (1)
-NEAR   15m  -1.1%  1h  -1.6%
-   vol 2.6x · $81M · on CB
-
-⚪ THIN (low volume) (1)
-RITUAL 15m  +5.7%  1h  +5.0%
-   vol 1.5x · $1.7M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (10)
-USELESS 15m  -1.6%  1h  -3.8%
-   vol 1.0x · $5.3M · on CB
-QNT    15m  -1.5%  1h  -2.8%
-   vol 1.0x · $8.2M · on CB
-ENA    15m  -1.4%  1h  -2.7%
-   vol 0.5x · $13M · on CB
-ZEC    15m  -1.3%  1h  -3.6%
-   vol 0.6x · $445M · on CB
-AERO   15m  -1.2%  1h  -1.5%
-   vol 0.9x · $7.4M · on CB
-TAO    15m  -1.1%  1h  -1.8%
-   vol 0.7x · $19M · on CB
-AAVE   15m  -1.1%  1h  -1.8%
-   vol 0.9x · $6.6M · on CB
-LINK   15m  -1.1%  1h  -1.8%
-   vol 1.7x · $24M · on CB
-XRP    15m  -1.0%  1h  -2.5%
-   vol 1.6x · $235M · on CB
-HYPE   15m  -1.0%  1h  -2.0%
-   vol 0.5x · $145M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -1.8%  1h  -3.9%
+   vol 0.3x · $6.3M · on CB
 
 👀 WATCH (45)
-  SEI EIGEN DRV BCH ZRO PENGU
-  APE ARB BILL CRV FET INJ
-  TRUMP GRASS DOT FARTCOIN FIL
-  AVAX ICP WLD WIF TIA PEPE
-  ONDO UNI PUMP DOGE SUI HBAR
-  XLM STX RENDER ADA WLFI BNB
-  ETH SOL TON STRK LTC CRO
-  DASH ATOM PEARL XPL
+  ZRO TRUMP BILL DRV PENGU CRV
+  GRASS FIL WIF MORPHO LIGHTER
+  STX TIA APE USELESS QNT
+  FARTCOIN DOT EIGEN AERO ENA
+  TAO ZEC SKY BTC BCH ICP ONDO
+  ARB TON WLD PUMP CBETH PEPE
+  SUI LINK FET UNI CRO DASH
+  RENDER INJ PEARL ADA PONS
 
 15m/1h = price change
 vol = volume vs normal
