@@ -1,24 +1,24 @@
 CRYPTO SCAN
-Thu 5:15 PM CT
-40 flagged · 0 buy signals
+Thu 5:20 PM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
 FIGHT  15m  +1.2%  1h  -4.1%
-   vol 0.1x · $6.5M · on CB
-ZEC    15m  -1.0%  1h  -0.6%
-   vol 0.4x · $449M · on CB
+   vol 0.1x · $6.4M · on CB
+ZEC    15m  -1.2%  1h  -0.8%
+   vol 0.5x · $448M · on CB
 
-👀 WATCH (38)
-  RITUAL GRASS DRV PONS BILL
-  APE MON ZRO CRV TIA ENA
-  USELESS VVV PUMP PENGU FET
-  WLFI DASH FARTCOIN HBAR LTC
-  EIGEN ONDO SOL SKY XPL SUI
-  XRP WLD DOT TRUMP NEAR CBETH
-  ATOM STX QNT LIGHTER ALIGN
+👀 WATCH (34)
+  RITUAL DRV GRASS PONS APE
+  CRV WLFI STRK FARTCOIN ENA
+  PEARL MORPHO ARB SKY DASH
+  ALGO HBAR XLM PENGU CBETH
+  BCH FET TIA ADA UNI RENDER
+  FIL WIF STX WLD AAVE ATOM
+  PEPE LIGHTER
 
 15m/1h = price change
 vol = volume vs normal
