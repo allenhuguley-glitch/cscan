@@ -1,29 +1,22 @@
 CRYPTO SCAN
-Wed 9:30 PM CT
-25 flagged · 0 buy signals
+Wed 9:35 PM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-FIGHT  15m  -3.9%  1h +14.1%
-   vol 4.2x · $9.2M · on CB
-
-⚪ THIN (low volume) (2)
-ICNT   15m  +2.5%  1h  +4.8%
-   vol 0.4x · $408K · on CB
+⚪ THIN (low volume) (1)
 AURORA 15m  -2.1%  1h  +2.9%
-   vol 1.4x · $539K · on CB
+   vol 1.4x · $538K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +1.7%  1h  -3.2%
-   vol 0.3x · $13M · on CB
+FIGHT  15m  -7.5%  1h +11.4%
+   vol 0.6x · $9.3M · on CB
 
-👀 WATCH (21)
-  APE USELESS EUL CT SPK NEAR
-  PEARL BILL BERA AMP XAN TREE
-  WIF LIGHTER VVV ZEC ICP DOGE
-  HBAR AAVE PENGU
+👀 WATCH (17)
+  EUL USELESS BILL RITUAL CT
+  MON AMP ELSA NEAR PEARL STRK
+  TREE RARE FET BCH UNI DOGE
 
 15m/1h = price change
 vol = volume vs normal
