@@ -1,22 +1,30 @@
 CRYPTO SCAN
-Thu 3:55 PM CT
-20 flagged · 0 buy signals
+Thu 4:00 PM CT
+35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +2.6%  1h  +0.9%
-   vol 0.6x · $17M · on CB
-FIGHT  15m  +1.9%  1h  +3.9%
-   vol 0.1x · $7.0M · on CB
-LIGHTER 15m  -1.2%  1h  +2.1%
-   vol 0.2x · $5.3M · on CB
+⚪ THIN (low volume) (1)
+RITUAL 15m  +3.8%  1h  -4.7%
+   vol 0.5x · $1.5M · on CB
 
-👀 WATCH (17)
-  RITUAL ZRO GRASS PONS ASTER
-  NEAR ALIGN UNI ATOM DOT DASH
-  SEI SUI STX ICP PAXG DOGE
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +4.1%  1h  +5.3%
+   vol 0.8x · $7.1M · on CB
+STRK   15m  +1.3%  1h  -2.3%
+   vol 0.3x · $17M · on CB
+VVV    15m  -1.1%  1h  +1.0%
+   vol 1.1x · $19M · on CB
+LIGHTER 15m  -1.0%  1h  +0.9%
+   vol 0.0x · $5.3M · on CB
+
+👀 WATCH (30)
+  EIGEN DOT ZRO ICP CRV PENGU
+  PONS SEI ENA GRASS TIA FIL
+  FET WLD MON ASTER ADA POL
+  INJ SKY DOGE AVAX RENDER WIF
+  ONDO BCH PEPE ARB AERO WLFI
 
 15m/1h = price change
 vol = volume vs normal
