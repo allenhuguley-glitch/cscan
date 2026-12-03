@@ -1,33 +1,35 @@
 CRYPTO SCAN
-Thu 2:00 PM CT
-37 flagged · 0 buy signals
+Thu 2:05 PM CT
+49 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (3)
-FIGHT  15m  +2.3%  1h  +5.3%
-   vol 3.4x · $7.4M · on CB
-STRK   15m  -8.1%  1h  -3.7%
-   vol 2.1x · $17M · on CB
-NEAR   15m  -1.0%  1h  -3.7%
-   vol 2.1x · $77M · on CB
+🔴 REAL DROPS (1)
+FIGHT  15m  -7.2%  1h  +1.7%
+   vol 3.3x · $7.1M · on CB
 
 ⚪ THIN (low volume) (1)
-PEARL  15m  +3.8%  1h  +6.4%
-   vol 2.1x · $3.8M · on CB
+PEARL  15m  +4.1%  1h  +7.7%
+   vol 4.8x · $3.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  -1.4%  1h  -2.1%
-   vol 0.5x · $379M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+STRK   15m  -7.7%  1h  -2.7%
+   vol 1.4x · $17M · on CB
+NEAR   15m  -1.5%  1h  -4.2%
+   vol 0.5x · $77M · on CB
+ZEC    15m  -1.4%  1h  -3.7%
+   vol 0.5x · $380M · on CB
 
-👀 WATCH (32)
-  RENDER ALIGN BILL LTC UNI
-  ASTER CVX POL USELESS ZRO
-  BTC AAVE TAO AVAX FET HBAR
-  ONDO SUI APE ATOM BNB TRUMP
-  BCH PEPE LINK AERO DOGE SKY
-  GRASS TIA TON XPL
+👀 WATCH (44)
+  RENDER BILL RITUAL PENGU ZRO
+  EIGEN ONDO LTC ENA CVX UNI
+  XPL INJ FIL HYPE DOGE ATOM
+  USELESS BNB ASTER BCH AAVE
+  AERO TAO BTC LINK ADA SUI
+  ALIGN HBAR APE LIGHTER PEPE
+  WLD DOT FARTCOIN WIF VVV XRP
+  FET TIA XLM ARB SHIB
 
 15m/1h = price change
 vol = volume vs normal
