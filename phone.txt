@@ -1,22 +1,72 @@
 CRYPTO SCAN
-Thu 7:00 AM CT
-33 flagged · 1 buy signal
+Thu 7:05 AM CT
+72 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-STRK   15m  +4.1%  1h  +5.9%
-   vol 2.2x · $5.5M · on CB
+ALGO   15m  +6.3%  1h  +9.4%
+   vol 3.0x · $6.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.7%  1h  +6.3%
-   vol 0.1x · $6.8M · on CB
+🟡 AGAINST TREND / FADING (4)
+NEAR   15m  +2.6%  1h  +2.3%
+   vol 2.1x · $44M · on CB
+HYPE   15m  +2.3%  1h  -0.2%
+   vol 3.4x · $93M · on CB
+LTC    15m  +1.7%  1h  +0.5%
+   vol 3.3x · $10M · on CB
+BTC    15m  +1.7%  1h  -1.1%
+   vol 2.2x · $2.0B · on CB
 
-👀 WATCH (31)
-  DRV ALIGN ELSA RITUAL TON
-  GRASS CVX CRV ZEC PEARL HYPE
-  MON WLFI ARB ALGO FET DOT
-  DASH BILL USELESS FIL VVV
-  ASTER BTC PENGU AAVE APE
-  LIGHTER LTC SPK PAXG
+⚪ THIN (low volume) (26)
+INJ    15m  +4.2%  1h  +5.1%
+   vol 5.4x · $2.6M · on CB
+FET    15m  +3.5%  1h  +1.8%
+   vol 1.4x · $1.7M · on CB
+SPK    15m  +3.5%  1h  +2.0%
+   vol 0.8x · $688K · on CB
+EIGEN  15m  +3.3%  1h  +0.9%
+   vol 1.4x · $1.2M · on CB
+WLD    15m  +3.2%  1h  +1.6%
+   vol 0.6x · $1.0M · on CB
+JTO    15m  +3.1%  1h  +1.0%
+   vol 1.3x · $582K · on CB
+TRUMP  15m  +2.9%  1h  +1.7%
+   vol 2.9x · $2.6M · on CB
+PONS   15m  +2.9%  1h  +1.7%
+   vol 0.5x · $1.3M · on CB
+TIA    15m  +2.9%  1h  +0.7%
+   vol 2.9x · $1.2M · on CB
+ZRO    15m  +2.8%  1h  +0.9%
+   vol 0.5x · $1.9M · on CB
+  +16 more
+
+⚪ MOVED, NO VOLUME SPIKE (19)
+STRK   15m  +7.3%  1h +10.0%
+   vol 1.0x · $5.7M · on CB
+ZEC    15m  +4.0%  1h  +3.3%
+   vol 0.8x · $143M · on CB
+ENA    15m  +3.5%  1h  +1.6%
+   vol 1.1x · $6.5M · on CB
+TAO    15m  +3.0%  1h  +0.7%
+   vol 0.9x · $12M · on CB
+HBAR   15m  +2.8%  1h  +1.7%
+   vol 1.4x · $6.8M · on CB
+UNI    15m  +2.6%  1h  +1.0%
+   vol 0.7x · $10M · on CB
+SUI    15m  +2.3%  1h  +0.4%
+   vol 0.4x · $16M · on CB
+AERO   15m  +2.2%  1h  +1.2%
+   vol 0.6x · $6.8M · on CB
+XLM    15m  +2.1%  1h  +2.0%
+   vol 1.4x · $11M · on CB
+ADA    15m  +2.0%  1h  +0.4%
+   vol 1.6x · $12M · on CB
+  +9 more
+
+👀 WATCH (22)
+  XPL SENT APE AAVE ATOM AMP
+  ELSA POL DOT CBETH ASTER
+  RITUAL CVX BNB WLFI USELESS
+  CT TON ALIGN PEARL DRV PAXG
 
 15m/1h = price change
 vol = volume vs normal
