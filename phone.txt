@@ -1,28 +1,36 @@
 CRYPTO SCAN
-Thu 2:45 PM CT
-22 flagged · 0 buy signals
+Thu 2:50 PM CT
+45 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-PEARL  15m  -2.1%  1h  +0.4%
-   vol 0.5x · $3.8M · on CB
+CRO    15m  +2.2%  1h  +3.4%
+   vol 1.9x · $825K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  +3.8%  1h  -7.1%
-   vol 0.5x · $6.8M · on CB
-VVV    15m  +1.4%  1h  +2.1%
-   vol 0.8x · $19M · on CB
-STRK   15m  -2.9%  1h -10.3%
-   vol 1.0x · $17M · on CB
-ALGO   15m  -1.9%  1h  -0.4%
-   vol 0.3x · $11M · on CB
+⚪ MOVED, NO VOLUME SPIKE (6)
+FIGHT  15m  +4.9%  1h -10.5%
+   vol 0.3x · $6.9M · on CB
+MON    15m  +1.8%  1h  +2.1%
+   vol 1.6x · $5.2M · on CB
+VVV    15m  +1.6%  1h  +1.9%
+   vol 0.5x · $19M · on CB
+SUI    15m  +1.5%  1h  +2.1%
+   vol 0.9x · $27M · on CB
+ALGO   15m  -2.2%  1h  -1.3%
+   vol 0.8x · $11M · on CB
+STRK   15m  -1.9%  1h  -9.4%
+   vol 0.0x · $17M · on CB
 
-👀 WATCH (17)
-  MON CRO BTC ASTER ZRO QNT
-  PONS BILL SUI GRASS SKY STX
-  LIGHTER APE WLD CBETH SHIB
+👀 WATCH (38)
+  PONS FARTCOIN BILL EIGEN DOT
+  CT NEAR SOL TAO DOGE ICP
+  AVAX XPL ZEC PENGU WLD FIL
+  ONDO QNT ADA PEARL GRASS
+  RENDER XRP SKY PEPE WLFI ARB
+  ETH PUMP AAVE SHIB BCH INJ
+  DASH APE XLM LIGHTER
 
 15m/1h = price change
 vol = volume vs normal
