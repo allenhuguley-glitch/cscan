@@ -1,25 +1,29 @@
 CRYPTO SCAN
-Thu 1:45 AM CT
+Thu 1:50 AM CT
 23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-STRK   15m  +6.4%  1h  +6.5%
-   vol 5.3x · $1.1M · on CB
-PEARL  15m  -3.4%  1h  -4.3%
-   vol 0.2x · $1.5M · on CB
+STRK   15m  +4.0%  1h  +7.3%
+   vol 0.6x · $1.1M · on CB
+PEARL  15m  -2.8%  1h  -4.2%
+   vol 0.6x · $1.5M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.5%  1h  +0.3%
-   vol 0.5x · $9.3M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+RITUAL 15m  +2.2%  1h  -8.0%
+   vol 0.6x · $7.8M · on CB
+FIGHT  15m  -1.3%  1h  +0.8%
+   vol 1.5x · $9.2M · on CB
+VVV    15m  -1.0%  1h  -2.7%
+   vol 1.4x · $9.0M · on CB
 
-👀 WATCH (20)
-  WLFI USELESS ALGO PONS TON
-  TRUMP AMP ELSA RARE SPK
-  RITUAL CVX APE QNT AERO CRV
-  PUMP DOGE AAVE AVAX
+👀 WATCH (18)
+  BILL ASTER USELESS APE PONS
+  AMP SPK ALGO TON ZRO DRV
+  WLFI INJ ETH ENA AAVE TREE
+  PAXG
 
 15m/1h = price change
 vol = volume vs normal
