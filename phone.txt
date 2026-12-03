@@ -1,21 +1,30 @@
 CRYPTO SCAN
-Wed 6:20 PM CT
-11 flagged · 0 buy signals
+Wed 6:25 PM CT
+28 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+NEAR   15m  +1.1%  1h  +0.1%
+   vol 2.1x · $24M · on CB
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (2)
+BILL   15m  +4.7%  1h  +6.7%
+   vol 0.2x · $2.4M · on CB
 EUL    15m  -2.4%  1h  -3.4%
    vol 2.6x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -1.5%  1h  -0.6%
-   vol 1.1x · $9.7M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+VVV    15m  +1.0%  1h  +1.7%
+   vol 1.9x · $5.4M · on CB
+RITUAL 15m  -4.0%  1h  +3.2%
+   vol 1.0x · $12M · on CB
+FIGHT  15m  -2.9%  1h  -1.2%
+   vol 0.4x · $9.6M · on CB
 
-👀 WATCH (9)
-  PEARL ELSA WLFI AMP SENT
-  BILL RITUAL TREE PAXG
+👀 WATCH (22)
+  AURORA PONS ENA SENT INJ
+  USELESS PUMP WLFI AERO TAO
+  FET UNI ZEC ARB MON BCH AMP
+  PENGU RENDER ATOM PAXG DRV
 
 15m/1h = price change
 vol = volume vs normal
