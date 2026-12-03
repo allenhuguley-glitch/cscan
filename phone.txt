@@ -1,28 +1,24 @@
 CRYPTO SCAN
-Thu 4:40 PM CT
-31 flagged · 0 buy signals
+Thu 4:45 PM CT
+25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-RITUAL 15m  +5.1%  1h  +5.8%
-   vol 1.2x · $1.6M · on CB
+RITUAL 15m  -2.5%  1h  +8.7%
+   vol 0.5x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-ZEC    15m  +1.5%  1h  +3.8%
-   vol 0.4x · $451M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
 FIGHT  15m  -1.7%  1h  -2.0%
    vol 0.0x · $6.7M · on CB
-ALGO   15m  -1.0%  1h  -2.4%
-   vol 1.2x · $11M · on CB
 
-👀 WATCH (27)
-  PONS EIGEN GRASS PUMP MON CT
-  CRV INJ DASH ENA NEAR CRO
-  TIA USELESS WIF FARTCOIN SKY
-  FIL HYPE LIGHTER STX APE
-  TRUMP BCH MORPHO ZRO BNB
+👀 WATCH (23)
+  PONS GRASS PUMP CT VVV CRV
+  STRK DASH INJ NEAR ALGO
+  ASTER SOL USELESS BTC
+  FARTCOIN FIL PEARL XLM
+  LIGHTER EIGEN WLD BNB
 
 15m/1h = price change
 vol = volume vs normal
