@@ -1,27 +1,17 @@
 CRYPTO SCAN
-Wed 6:00 PM CT
-22 flagged · 0 buy signals
+Wed 6:05 PM CT
+28 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+RITUAL 15m +11.7%  1h  +7.4%
+   vol 4.6x · $12M · on CB
 
-🔴 REAL DROPS (1)
-MON    15m  -1.4%  1h  -1.4%
-   vol 3.6x · $7.6M · on CB
-
-⚪ THIN (low volume) (1)
-DIMO   15m  +2.9%  1h  +6.9%
-   vol 0.2x · $397K · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +4.7%  1h  -0.6%
-   vol 1.5x · $12M · on CB
-
-👀 WATCH (19)
-  ELSA PEARL BILL EUL AURORA
-  ZRO LIGHTER SENT VVV PONS
-  FIGHT STRK SUI DOT TON AVAX
-  INJ TRUMP CT
+👀 WATCH (27)
+  EUL DIMO PONS APE PEARL MON
+  AURORA FIGHT ZRO USELESS
+  SENT ARB INJ ICP STRK CT XPL
+  RENDER BTC DOGE TON AVAX
+  WLFI ADA SUI PENGU LTC
 
 15m/1h = price change
 vol = volume vs normal
