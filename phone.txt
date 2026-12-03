@@ -1,25 +1,35 @@
 CRYPTO SCAN
-Wed 7:15 PM CT
-29 flagged · 1 buy signal
+Wed 7:20 PM CT
+38 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-RITUAL 15m +17.1%  1h  +9.3%
-   vol 6.9x · $15M · on CB
+🟢 BUY SIGNALS
+  none right now
+
+🟡 AGAINST TREND / FADING (2)
+FIGHT  15m  -1.8%  1h  -8.2%
+   vol 3.1x · $8.7M · on CB
+NEAR   15m  -1.1%  1h  -0.4%
+   vol 2.7x · $23M · on CB
 
 ⚪ THIN (low volume) (3)
-APE    15m  +2.9%  1h  +4.6%
-   vol 6.3x · $2.9M · on CB
-EUL    15m  -3.6%  1h  -1.2%
-   vol 1.0x · $1.0M · on CB
-ZRO    15m  -2.2%  1h  -1.8%
-   vol 90.5x · $1.3M · on CB
+APE    15m  +2.2%  1h  +5.0%
+   vol 0.9x · $2.9M · on CB
+EUL    15m  -3.1%  1h  -1.4%
+   vol 0.8x · $1.0M · on CB
+ZRO    15m  -2.7%  1h  -2.6%
+   vol 1.7x · $1.3M · on CB
 
-👀 WATCH (25)
-  DIMO WLFI AURORA ELSA BILL
-  FIGHT USELESS PONS TRUMP XAN
-  PUMP VVV RARE INJ HYPE ZEC
-  FIL ARB BERA APT FET LIGHTER
-  WIF SPK ICP
+⚪ MOVED, NO VOLUME SPIKE (1)
+RITUAL 15m  +5.1%  1h  +8.9%
+   vol 2.0x · $14M · on CB
+
+👀 WATCH (32)
+  PONS ELSA BILL AURORA TRUMP
+  USELESS HYPE INJ MON ZEC VVV
+  PUMP FIL DIMO FET RARE AERO
+  STRK APT WLFI ENA SPK RENDER
+  PENGU XAN ARB BERA HBAR
+  LIGHTER ALIGN ICP XLM
 
 15m/1h = price change
 vol = volume vs normal
