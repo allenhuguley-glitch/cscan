@@ -1,37 +1,34 @@
 CRYPTO SCAN
-Thu 11:10 AM CT
-37 flagged · 0 buy signals
+Thu 11:15 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-QNT    15m  -1.2%  1h  -2.7%
-   vol 3.8x · $7.0M · on CB
+STRK   15m  -2.6%  1h  -5.5%
+   vol 2.4x · $11M · on CB
 
 ⚪ THIN (low volume) (2)
-ALIGN  15m  +2.4%  1h  +0.0%
-   vol 0.1x · $1.0M · on CB
-RITUAL 15m  -4.0%  1h  -5.9%
-   vol 0.8x · $2.2M · on CB
+ALIGN  15m  +3.1%  1h  +2.7%
+   vol 1.4x · $1.0M · on CB
+RITUAL 15m  -2.8%  1h  -5.1%
+   vol 0.4x · $2.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  -2.4%  1h  +3.3%
-   vol 0.1x · $6.9M · on CB
-ZEC    15m  -2.0%  1h  -2.6%
-   vol 0.8x · $312M · on CB
-USELESS 15m  -1.7%  1h  -2.8%
-   vol 0.8x · $5.1M · on CB
-ALGO   15m  -1.4%  1h  -5.4%
-   vol 0.6x · $11M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +6.7%  1h +11.2%
+   vol 0.7x · $7.4M · on CB
+ZEC    15m  -1.6%  1h  -2.4%
+   vol 0.4x · $313M · on CB
+VVV    15m  -1.0%  1h  -0.6%
+   vol 0.7x · $19M · on CB
 
-👀 WATCH (30)
-  GRASS BONK APE PEARL ENA VVV
-  CT CVX ASTER WLD FET
-  FARTCOIN POL INJ ARB XRP
-  HYPE CRV TAO HBAR TRUMP DASH
-  EIGEN BNB UNI TON ZRO XLM
-  MORPHO ATOM
+👀 WATCH (24)
+  CT PEARL BONK GRASS APE
+  MORPHO LIGHTER SOL DOT FET
+  BILL DASH ASTER LTC SKY TAO
+  EIGEN TRUMP QNT BTC BNB ONDO
+  AVAX AAVE
 
 15m/1h = price change
 vol = volume vs normal
