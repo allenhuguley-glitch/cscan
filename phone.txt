@@ -1,25 +1,28 @@
 CRYPTO SCAN
-Thu 2:40 PM CT
-24 flagged · 0 buy signals
+Thu 2:45 PM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  +2.8%  1h  -5.3%
-   vol 0.9x · $6.7M · on CB
-ZEC    15m  +1.4%  1h  +2.4%
-   vol 0.6x · $397M · on CB
-VVV    15m  +1.4%  1h  +3.3%
-   vol 1.3x · $19M · on CB
-LIGHTER 15m  -1.4%  1h  +0.4%
-   vol 0.5x · $5.4M · on CB
+⚪ THIN (low volume) (1)
+PEARL  15m  -2.1%  1h  +0.4%
+   vol 0.5x · $3.8M · on CB
 
-👀 WATCH (20)
-  PEARL FARTCOIN ICP RENDER
-  ZRO STX XPL PONS GRASS PEPE
-  MON XRP SHIB PENGU CT CRO
-  RITUAL TRUMP AAVE CBETH
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +3.8%  1h  -7.1%
+   vol 0.5x · $6.8M · on CB
+VVV    15m  +1.4%  1h  +2.1%
+   vol 0.8x · $19M · on CB
+STRK   15m  -2.9%  1h -10.3%
+   vol 1.0x · $17M · on CB
+ALGO   15m  -1.9%  1h  -0.4%
+   vol 0.3x · $11M · on CB
+
+👀 WATCH (17)
+  MON CRO BTC ASTER ZRO QNT
+  PONS BILL SUI GRASS SKY STX
+  LIGHTER APE WLD CBETH SHIB
 
 15m/1h = price change
 vol = volume vs normal
