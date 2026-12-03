@@ -1,46 +1,33 @@
 CRYPTO SCAN
-Thu 10:25 AM CT
-51 flagged · 0 buy signals
+Thu 10:30 AM CT
+31 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+VVV    15m  +1.3%  1h  +1.4%
+   vol 3.8x · $19M · on CB
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +2.9%  1h  -2.7%
-   vol 2.8x · $7.0M · on CB
-
-⚪ THIN (low volume) (4)
-PEARL  15m  -3.3%  1h  -2.8%
-   vol 0.2x · $3.6M · on CB
+⚪ THIN (low volume) (3)
+PEARL  15m  -4.9%  1h  -5.1%
+   vol 0.7x · $3.6M · on CB
 RITUAL 15m  -3.1%  1h  -2.2%
    vol 0.3x · $2.4M · on CB
-TRUMP  15m  -2.8%  1h  -0.6%
-   vol 3.5x · $4.0M · on CB
-SPK    15m  -2.0%  1h  -0.9%
-   vol 0.1x · $732K · on CB
+TRUMP  15m  -2.2%  1h  -1.3%
+   vol 1.1x · $4.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-VVV    15m  +1.0%  1h  +1.4%
-   vol 0.3x · $19M · on CB
-STRK   15m  -3.7%  1h  -7.2%
-   vol 0.7x · $10M · on CB
-ALGO   15m  -1.9%  1h  -2.5%
-   vol 0.9x · $11M · on CB
-PUMP   15m  -1.6%  1h  -0.2%
-   vol 0.8x · $5.7M · on CB
-PEPE   15m  -1.5%  1h  -0.6%
-   vol 0.5x · $6.3M · on CB
-HBAR   15m  -1.2%  1h  -0.1%
-   vol 1.1x · $8.9M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +5.1%  1h  -0.7%
+   vol 1.4x · $7.0M · on CB
+STRK   15m  -2.9%  1h  -9.2%
+   vol 1.7x · $10M · on CB
+ALGO   15m  -1.4%  1h  -4.6%
+   vol 0.6x · $11M · on CB
 
-👀 WATCH (40)
-  BONK GRASS TIA BILL TON WLFI
-  XPL EIGEN CRV ARB WIF FET
-  ALIGN FARTCOIN PENGU USELESS
-  FIL TAO ICP SHIB RENDER SUI
-  ASTER NEAR ATOM INJ ADA POL
-  QNT CT UNI APE ONDO BTC ENA
-  ZRO LINK BCH PAXG CBETH
+👀 WATCH (24)
+  GRASS FARTCOIN XPL CRO WLFI
+  PONS RENDER ASTER LTC SPK
+  ZEC HYPE ATOM LIGHTER ARB
+  DOT WIF CT QNT SOL CRV ICP
+  AERO TON
 
 15m/1h = price change
 vol = volume vs normal
