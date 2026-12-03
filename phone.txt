@@ -1,32 +1,23 @@
 CRYPTO SCAN
-Thu 1:10 AM CT
-34 flagged · 0 buy signals
+Thu 1:15 AM CT
+40 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-ALGO   15m  +3.1%  1h  +6.1%
-   vol 11.1x · $1.8M · on CB
-PONS   15m  -3.7%  1h  -2.0%
-   vol 0.8x · $1.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ZEC    15m  -1.0%  1h  +0.0%
+   vol 0.4x · $99M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  -2.4%  1h  +5.9%
-   vol 0.4x · $9.0M · on CB
-RITUAL 15m  -1.9%  1h  +1.5%
-   vol 0.4x · $8.1M · on CB
-VVV    15m  -1.2%  1h  -0.7%
-   vol 0.7x · $8.5M · on CB
-SOL    15m  -1.2%  1h  -0.6%
-   vol 0.7x · $80M · on CB
-
-👀 WATCH (28)
-  BILL GRASS RARE DRV ALIGN
-  STRK QNT SPK PEARL APE TRUMP
-  ZEC BTC LIGHTER ASTER PUMP
-  XAN TAO UNI ONDO WLFI EUL
-  PENGU SENT ENA DOGE DOT AVAX
+👀 WATCH (39)
+  ALGO STRK PONS GRASS APE
+  ASTER BILL TRUMP ZRO SENT
+  CVX ALIGN ELSA QNT LIGHTER
+  SOL PUMP BCH UNI XAN RARE
+  PEARL CHIP HYPE VVV TAO WLD
+  ONDO EUL DRV NEAR WIF BTC
+  PENGU FARTCOIN HBAR JTO TREE
+  FIL
 
 15m/1h = price change
 vol = volume vs normal
