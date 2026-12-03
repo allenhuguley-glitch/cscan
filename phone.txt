@@ -1,6 +1,6 @@
 CRYPTO SCAN
-Thu 11:00 AM CT
-62 flagged · 0 buy signals
+Thu 11:05 AM CT
+50 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
@@ -9,37 +9,27 @@ Thu 11:00 AM CT
 GRASS  15m  -2.3%  1h  -3.2%
    vol 0.3x · $983K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (9)
-USELESS 15m  -3.2%  1h  -2.6%
-   vol 0.8x · $5.2M · on CB
-FIGHT  15m  -2.4%  1h  -0.3%
-   vol 0.4x · $6.9M · on CB
-NEAR   15m  -1.5%  1h  -3.3%
-   vol 1.1x · $73M · on CB
-PUMP   15m  -1.4%  1h  -3.0%
-   vol 0.5x · $5.8M · on CB
-ENA    15m  -1.2%  1h  -1.1%
-   vol 1.5x · $7.9M · on CB
-PEPE   15m  -1.2%  1h  -2.1%
-   vol 1.5x · $6.3M · on CB
-ZEC    15m  -1.2%  1h  +0.4%
-   vol 0.8x · $313M · on CB
-ALGO   15m  -1.2%  1h  -5.4%
-   vol 0.3x · $11M · on CB
-TAO    15m  -1.0%  1h  -2.3%
-   vol 0.3x · $16M · on CB
+⚪ MOVED, NO VOLUME SPIKE (5)
+USELESS 15m  -3.0%  1h  -4.9%
+   vol 1.0x · $5.1M · on CB
+LIGHTER 15m  -1.7%  1h  -0.6%
+   vol 0.0x · $6.0M · on CB
+ZEC    15m  -1.5%  1h  -3.4%
+   vol 0.9x · $312M · on CB
+ENA    15m  -1.2%  1h  -2.5%
+   vol 0.6x · $8.0M · on CB
+ALGO   15m  -1.0%  1h  -6.9%
+   vol 0.7x · $10M · on CB
 
-👀 WATCH (52)
-  NMR BILL PONS BONK WIF WLD
-  MON EIGEN CRV ARB ONDO
-  RITUAL FET ICP MORPHO ATOM
-  QNT LTC TIA TRUMP PENGU
-  RENDER XPL TON HYPE STRK ADA
-  XRP UNI FIL FARTCOIN XLM INJ
-  AAVE LIGHTER AERO SUI BTC
-  POL HBAR DOT LINK BCH DOGE
-  SHIB CVX AVAX PEARL BNB ZRO
-  SKY DASH
+👀 WATCH (44)
+  NMR APE BILL BONK ARB EIGEN
+  PEARL RITUAL WLFI FET TAO
+  WIF FIGHT PUMP XPL TIA HBAR
+  NEAR CVX TON INJ FIL SPK
+  ONDO CRV QNT PONS WLD
+  FARTCOIN POL DASH PENGU ATOM
+  UNI PEPE HYPE MON SHIB ICP
+  AVAX ZRO DOGE AERO ASTER
 
 15m/1h = price change
 vol = volume vs normal
