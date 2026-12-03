@@ -1,31 +1,31 @@
 CRYPTO SCAN
-Wed 9:20 PM CT
-24 flagged · 0 buy signals
+Wed 9:25 PM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +6.1%  1h +23.2%
-   vol 3.5x · $9.4M · on CB
+FIGHT  15m  +1.0%  1h +16.2%
+   vol 3.2x · $9.3M · on CB
 
 ⚪ THIN (low volume) (3)
 ALIGN  15m  +3.2%  1h  +2.5%
-   vol 0.5x · $902K · on CB
-ICNT   15m  +2.2%  1h  +3.8%
-   vol 0.0x · $401K · on CB
-BILL   15m  -2.1%  1h  +6.9%
-   vol 2.6x · $2.8M · on CB
+   vol 0.5x · $887K · on CB
+ICNT   15m  +2.7%  1h  +2.3%
+   vol 0.5x · $403K · on CB
+BILL   15m  -2.2%  1h  +5.9%
+   vol 2.3x · $2.8M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-RITUAL 15m  +2.4%  1h  -1.2%
-   vol 1.0x · $13M · on CB
+RITUAL 15m  -1.9%  1h  -3.6%
+   vol 0.7x · $13M · on CB
 
-👀 WATCH (19)
-  AURORA SPK USELESS PONS CT
-  WLFI EUL VVV HYPE BERA NEAR
-  STRK RARE PAXG FET ICP
-  FARTCOIN WLD QNT
+👀 WATCH (24)
+  SPK APE USELESS CT ELSA RARE
+  AURORA PONS XAN BERA STRK
+  PAXG PEARL MON NEAR ZEC TREE
+  ICP DOGE EUL XPL WLD QNT BTC
 
 15m/1h = price change
 vol = volume vs normal
