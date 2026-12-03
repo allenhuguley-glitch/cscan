@@ -1,27 +1,27 @@
 CRYPTO SCAN
-Thu 5:10 AM CT
-37 flagged · 0 buy signals
+Thu 5:15 AM CT
+34 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🔴 REAL DROPS (1)
-VVV    15m  -1.5%  1h  -1.9%
-   vol 4.1x · $11M · on CB
+FIGHT  15m  -5.7%  1h  -9.6%
+   vol 2.3x · $8.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -2.1%  1h  -7.9%
-   vol 1.4x · $8.2M · on CB
-HBAR   15m  -1.0%  1h  -1.7%
-   vol 0.9x · $5.2M · on CB
+⚪ THIN (low volume) (2)
+STRK   15m  +3.2%  1h  +3.3%
+   vol 1.2x · $3.4M · on CB
+RARE   15m  -2.7%  1h  -3.4%
+   vol 2.3x · $597K · on CB
 
-👀 WATCH (34)
-  PEARL AURORA CRV STRK ASTER
-  XAN DOT FARTCOIN ELSA PONS
-  ALGO WLFI BCH MON INJ ENA
-  LIGHTER AMP HYPE SOL AVAX
-  FET ICP SUI XPL ETH LINK LTC
-  CBETH XLM ZEC BNB XRP SENT
+👀 WATCH (31)
+  CRV ALIGN ALGO PEARL AURORA
+  ENA EUL ASTER ELSA BILL
+  LIGHTER VVV AMP RITUAL GRASS
+  DOT FARTCOIN DRV HYPE WLFI
+  CBETH SPK BCH INJ QNT FIL
+  SUI LINK XPL USELESS TRUMP
 
 15m/1h = price change
 vol = volume vs normal
