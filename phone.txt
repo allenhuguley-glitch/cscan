@@ -1,40 +1,36 @@
 CRYPTO SCAN
-Wed 10:45 PM CT
-45 flagged · 0 buy signals
+Wed 10:50 PM CT
+41 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (6)
-BILL   15m  -5.4%  1h  -5.5%
-   vol 0.4x · $3.2M · on CB
-ZRO    15m  -2.6%  1h  -2.5%
-   vol 0.8x · $1.2M · on CB
-ALIGN  15m  -2.4%  1h  -2.1%
-   vol 0.0x · $837K · on CB
-AMP    15m  -2.3%  1h  -0.4%
-   vol 0.3x · $793K · on CB
-ENA    15m  -2.0%  1h  -1.7%
-   vol 3.5x · $2.5M · on CB
-PONS   15m  -2.0%  1h  +0.2%
-   vol 0.1x · $822K · on CB
+🔴 REAL DROPS (2)
+VVV    15m  -1.4%  1h  -2.1%
+   vol 7.9x · $6.7M · on CB
+ZEC    15m  -1.1%  1h  -2.0%
+   vol 4.9x · $75M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-RITUAL 15m  +5.4%  1h  +5.8%
-   vol 0.5x · $12M · on CB
-NEAR   15m  -2.3%  1h  +0.3%
-   vol 0.8x · $26M · on CB
-ZEC    15m  -1.5%  1h  -1.6%
-   vol 1.1x · $75M · on CB
+⚪ THIN (low volume) (2)
+BILL   15m  -2.9%  1h  -5.0%
+   vol 0.7x · $3.2M · on CB
+ALIGN  15m  -2.7%  1h  -2.7%
+   vol 0.0x · $831K · on CB
 
-👀 WATCH (36)
-  PEARL USELESS SPK AERO UNI
-  TAO JTO REZ WLD INJ WIF
-  AURORA HYPE ARB WLFI AAVE
-  FIGHT PUMP VVV APT SUI PENGU
-  TRUMP ONDO DOT ADA QNT XPL
-  STRK HBAR BTC EUL FIL
-  LIGHTER XAN CAP
+⚪ MOVED, NO VOLUME SPIKE (2)
+RITUAL 15m  +2.7%  1h  +5.9%
+   vol 1.9x · $11M · on CB
+NEAR   15m  -1.1%  1h  +0.4%
+   vol 0.4x · $26M · on CB
+
+👀 WATCH (35)
+  ENA ZRO AERO LIGHTER USELESS
+  AURORA AMP AAVE PUMP TAO UNI
+  INJ PENGU FIGHT ALGO QNT
+  HYPE XAN JTO APT EUL FIL
+  SENT SUI WLD ADA BTC DOGE
+  SOL LINK XRP ARB RENDER ATOM
+  RARE
 
 15m/1h = price change
 vol = volume vs normal
