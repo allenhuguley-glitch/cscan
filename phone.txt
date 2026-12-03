@@ -1,46 +1,61 @@
 CRYPTO SCAN
-Thu 12:05 PM CT
-60 flagged · 0 buy signals
+Thu 12:10 PM CT
+67 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-ZRO    15m  -2.7%  1h  -1.5%
-   vol 0.5x · $1.9M · on CB
-MON    15m  -2.3%  1h  -1.8%
-   vol 3.3x · $4.7M · on CB
-TRUMP  15m  -2.0%  1h  -0.8%
-   vol 0.4x · $4.0M · on CB
+🔴 REAL DROPS (1)
+TAO    15m  -1.1%  1h  -1.3%
+   vol 6.2x · $16M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (8)
-STRK   15m  +6.4%  1h +26.0%
-   vol 1.5x · $17M · on CB
-FIGHT  15m  -2.2%  1h  +6.1%
-   vol 0.2x · $7.3M · on CB
-USELESS 15m  -1.9%  1h  +0.6%
-   vol 0.3x · $5.1M · on CB
-AERO   15m  -1.3%  1h  -1.2%
-   vol 0.3x · $7.6M · on CB
-VVV    15m  -1.3%  1h  -2.5%
-   vol 0.6x · $19M · on CB
-UNI    15m  -1.1%  1h  -1.4%
-   vol 0.7x · $13M · on CB
-ENA    15m  -1.1%  1h  -0.7%
-   vol 0.3x · $9.3M · on CB
-ZEC    15m  -1.0%  1h  -0.1%
-   vol 0.8x · $324M · on CB
+🟡 AGAINST TREND / FADING (1)
+HBAR   15m  -1.0%  1h  -1.8%
+   vol 3.6x · $8.9M · on CB
 
-👀 WATCH (49)
-  RITUAL BILL RENDER WIF APE
-  EIGEN FIL FARTCOIN DASH TIA
-  XPL PENGU ARB XRP PONS TAO
-  HBAR BTC AVAX PUMP SUI CRV
-  SHIB WLD QNT POL DOGE BNB
-  ADA CT ONDO TON ICP AAVE BCH
-  LIGHTER DOT SOL PEPE LTC
-  LINK ETH SPK ALGO CRO PEARL
-  DRV INJ SKY
+⚪ THIN (low volume) (4)
+APE    15m  -2.8%  1h  -3.5%
+   vol 0.2x · $3.7M · on CB
+USELESS 15m  -2.5%  1h  -1.1%
+   vol 2.0x · $4.9M · on CB
+PEARL  15m  -2.2%  1h  -2.7%
+   vol 0.1x · $3.5M · on CB
+MON    15m  -2.1%  1h  -2.2%
+   vol 0.5x · $4.7M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (11)
+STRK   15m  +7.5%  1h +25.1%
+   vol 1.0x · $17M · on CB
+ALGO   15m  -2.0%  1h  +0.8%
+   vol 1.0x · $11M · on CB
+FIGHT  15m  -1.7%  1h  +5.9%
+   vol 0.4x · $7.2M · on CB
+UNI    15m  -1.3%  1h  -2.0%
+   vol 1.0x · $13M · on CB
+AERO   15m  -1.3%  1h  -1.8%
+   vol 0.2x · $7.6M · on CB
+ENA    15m  -1.3%  1h  -1.3%
+   vol 1.2x · $9.3M · on CB
+QNT    15m  -1.2%  1h  -1.0%
+   vol 0.2x · $7.1M · on CB
+PUMP   15m  -1.1%  1h  -2.0%
+   vol 1.2x · $6.1M · on CB
+BTC    15m  -1.1%  1h  -2.7%
+   vol 1.3x · $3.0B · on CB
+DOGE   15m  -1.1%  1h  -1.2%
+   vol 1.3x · $11M · on CB
+  +1 more
+
+👀 WATCH (50)
+  SPK PENGU XPL ZRO WIF BILL
+  RENDER TRUMP MORPHO FARTCOIN
+  ARB WLD TIA PONS CT FIL DASH
+  RITUAL EIGEN CRV ADA XRP
+  NEAR BCH ICP POL ATOM PEPE
+  BNB SHIB AVAX ONDO GRASS CVX
+  LTC INJ LINK FET LIGHTER ETH
+  AAVE HYPE VVV XLM DOT ZEC
+  SOL CRO DRV SKY
 
 15m/1h = price change
 vol = volume vs normal
