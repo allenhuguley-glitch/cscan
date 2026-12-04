@@ -1,41 +1,27 @@
 CRYPTO SCAN
-Fri 4:00 AM CT
-49 flagged · 0 buy signals
+Fri 4:05 AM CT
+34 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ALGO   15m  +2.4%  1h  +4.7%
-   vol 2.3x · $12M · on CB
-
-⚪ THIN (low volume) (4)
-WHUF   15m  -6.6%  1h  -2.1%
-   vol 0.3x · $768K · on CB
-BIGTIME 15m  -3.0%  1h  +0.2%
-   vol 0.9x · $845K · on CB
+⚪ THIN (low volume) (2)
 APE    15m  -2.7%  1h  -5.0%
-   vol 0.5x · $828K · on CB
-CT     15m  -2.3%  1h  -2.4%
-   vol 1.1x · $1.1M · on CB
+   vol 0.5x · $821K · on CB
+STABLE 15m  -2.5%  1h  +0.2%
+   vol 0.1x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +1.1%  1h  +4.8%
-   vol 0.7x · $17M · on CB
-NEAR   15m  -1.2%  1h  -1.8%
-   vol 0.2x · $72M · on CB
-ENA    15m  -1.2%  1h  -0.0%
-   vol 0.6x · $12M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -1.6%  1h  +2.9%
+   vol 1.0x · $5.8M · on CB
 
-👀 WATCH (41)
-  BILL PONS TRUMP PEARL WLFI
-  PENGU PYTH INJ DASH DOT MON
-  CRV ATOM TIA ONDO STABLE
-  PUMP EIGEN ICP ARB SEI WLD
-  USELESS XLM HBAR ASTER
-  LIGHTER FARTCOIN FIL PEPE
-  SKY FIGHT SUI BTC XPL POL
-  AERO XRP VVV MORPHO DOGE
+👀 WATCH (31)
+  CT MON PEARL WHUF PEPE HBAR
+  DASH PONS USELESS ATOM PYTH
+  ICP SEI LIGHTER FIL ONDO DOT
+  ZEC PUMP TIA NEAR INJ ENA
+  ASTER TRUMP WLFI CRV SUI
+  FARTCOIN CRO ALGO
 
 15m/1h = price change
 vol = volume vs normal
