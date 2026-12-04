@@ -1,32 +1,33 @@
 CRYPTO SCAN
-Fri 12:20 AM CT
-28 flagged · 0 buy signals
+Fri 12:25 AM CT
+43 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +3.9%  1h  +5.7%
-   vol 7.0x · $5.9M · on CB
+⚪ THIN (low volume) (2)
+WHUF   15m  +7.1%  1h  +5.7%
+   vol 2.9x · $806K · on CB
+STABLE 15m  -4.9%  1h  -7.1%
+   vol 0.7x · $1.1M · on CB
 
-⚪ THIN (low volume) (3)
-STABLE 15m +19.2%  1h  +2.0%
-   vol 0.5x · $1.1M · on CB
-WHUF   15m +19.1%  1h  +8.9%
-   vol 1.6x · $851K · on CB
-RITUAL 15m  +2.7%  1h  -5.0%
-   vol 0.0x · $848K · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ALGO   15m  +1.4%  1h  +0.5%
+   vol 0.7x · $12M · on CB
+STRK   15m  -1.8%  1h  -3.1%
+   vol 0.5x · $17M · on CB
+FIGHT  15m  -1.6%  1h  +2.1%
+   vol 1.9x · $5.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  -1.5%  1h  -1.8%
-   vol 0.7x · $17M · on CB
-
-👀 WATCH (23)
-  CRO WIF BILL ASTER CRV PENGU
-  LIGHTER MORPHO USELESS PEARL
-  WLFI HYPE DASH FARTCOIN ALGO
-  GRASS FET APE PEPE CBETH
-  AVAX HBAR UNI
+👀 WATCH (38)
+  BILL WIF GRASS APE CRO
+  USELESS WLFI DRV DASH ASTER
+  LIGHTER NEAR MON FARTCOIN
+  APT ICP SKY SUI PEPE ADA
+  CBETH ARB BNB RENDER DOGE
+  AAVE TRUMP HBAR CRV TON PUMP
+  XLM PENGU AVAX UNI TAO DOT
+  LTC
 
 15m/1h = price change
 vol = volume vs normal
