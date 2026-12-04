@@ -1,27 +1,27 @@
 CRYPTO SCAN
-Fri 5:25 AM CT
-31 flagged · 0 buy signals
+Fri 5:30 AM CT
+30 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +5.0%  1h +12.1%
+   vol 2.1x · $6.4M · on CB
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (2)
+BIGTIME 15m  +2.7%  1h  -1.0%
+   vol 0.5x · $951K · on CB
 STABLE 15m  +2.2%  1h  +2.5%
    vol 0.2x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.0%  1h +12.2%
-   vol 0.1x · $6.3M · on CB
-XRP    15m  +1.0%  1h  -0.3%
-   vol 0.5x · $223M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ALGO   15m  -1.3%  1h  -0.6%
+   vol 0.6x · $12M · on CB
 
-👀 WATCH (28)
-  TON BIGTIME DRV RITUAL PEARL
-  ZEC CT STRK VVV ZRO HYPE
-  DASH WLFI ASTER PEPE LIGHTER
-  APE USELESS CBETH DOT QNT
-  ALGO XLM BNB FET FIL PUMP
-  INJ
+👀 WATCH (26)
+  DRV CRV CBETH ONDO STRK
+  LIGHTER AERO NEAR FARTCOIN
+  APE CT ARB ASTER PEPE WLFI
+  UNI INJ BTC USELESS ENA QNT
+  WIF TON ATOM XLM RITUAL
 
 15m/1h = price change
 vol = volume vs normal
