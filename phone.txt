@@ -1,35 +1,35 @@
 CRYPTO SCAN
-Fri 4:45 AM CT
-47 flagged · 0 buy signals
+Fri 4:50 AM CT
+55 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+FIGHT  15m  +3.2%  1h  +0.3%
+   vol 8.3x · $5.9M · on CB
 
-⚪ THIN (low volume) (3)
-BIGTIME 15m  +3.4%  1h  +0.6%
-   vol 1.2x · $927K · on CB
-PYTH   15m  +2.5%  1h  +1.9%
-   vol 0.0x · $740K · on CB
+⚪ THIN (low volume) (1)
 CBETH  15m  +2.4%  1h  +2.2%
    vol 0.5x · $2.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-FIGHT  15m  +2.3%  1h  +2.5%
-   vol 1.1x · $5.8M · on CB
-ALGO   15m  -2.5%  1h  +1.3%
-   vol 1.0x · $12M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+ZEC    15m  -1.8%  1h  +1.7%
+   vol 1.6x · $463M · on CB
+STRK   15m  -1.8%  1h  +2.4%
+   vol 0.5x · $17M · on CB
+ALGO   15m  -1.7%  1h  -0.5%
+   vol 1.4x · $12M · on CB
 ENA    15m  -1.1%  1h  +0.9%
    vol 0.4x · $12M · on CB
 
-👀 WATCH (41)
-  INJ USELESS SKY BILL PUMP
-  RITUAL XPL STABLE WLFI PONS
-  TRUMP ZEC SOL DASH HYPE
-  FARTCOIN XRP STRK TON FIL
-  ZRO AAVE UNI BNB LIGHTER VVV
-  SEI DRV EIGEN MON SUI HBAR
-  AERO TAO ARB ONDO BCH AVAX
-  WHUF CT WIF
+👀 WATCH (49)
+  BIGTIME BILL APE USELESS
+  WLFI PUMP INJ CT CRV PONS
+  LIGHTER DASH ASTER FARTCOIN
+  PEPE MON ZRO AAVE SEI MORPHO
+  TRUMP BNB FIL UNI NEAR ICP
+  SOL RENDER TAO WLD QNT XPL
+  ATOM EIGEN VVV PYTH SKY XRP
+  SUI PEARL AERO ONDO HYPE ARB
+  STABLE WHUF TON POL WIF
 
 15m/1h = price change
 vol = volume vs normal
