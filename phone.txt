@@ -1,35 +1,68 @@
 CRYPTO SCAN
-Fri 1:50 AM CT
-50 flagged · 0 buy signals
+Fri 1:55 AM CT
+68 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-UNI    15m  -1.3%  1h  -1.8%
-   vol 4.5x · $12M · on CB
+🔴 REAL DROPS (14)
+BTC    15m  -2.1%  1h  -2.2%
+   vol 6.8x · $3.7B · on CB
+UNI    15m  -2.0%  1h  -2.5%
+   vol 13.7x · $12M · on CB
+XRP    15m  -1.9%  1h  -1.9%
+   vol 7.0x · $238M · on CB
+ONDO   15m  -1.7%  1h  -1.9%
+   vol 3.2x · $6.1M · on CB
+AVAX   15m  -1.6%  1h  -1.8%
+   vol 9.8x · $10.0M · on CB
+ENA    15m  -1.5%  1h  -1.6%
+   vol 3.2x · $13M · on CB
+TAO    15m  -1.4%  1h  -1.5%
+   vol 9.8x · $15M · on CB
+AERO   15m  -1.4%  1h  -1.7%
+   vol 5.2x · $6.2M · on CB
+XLM    15m  -1.4%  1h  -1.2%
+   vol 5.8x · $15M · on CB
+HBAR   15m  -1.4%  1h  -1.6%
+   vol 4.5x · $9.9M · on CB
+  +4 more
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-STRK   15m  -1.3%  1h  -4.0%
-   vol 1.0x · $17M · on CB
-XRP    15m  -1.2%  1h  -1.3%
-   vol 1.0x · $238M · on CB
-SOL    15m  -1.2%  1h  -0.9%
-   vol 0.9x · $245M · on CB
-SUI    15m  -1.1%  1h  -1.1%
-   vol 0.7x · $30M · on CB
-BTC    15m  -1.1%  1h  -1.6%
-   vol 1.5x · $3.7B · on CB
+🟡 AGAINST TREND / FADING (5)
+SUI    15m  -1.9%  1h  -1.9%
+   vol 8.1x · $30M · on CB
+ADA    15m  -1.5%  1h  -1.8%
+   vol 5.5x · $21M · on CB
+ALGO   15m  -1.4%  1h  -3.3%
+   vol 2.0x · $12M · on CB
+SOL    15m  -1.3%  1h  -1.0%
+   vol 3.1x · $245M · on CB
+DOGE   15m  -1.2%  1h  -1.6%
+   vol 5.8x · $12M · on CB
+
+⚪ THIN (low volume) (3)
+STABLE 15m  -3.9%  1h  -8.1%
+   vol 0.3x · $979K · on CB
+MORPHO 15m  -2.5%  1h  -3.0%
+   vol 4.5x · $1.0M · on CB
+DOT    15m  -2.1%  1h  -3.0%
+   vol 8.2x · $2.7M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  +2.1%  1h  -5.6%
+   vol 0.9x · $5.9M · on CB
+PEPE   15m  -1.2%  1h  -1.2%
+   vol 1.8x · $6.8M · on CB
 
 👀 WATCH (44)
-  DOT MORPHO RITUAL APE PONS
-  CBETH USELESS FET ONDO FIL
-  ICP ARB CRV ETH TAO HYPE ENA
-  SEI WLD PYTH AVAX BNB ADA
-  AERO PEARL HBAR DOGE ZEC BCH
-  ATOM PUMP LINK WIF PEPE AAVE
-  QNT CRO STABLE PENGU STX XLM
-  EIGEN BILL POL
+  PYTH ICP EIGEN SYRUP PENGU
+  WLD TON BNB STX FIL APE PUMP
+  CRV CRO TIA FET BCH WLFI INJ
+  ARB DASH WIF ASTER SEI
+  USELESS CBETH FARTCOIN STRK
+  TRUMP ATOM RENDER LTC PONS
+  MON POL DRV LIGHTER BILL
+  PEARL NEAR SKY ZRO HYPE VVV
 
 15m/1h = price change
 vol = volume vs normal
