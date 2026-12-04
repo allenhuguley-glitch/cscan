@@ -1,23 +1,22 @@
 CRYPTO SCAN
-Thu 10:15 PM CT
-21 flagged · 0 buy signals
+Thu 10:20 PM CT
+40 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-FIGHT  15m  -3.5%  1h  -5.7%
-   vol 5.2x · $5.8M · on CB
+🟡 AGAINST TREND / FADING (1)
+FIGHT  15m  -1.1%  1h  -3.5%
+   vol 15.0x · $5.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +1.5%  1h  +0.5%
-   vol 1.6x · $18M · on CB
-
-👀 WATCH (19)
-  WLFI RITUAL DASH CRV GRASS
-  TIA ALGO XRP DOT DRV BNB CT
-  BTC DOGE RENDER XLM ADA MON
-  PAXG
+👀 WATCH (39)
+  BILL WLFI RITUAL CRO ZEC
+  PENGU CRV INJ GRASS BNB DOT
+  MON XRP QNT ATOM VVV SUI
+  USELESS DASH TIA ALGO WIF
+  AVAX ENA ADA FET WLD SOL
+  PUMP STRK DRV UNI AERO CT
+  BTC XLM LINK ONDO PEPE
 
 15m/1h = price change
 vol = volume vs normal
