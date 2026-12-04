@@ -1,51 +1,32 @@
 CRYPTO SCAN
-Fri 1:00 AM CT
-65 flagged · 0 buy signals
+Fri 1:05 AM CT
+37 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+ALGO   15m  +1.1%  1h  +3.0%
+   vol 4.0x · $13M · on CB
 
-⚪ THIN (low volume) (3)
-STABLE 15m  -2.8%  1h -17.6%
-   vol 1.7x · $968K · on CB
+⚪ THIN (low volume) (4)
+WHUF   15m  +3.2%  1h +21.1%
+   vol 0.1x · $821K · on CB
+RITUAL 15m  -5.5%  1h  -0.6%
+   vol 0.1x · $807K · on CB
+STABLE 15m  -5.3%  1h -19.3%
+   vol 0.3x · $967K · on CB
 USELESS 15m  -2.5%  1h  +1.9%
    vol 0.6x · $4.8M · on CB
-RITUAL 15m  -2.2%  1h  +4.6%
-   vol 0.1x · $823K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (13)
-FIGHT  15m  +3.4%  1h  +7.5%
-   vol 0.9x · $6.0M · on CB
-BTC    15m  -2.0%  1h  -0.1%
-   vol 0.9x · $3.8B · on CB
-STRK   15m  -1.7%  1h  -0.1%
-   vol 1.5x · $17M · on CB
-AERO   15m  -1.6%  1h  +0.3%
-   vol 0.5x · $6.5M · on CB
-ZEC    15m  -1.5%  1h  +1.6%
-   vol 0.6x · $452M · on CB
-UNI    15m  -1.5%  1h  +0.5%
-   vol 1.3x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
 PEPE   15m  -1.2%  1h  +1.5%
    vol 0.3x · $6.9M · on CB
-PUMP   15m  -1.1%  1h  +1.6%
-   vol 0.2x · $6.3M · on CB
-VVV    15m  -1.1%  1h  +0.4%
-   vol 0.5x · $17M · on CB
-ONDO   15m  -1.1%  1h  +0.8%
-   vol 0.5x · $6.2M · on CB
-  +3 more
 
-👀 WATCH (49)
-  EIGEN PONS TRUMP CBETH MON
-  ZRO WHUF PEARL TIA ASTER BNB
-  TON DOT STX CRV CT DASH HYPE
-  BCH TAO NEAR WLD WLFI FET
-  XRP PENGU SUI HBAR ARB
-  FARTCOIN SEI LINK AAVE POL
-  XLM INJ ALGO RENDER AVAX WIF
-  DOGE LIGHTER DRV SOL LTC SKY
-  ADA FIL CRO
+👀 WATCH (31)
+  CBETH ZRO PEARL BILL MORPHO
+  STX DASH PONS FIGHT WLFI CRO
+  FARTCOIN VVV CT WIF DRV HYPE
+  MON STRK SKY BTC ZEC QNT BNB
+  POL CRV TAO DOGE XPL HBAR
+  DOT
 
 15m/1h = price change
 vol = volume vs normal
