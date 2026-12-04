@@ -1,15 +1,14 @@
 CRYPTO SCAN
-Thu 9:00 PM CT
-21 flagged · 0 buy signals
+Thu 9:05 PM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (21)
-  WLFI MON LIGHTER PONS MORPHO
-  USELESS PEARL CRV ASTER APE
-  GRASS FIGHT TRUMP HYPE CRO
-  WIF SKY ONDO ICP RENDER DOGE
+👀 WATCH (16)
+  WLFI RITUAL MON CT ZEC PONS
+  FIGHT TAO ATOM WIF TON UNI
+  RENDER XLM WLD TIA
 
 15m/1h = price change
 vol = volume vs normal
