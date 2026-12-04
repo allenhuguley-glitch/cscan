@@ -1,36 +1,26 @@
 CRYPTO SCAN
-Fri 9:35 AM CT
-58 flagged · 0 buy signals
+Fri 9:40 AM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-BIGTIME 15m  +2.7%  1h  -6.4%
-   vol 2.3x · $1.0M · on CB
-EIGEN  15m  -4.0%  1h  -5.2%
-   vol 1454.2x · $887K · on CB
-STABLE 15m  -3.5%  1h -11.9%
-   vol 0.2x · $1.4M · on CB
+⚪ THIN (low volume) (2)
+BIGTIME 15m  +2.3%  1h  -7.1%
+   vol 0.3x · $1.0M · on CB
+EIGEN  15m  -2.7%  1h  -3.2%
+   vol 0.6x · $891K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-UNI    15m  -1.3%  1h  -3.2%
-   vol 1.1x · $7.4M · on CB
-ENA    15m  -1.3%  1h  -3.1%
-   vol 1.0x · $9.1M · on CB
-SUI    15m  -1.0%  1h  -2.9%
-   vol 1.1x · $17M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.9%  1h  -4.7%
+   vol 0.3x · $5.4M · on CB
 
-👀 WATCH (52)
-  STX ICP APE FARTCOIN KERNEL
-  USELESS PENGU BILL PEARL CRV
-  FIL SEI APT DOT FET PEPE XRP
-  DOGE INJ WLD ATOM TAO VVV
-  DRV RENDER PUMP CRO AAVE
-  ALGO ARB ONDO SOL ZRO CT QNT
-  LINK BNB WIF ZEC ADA HYPE
-  PONS AVAX TON NEAR POL BTC
-  AERO BCH MON LIGHTER XPL
+👀 WATCH (26)
+  STABLE BILL WLFI DRV SEI ICP
+  MON TRUMP CRO PONS CBETH CT
+  STX CRV POL ARB HBAR PEPE
+  XLM WIF AVAX SOL PEARL DOGE
+  USELESS ONDO
 
 15m/1h = price change
 vol = volume vs normal
