@@ -1,28 +1,26 @@
 CRYPTO SCAN
-Thu 11:35 PM CT
-24 flagged · 0 buy signals
+Thu 11:40 PM CT
+37 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ZEC    15m  -1.6%  1h  -2.5%
-   vol 2.1x · $455M · on CB
-
 ⚪ THIN (low volume) (1)
-STABLE 15m  -9.0%  1h +13.2%
-   vol 0.6x · $818K · on CB
+RITUAL 15m  -2.0%  1h -10.3%
+   vol 2.6x · $891K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-ALGO   15m  +1.8%  1h  +2.2%
-   vol 0.8x · $12M · on CB
+FIGHT  15m  -1.7%  1h  +0.1%
+   vol 0.6x · $5.6M · on CB
 
-👀 WATCH (21)
-  GRASS WLFI ZRO RITUAL MON
-  FARTCOIN VVV USELESS PEPE
-  QNT PYTH MORPHO CBETH STX
-  CRV ATOM STRK ENA PAXG XPL
-  BNB
+👀 WATCH (35)
+  BILL ZRO GRASS DRV EIGEN
+  WLFI NEAR ENA ZEC PENGU VVV
+  TAO WLD SUI AAVE PUMP INJ
+  QNT MORPHO ONDO LIGHTER AVAX
+  APE STRK CBETH STX ATOM XPL
+  DOT TIA ADA WIF FARTCOIN
+  ALGO PEARL
 
 15m/1h = price change
 vol = volume vs normal
