@@ -1,21 +1,27 @@
 CRYPTO SCAN
-Thu 9:25 PM CT
-22 flagged · 0 buy signals
+Thu 9:30 PM CT
+45 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +3.7%  1h  +3.9%
-   vol 0.0x · $6.2M · on CB
-STRK   15m  +1.7%  1h  -0.7%
-   vol 0.6x · $18M · on CB
+🟡 AGAINST TREND / FADING (1)
+ALGO   15m  +2.0%  1h  -0.4%
+   vol 4.2x · $12M · on CB
 
-👀 WATCH (20)
-  CT PEARL TRUMP ASTER WLFI
-  EIGEN FIL LIGHTER CBETH PONS
-  MON AERO UNI DRV PYTH ZEC
-  TAO MORPHO CRV SEI
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -2.3%  1h  +2.4%
+   vol 0.2x · $6.0M · on CB
+
+👀 WATCH (43)
+  ZRO EIGEN ASTER CRO CT SEI
+  PONS MON FIL VVV USELESS
+  STRK PEARL STX RITUAL DOT
+  ENA PUMP TON RENDER CRV INJ
+  TIA NEAR LTC HBAR ARB
+  LIGHTER PEPE WIF APT ONDO
+  POL ADA GRASS AAVE SUI APE
+  DOGE XPL XRP BNB PAXG
 
 15m/1h = price change
 vol = volume vs normal
