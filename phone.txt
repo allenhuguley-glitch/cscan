@@ -1,41 +1,36 @@
 CRYPTO SCAN
-Fri 9:30 AM CT
-60 flagged · 0 buy signals
+Fri 9:35 AM CT
+58 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-LTC    15m  -1.3%  1h  -2.3%
-   vol 2.5x · $11M · on CB
+⚪ THIN (low volume) (3)
+BIGTIME 15m  +2.7%  1h  -6.4%
+   vol 2.3x · $1.0M · on CB
+EIGEN  15m  -4.0%  1h  -5.2%
+   vol 1454.2x · $887K · on CB
+STABLE 15m  -3.5%  1h -11.9%
+   vol 0.2x · $1.4M · on CB
 
-⚪ THIN (low volume) (2)
-BIGTIME 15m  -4.1%  1h  -9.9%
-   vol 0.9x · $978K · on CB
-STABLE 15m  -2.5%  1h -10.9%
-   vol 0.1x · $1.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+UNI    15m  -1.3%  1h  -3.2%
+   vol 1.1x · $7.4M · on CB
+ENA    15m  -1.3%  1h  -3.1%
+   vol 1.0x · $9.1M · on CB
+SUI    15m  -1.0%  1h  -2.9%
+   vol 1.1x · $17M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  -2.1%  1h  -1.3%
-   vol 0.6x · $5.6M · on CB
-SUI    15m  -1.2%  1h  -2.8%
-   vol 1.5x · $17M · on CB
-NEAR   15m  -1.1%  1h  -3.2%
-   vol 0.7x · $51M · on CB
-VVV    15m  -1.0%  1h  -2.7%
-   vol 1.2x · $13M · on CB
-
-👀 WATCH (53)
-  USELESS ZRO STX APE RENDER
-  BILL KERNEL PENGU DRV CRV
-  ARB ICP RARE WLD FARTCOIN
-  PEPE PONS UNI SEI DOT AVAX
-  XRP HYPE PEARL HBAR FET DOGE
-  BCH INJ QNT AAVE PUMP ENA
-  ONDO LIGHTER AERO LINK APT
-  BTC ADA TAO POL CT WIF BNB
-  TON WLFI FIL SOL ATOM XLM
-  MON SYRUP
+👀 WATCH (52)
+  STX ICP APE FARTCOIN KERNEL
+  USELESS PENGU BILL PEARL CRV
+  FIL SEI APT DOT FET PEPE XRP
+  DOGE INJ WLD ATOM TAO VVV
+  DRV RENDER PUMP CRO AAVE
+  ALGO ARB ONDO SOL ZRO CT QNT
+  LINK BNB WIF ZEC ADA HYPE
+  PONS AVAX TON NEAR POL BTC
+  AERO BCH MON LIGHTER XPL
 
 15m/1h = price change
 vol = volume vs normal
