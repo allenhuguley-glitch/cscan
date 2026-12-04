@@ -1,22 +1,22 @@
 CRYPTO SCAN
-Thu 10:30 PM CT
-29 flagged · 0 buy signals
+Thu 10:35 PM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-RITUAL 15m  +2.3%  1h  -6.0%
-   vol 1.4x · $1.1M · on CB
-BILL   15m  -2.3%  1h  -2.5%
-   vol 1.0x · $1.6M · on CB
+🔴 REAL DROPS (1)
+STRK   15m  -1.9%  1h  -2.3%
+   vol 3.8x · $17M · on CB
 
-👀 WATCH (27)
-  GRASS CRO ZRO LIGHTER STRK
-  PENGU CRV DASH ASTER SEI WLD
-  CT SKY PUMP WIF PEARL AERO
-  VVV FARTCOIN CBETH SOL XLM
-  XRP DOT APT BNB ZEC
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -3.6%  1h  -4.8%
+   vol 0.7x · $5.7M · on CB
+
+👀 WATCH (17)
+  DRV BILL PEARL ZEC NEAR CRV
+  PYTH INJ SUI DASH BTC PUMP
+  CT LIGHTER SEI PAXG CBETH
 
 15m/1h = price change
 vol = volume vs normal
