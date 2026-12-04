@@ -1,36 +1,39 @@
 CRYPTO SCAN
-Fri 4:55 AM CT
-51 flagged · 0 buy signals
+Fri 5:00 AM CT
+57 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-APE    15m  +2.8%  1h  +2.5%
-   vol 1.5x · $822K · on CB
 WHUF   15m  +2.6%  1h  -4.5%
-   vol 0.0x · $724K · on CB
+   vol 0.0x · $723K · on CB
 CBETH  15m  +2.4%  1h  +2.2%
    vol 0.5x · $2.1M · on CB
+BIGTIME 15m  -2.3%  1h  +1.4%
+   vol 0.0x · $895K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-FIGHT  15m  +4.7%  1h  +3.8%
-   vol 0.7x · $6.0M · on CB
-STRK   15m  +1.2%  1h  +2.2%
-   vol 0.7x · $16M · on CB
-ZEC    15m  -1.6%  1h  +1.3%
-   vol 1.2x · $460M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +1.8%  1h  +3.7%
+   vol 0.3x · $6.1M · on CB
+ALGO   15m  +1.2%  1h  +0.1%
+   vol 0.2x · $12M · on CB
+ZEC    15m  -1.4%  1h  +1.2%
+   vol 0.8x · $457M · on CB
+VVV    15m  -1.0%  1h  +0.7%
+   vol 0.9x · $16M · on CB
 
-👀 WATCH (45)
-  BIGTIME BILL PYTH USELESS
-  TRUMP RITUAL PONS INJ ASTER
-  XRP LIGHTER DASH PUMP VVV
-  SEI AERO STABLE ENA FARTCOIN
-  XPL DOT WLD SOL HYPE PEPE
-  BTC AAVE SUI QNT ICP TAO CRV
-  UNI EIGEN SKY FET PENGU ETH
-  MORPHO ATOM AVAX MON DOGE
-  TON PAXG
+👀 WATCH (50)
+  PYTH APE PONS TRUMP RITUAL
+  ASTER INJ ICP PENGU STRK FET
+  ARB FARTCOIN CT CRV DOT PUMP
+  BTC QNT XRP ONDO STABLE SUI
+  BCH ENA HYPE TON LIGHTER
+  BILL AERO EIGEN WLD ZRO TAO
+  ADA PEPE FIL AAVE ATOM
+  USELESS SOL AVAX UNI NEAR
+  MORPHO XLM DOGE LINK MON
+  PAXG
 
 15m/1h = price change
 vol = volume vs normal
