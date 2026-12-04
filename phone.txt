@@ -1,33 +1,35 @@
 CRYPTO SCAN
-Fri 4:40 AM CT
-36 flagged · 0 buy signals
+Fri 4:45 AM CT
+47 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
+⚪ THIN (low volume) (3)
+BIGTIME 15m  +3.4%  1h  +0.6%
+   vol 1.2x · $927K · on CB
 PYTH   15m  +2.5%  1h  +1.9%
-   vol 0.0x · $741K · on CB
+   vol 0.0x · $740K · on CB
 CBETH  15m  +2.4%  1h  +2.2%
    vol 0.5x · $2.1M · on CB
-DASH   15m  +2.3%  1h  +1.7%
-   vol 5.8x · $962K · on CB
-PUMP   15m  +2.0%  1h  +1.9%
-   vol 1.9x · $4.5M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ZEC    15m  -2.0%  1h  +1.8%
-   vol 0.7x · $466M · on CB
-ALGO   15m  -1.1%  1h  +1.4%
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +2.3%  1h  +2.5%
+   vol 1.1x · $5.8M · on CB
+ALGO   15m  -2.5%  1h  +1.3%
    vol 1.0x · $12M · on CB
+ENA    15m  -1.1%  1h  +0.9%
+   vol 0.4x · $12M · on CB
 
-👀 WATCH (30)
-  LIGHTER BILL SEI RENDER SKY
-  RITUAL ATOM STABLE POL INJ
-  TON NEAR VVV USELESS TRUMP
-  WLFI DRV ZRO QNT EIGEN SOL
-  XPL DOT WHUF STRK ONDO BNB
-  HBAR FARTCOIN ETH
+👀 WATCH (41)
+  INJ USELESS SKY BILL PUMP
+  RITUAL XPL STABLE WLFI PONS
+  TRUMP ZEC SOL DASH HYPE
+  FARTCOIN XRP STRK TON FIL
+  ZRO AAVE UNI BNB LIGHTER VVV
+  SEI DRV EIGEN MON SUI HBAR
+  AERO TAO ARB ONDO BCH AVAX
+  WHUF CT WIF
 
 15m/1h = price change
 vol = volume vs normal
