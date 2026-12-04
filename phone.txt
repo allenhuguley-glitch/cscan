@@ -1,31 +1,27 @@
 CRYPTO SCAN
-Thu 8:50 PM CT
-40 flagged · 0 buy signals
+Thu 8:55 PM CT
+34 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-RITUAL 15m  -3.5%  1h -11.4%
-   vol 0.6x · $1.2M · on CB
+⚪ THIN (low volume) (2)
+RITUAL 15m  -3.3%  1h  -8.6%
+   vol 0.7x · $1.2M · on CB
+PEARL  15m  -2.9%  1h  -3.1%
+   vol 0.6x · $3.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-FIGHT  15m  +3.9%  1h  +3.2%
-   vol 0.1x · $6.6M · on CB
-STRK   15m  -1.7%  1h  -1.8%
-   vol 0.6x · $17M · on CB
-LIGHTER 15m  -1.6%  1h  -2.2%
-   vol 1.7x · $5.1M · on CB
-ZEC    15m  -1.2%  1h  -2.3%
-   vol 1.7x · $463M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -1.6%  1h  +1.2%
+   vol 0.0x · $6.4M · on CB
 
-👀 WATCH (35)
-  PEARL APE ASTER STX ZRO MON
-  CRV PONS WIF ALGO PEPE CRO
-  TON DRV WLFI EIGEN NEAR PYTH
-  HYPE CBETH CT USELESS SEI
-  HBAR PUMP UNI GRASS TIA APT
-  ENA BCH PENGU DASH FIL ARB
+👀 WATCH (31)
+  PYTH TON STX LIGHTER PONS
+  MON ZEC DRV WLFI APE MORPHO
+  WIF STRK EIGEN CRO GRASS
+  TRUMP CRV TIA BCH HBAR ETH
+  PAXG FIL SKY WLD DOGE FET
+  SUI ASTER HYPE
 
 15m/1h = price change
 vol = volume vs normal
