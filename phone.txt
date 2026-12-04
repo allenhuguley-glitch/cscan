@@ -1,31 +1,29 @@
 CRYPTO SCAN
-Fri 1:20 PM CT
-50 flagged · 1 buy signal
+Fri 1:25 PM CT
+28 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-VVV    15m  +3.9%  1h  +4.4%
-   vol 3.9x · $14M · on CB
+VVV    15m  +3.2%  1h  +4.3%
+   vol 2.8x · $14M · on CB
 
-⚪ THIN (low volume) (2)
-APE    15m  +2.0%  1h  +1.8%
-   vol 0.4x · $686K · on CB
-FIGHT  15m  -3.6%  1h  +0.7%
-   vol 0.8x · $4.3M · on CB
+⚪ THIN (low volume) (1)
+FIGHT  15m  -2.6%  1h  +0.8%
+   vol 0.7x · $4.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-NEAR   15m  +1.5%  1h  +1.4%
-   vol 0.5x · $46M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ZEC    15m  -1.8%  1h  +1.2%
+   vol 0.6x · $307M · on CB
+QNT    15m  -1.6%  1h  -2.3%
+   vol 1.8x · $5.4M · on CB
+STRK   15m  -1.1%  1h  -3.8%
+   vol 0.1x · $7.2M · on CB
 
-👀 WATCH (46)
-  SKY RARE XPL WLFI DRV MON
-  EIGEN RENDER STABLE PUMP
-  LIGHTER SEI PONS ICP INJ ENA
-  WIF APT AERO AMP SUI SOL
-  STRK BNB POL LINK AVAX HNT
-  XCN DOT FARTCOIN FLR PEPE
-  FET WLD ADA ZRO CBETH ETH
-  TAO BTC AAVE ONDO ATOM CT
-  USELESS
+👀 WATCH (23)
+  BIGTIME RARE WLFI STABLE ARB
+  APE POL ALGO HNT MON SKY DRV
+  FARTCOIN TRUMP INJ FET
+  MORPHO PEARL ZRO CT ATOM WLD
+  WIF
 
 15m/1h = price change
 vol = volume vs normal
