@@ -1,19 +1,26 @@
 CRYPTO SCAN
-Fri 5:45 AM CT
-22 flagged · 0 buy signals
+Fri 5:50 AM CT
+38 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.1%  1h  +7.3%
-   vol 0.6x · $6.3M · on CB
+⚪ THIN (low volume) (1)
+BIGTIME 15m  +2.2%  1h  -3.2%
+   vol 0.8x · $970K · on CB
 
-👀 WATCH (21)
-  APE STABLE BILL INJ CT
-  FARTCOIN PUMP PENGU DASH ZRO
-  HBAR RENDER RARE QNT LIGHTER
-  EIGEN WIF CBETH ENA WLFI POL
+⚪ MOVED, NO VOLUME SPIKE (1)
+FIGHT  15m  -1.6%  1h  +6.4%
+   vol 0.5x · $6.3M · on CB
+
+👀 WATCH (36)
+  BILL PENGU STABLE FET
+  FARTCOIN RENDER WLFI TRUMP
+  ZEC XPL NEAR USELESS DRV TON
+  MON VVV DOT PUMP APE ARB
+  EIGEN SUI RARE PEARL XRP ENA
+  LTC FIL BNB AAVE WIF ASTER
+  DOGE CBETH ICP AERO
 
 15m/1h = price change
 vol = volume vs normal
