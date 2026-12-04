@@ -1,33 +1,35 @@
 CRYPTO SCAN
-Fri 5:20 PM CT
+Fri 5:23 PM CT
 71 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🔴 REAL DROPS (1)
+ICP    15m  -5.0%  1h  -7.7%
+   vol 2.8x · $5.3M · on CB
+
 🟡 AGAINST TREND / FADING (4)
 ZEC    15m  +2.2%  1h  -1.5%
-   vol 2.5x · $331M · on CB
+   vol 2.5x · $330M · on CB
 HYPE   15m  +2.0%  1h  -1.0%
    vol 2.3x · $90M · on CB
 XLM    15m  -2.4%  1h  -8.8%
    vol 2.4x · $14M · on CB
 SUI    15m  -1.4%  1h -10.8%
-   vol 2.9x · $17M · on CB
+   vol 2.9x · $18M · on CB
 
-⚪ THIN (low volume) (25)
+⚪ THIN (low volume) (24)
 PEARL  15m  +4.1%  1h  +2.6%
    vol 5.3x · $1.9M · on CB
-ICP    15m  -5.0%  1h  -7.7%
-   vol 2.8x · $4.8M · on CB
 PENGU  15m  -4.3%  1h -11.7%
    vol 0.8x · $1.7M · on CB
 CRV    15m  -4.2%  1h -14.2%
-   vol 2.8x · $1.4M · on CB
+   vol 2.8x · $1.5M · on CB
 TIA    15m  -4.2%  1h -12.6%
-   vol 1.9x · $799K · on CB
+   vol 1.9x · $802K · on CB
 ASTER  15m  -3.7%  1h -13.1%
-   vol 1.0x · $835K · on CB
+   vol 1.0x · $839K · on CB
 AMP    15m  -3.6%  1h  -6.7%
    vol 2.0x · $1.0M · on CB
 FARTCOIN 15m  -3.5%  1h -15.4%
@@ -35,8 +37,10 @@ FARTCOIN 15m  -3.5%  1h -15.4%
 PONS   15m  -3.4%  1h -16.2%
    vol 3.2x · $1.0M · on CB
 APT    15m  -3.3%  1h -13.1%
-   vol 0.7x · $743K · on CB
-  +15 more
+   vol 0.7x · $750K · on CB
+HNT    15m  -3.3%  1h  -5.8%
+   vol 0.7x · $717K · on CB
+  +14 more
 
 ⚪ MOVED, NO VOLUME SPIKE (11)
 VVV    15m  +1.2%  1h  -4.9%
@@ -44,13 +48,13 @@ VVV    15m  +1.2%  1h  -4.9%
 TAO    15m  -3.2%  1h -11.2%
    vol 1.3x · $12M · on CB
 XRP    15m  -3.2%  1h  -9.6%
-   vol 1.8x · $219M · on CB
+   vol 1.8x · $221M · on CB
 BTC    15m  -2.1%  1h  -7.6%
    vol 1.6x · $2.9B · on CB
 LTC    15m  -2.0%  1h -10.5%
    vol 0.9x · $13M · on CB
 ALGO   15m  -2.0%  1h  -3.5%
-   vol 0.8x · $8.2M · on CB
+   vol 0.8x · $8.4M · on CB
 ADA    15m  -1.8%  1h  -9.4%
    vol 1.6x · $17M · on CB
 DOGE   15m  -1.7%  1h -11.8%
@@ -58,7 +62,7 @@ DOGE   15m  -1.7%  1h -11.8%
 HBAR   15m  -1.2%  1h  -9.7%
    vol 1.8x · $11M · on CB
 AVAX   15m  -1.1%  1h  -9.3%
-   vol 1.7x · $10.0M · on CB
+   vol 1.7x · $10M · on CB
   +1 more
 
 👀 WATCH (31)
