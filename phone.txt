@@ -1,36 +1,21 @@
 CRYPTO SCAN
-Fri 11:50 AM CT
-51 flagged · 0 buy signals
+Fri 11:55 AM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-FIGHT  15m  +2.4%  1h  +2.9%
-   vol 0.7x · $4.1M · on CB
-HNT    15m  -2.6%  1h  -6.7%
-   vol 0.5x · $614K · on CB
-AMP    15m  -2.4%  1h  +1.4%
-   vol 0.5x · $731K · on CB
-APE    15m  -2.0%  1h  +0.0%
-   vol 1.8x · $732K · on CB
+⚪ THIN (low volume) (2)
+MON    15m  +2.2%  1h  +2.8%
+   vol 1.9x · $3.6M · on CB
+HNT    15m  -3.7%  1h  -8.1%
+   vol 0.3x · $606K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-XRP    15m  -1.4%  1h  -2.9%
-   vol 0.8x · $184M · on CB
-ZEC    15m  -1.3%  1h  +0.2%
-   vol 0.5x · $310M · on CB
-
-👀 WATCH (45)
-  FARTCOIN PUMP RARE EIGEN
-  USELESS SOL DOT INJ HYPE MON
-  POL SEI FET SUI XCN NEAR
-  DOGE FIL ENA RENDER TRUMP
-  FLR TON CT ONDO PEARL TAO
-  WIF ADA UNI HBAR PEPE PONS
-  ZRO BNB DRV LTC ATOM AAVE
-  BTC AVAX BCH LINK WLD
-  BIGTIME
+👀 WATCH (22)
+  PUMP TON PONS BIGTIME FIGHT
+  WLFI NEAR ALGO FIL AMP STRK
+  HYPE DRV XCN FET FLR APE QNT
+  ZEC PAXG DOT POL
 
 15m/1h = price change
 vol = volume vs normal
