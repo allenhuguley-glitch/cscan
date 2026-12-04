@@ -1,25 +1,27 @@
 CRYPTO SCAN
-Fri 9:45 AM CT
-35 flagged · 0 buy signals
+Fri 9:50 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-BIGTIME 15m  +3.1%  1h  -4.2%
-   vol 0.5x · $1.0M · on CB
+🟡 AGAINST TREND / FADING (1)
+STRK   15m  -2.7%  1h  -3.6%
+   vol 2.2x · $12M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  -2.9%  1h  -4.7%
-   vol 0.3x · $5.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m  -3.0%  1h  -4.0%
+   vol 0.5x · $5.4M · on CB
+ZEC    15m  -1.1%  1h  -0.7%
+   vol 1.8x · $332M · on CB
 
-👀 WATCH (33)
-  EIGEN BILL USELESS ARB PONS
-  LTC APE STX MON CRO DOT STRK
-  HYPE FIL CT APT RENDER PEPE
-  WLFI XCN FARTCOIN ONDO XPL
-  PUMP ASTER POL NEAR BTC WHUF
-  TAO SEI ZEC ICP
+👀 WATCH (27)
+  APE EIGEN STABLE MON BILL
+  BIGTIME RARE WLFI CRO ONDO
+  RENDER PONS FARTCOIN HYPE
+  CRV PUMP ASTER WHUF ALGO LTC
+  PENGU APT CBETH PAXG SEI CT
+  AAVE
 
 15m/1h = price change
 vol = volume vs normal
