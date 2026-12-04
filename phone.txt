@@ -1,33 +1,35 @@
 CRYPTO SCAN
-Fri 3:15 PM CT
-47 flagged · 0 buy signals
+Fri 3:20 PM CT
+50 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-SOL    15m  -1.4%  1h  -0.8%
-   vol 0.8x · $182M · on CB
-UNI    15m  -1.3%  1h  -0.6%
-   vol 0.3x · $7.2M · on CB
-ENA    15m  -1.2%  1h  +0.8%
-   vol 0.8x · $5.3M · on CB
-QNT    15m  -1.2%  1h  -0.7%
-   vol 0.2x · $6.4M · on CB
-ETH    15m  -1.0%  1h  -1.1%
-   vol 0.6x · $530M · on CB
-ZEC    15m  -1.0%  1h  +2.4%
-   vol 1.0x · $312M · on CB
+⚪ MOVED, NO VOLUME SPIKE (7)
+STRK   15m  -1.6%  1h  +1.4%
+   vol 0.1x · $6.6M · on CB
+ALGO   15m  -1.4%  1h  +2.9%
+   vol 0.4x · $7.8M · on CB
+ENA    15m  -1.4%  1h  +0.6%
+   vol 1.2x · $5.2M · on CB
+HYPE   15m  -1.2%  1h  +0.7%
+   vol 1.4x · $78M · on CB
+QNT    15m  -1.1%  1h  -0.6%
+   vol 0.2x · $6.3M · on CB
+NEAR   15m  -1.1%  1h  +0.8%
+   vol 0.3x · $42M · on CB
+ZEC    15m  -1.0%  1h  +3.0%
+   vol 0.4x · $309M · on CB
 
-👀 WATCH (41)
-  LIGHTER PONS ARB SKY INJ FLR
-  MON TON NEAR WIF MORPHO BNB
-  BTC FIL LINK STRK TIA AAVE
-  TAO DOGE AVAX USELESS ZRO
-  VVV HNT BCH PEPE ADA PUMP
-  SHIB CRV DOT FIGHT FET
-  FARTCOIN SUI HBAR CT STABLE
-  AERO XCN
+👀 WATCH (43)
+  PEARL USELESS PONS ARB WIF
+  HNT STABLE FARTCOIN INJ APT
+  TON FLR PEPE PUMP POL SHIB
+  BIGTIME FET SUI SOL ATOM SEI
+  AAVE ADA XPL MORPHO AVAX XRP
+  ONDO UNI MON DOGE WLFI BCH
+  CRV TRUMP TIA FIL APE XCN
+  XLM RENDER DRV
 
 15m/1h = price change
 vol = volume vs normal
