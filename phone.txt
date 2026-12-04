@@ -1,25 +1,20 @@
 CRYPTO SCAN
-Fri 4:05 PM CT
-45 flagged · 0 buy signals
+Fri 4:10 PM CT
+25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ZEC    15m  +1.4%  1h  -1.9%
-   vol 1.1x · $299M · on CB
-XRP    15m  +1.2%  1h  -0.7%
-   vol 1.4x · $183M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ALGO   15m  +1.1%  1h  -0.6%
+   vol 0.6x · $7.9M · on CB
 
-👀 WATCH (43)
-  BIGTIME HNT XCN WLFI ARB
-  FIGHT FLR PEARL PENGU AMP
-  NEAR BTC CT WIF STABLE ONDO
-  STRK HYPE APE FIL ALGO AAVE
-  HBAR ASTER RARE BNB ICP SUI
-  ENA POL XLM DOT PEPE LTC
-  DOGE CBETH AVAX FET AERO
-  TRUMP USELESS CRO INJ
+👀 WATCH (24)
+  XCN HNT BIGTIME RARE WLFI
+  PEARL BTC AMP XRP ZEC PENGU
+  ARB VET ATOM APE NEAR HYPE
+  WIF BNB CT CRO TRUMP CBETH
+  PEPE
 
 15m/1h = price change
 vol = volume vs normal
