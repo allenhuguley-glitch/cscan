@@ -1,52 +1,34 @@
 CRYPTO SCAN
-Fri 3:50 PM CT
-63 flagged · 0 buy signals
+Fri 3:55 PM CT
+53 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-SOL    15m  -1.2%  1h  -1.1%
-   vol 2.1x · $179M · on CB
-
-🟡 AGAINST TREND / FADING (1)
-STRK   15m  -2.5%  1h  -4.7%
-   vol 5.0x · $6.2M · on CB
-
 ⚪ THIN (low volume) (2)
-PEARL  15m  +4.1%  1h  -1.2%
-   vol 0.3x · $1.8M · on CB
-WLFI   15m  -2.5%  1h  -3.4%
-   vol 1.7x · $3.3M · on CB
+PEARL  15m  +3.2%  1h  -2.2%
+   vol 0.2x · $1.8M · on CB
+APE    15m  -2.2%  1h  -1.5%
+   vol 0.3x · $648K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (8)
-ZEC    15m  -2.8%  1h  -1.5%
-   vol 1.3x · $296M · on CB
-ALGO   15m  -1.7%  1h  +0.6%
-   vol 0.3x · $7.8M · on CB
-QNT    15m  -1.3%  1h  -2.4%
-   vol 0.6x · $6.4M · on CB
-VVV    15m  -1.2%  1h  -2.0%
-   vol 1.0x · $14M · on CB
-NEAR   15m  -1.1%  1h  -1.2%
-   vol 1.1x · $41M · on CB
-TAO    15m  -1.1%  1h  -1.3%
-   vol 0.8x · $9.9M · on CB
-SUI    15m  -1.1%  1h  -1.4%
-   vol 0.8x · $13M · on CB
-HBAR   15m  -1.0%  1h  -0.8%
-   vol 0.5x · $8.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ZEC    15m  -2.2%  1h  -1.1%
+   vol 0.7x · $296M · on CB
+STRK   15m  -1.4%  1h  -3.8%
+   vol 0.6x · $6.2M · on CB
+ALGO   15m  -1.1%  1h  -0.1%
+   vol 0.5x · $7.8M · on CB
 
-👀 WATCH (51)
-  FARTCOIN TIA FIL DOT APE
-  USELESS WIF ONDO PONS INJ
-  ZRO ATOM TRUMP APT PUMP ICP
-  VET ARB FET MON SKY BCH DRV
-  FIGHT ADA DOGE XRP BIGTIME
-  UNI TON SHIB LINK ENA CT
-  HYPE ASTER MORPHO HNT AVAX
-  FLR BTC CRO ETH XCN XLM AAVE
-  AERO LTC XPL PENGU POL
+👀 WATCH (48)
+  WLFI TIA USELESS TRUMP CT
+  FARTCOIN FIL WIF MORPHO ICP
+  DRV INJ BCH PUMP QNT FET
+  PEPE BIGTIME TON SHIB MON
+  TAO CRV SOL EIGEN SUI FLR
+  CRO DOT RARE DOGE ONDO HBAR
+  XCN VET ADA ARB NEAR STABLE
+  ZRO ATOM ENA XPL PONS LINK
+  SKY HYPE POL
 
 15m/1h = price change
 vol = volume vs normal
