@@ -1,39 +1,32 @@
 CRYPTO SCAN
-Fri 7:45 AM CT
-48 flagged · 0 buy signals
+Fri 7:50 AM CT
+42 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
+⚪ THIN (low volume) (1)
 APE    15m  +4.2%  1h  +1.5%
-   vol 1.1x · $868K · on CB
-STABLE 15m  -2.7%  1h  +5.1%
-   vol 1.2x · $1.4M · on CB
+   vol 1.1x · $862K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-FIGHT  15m  +4.0%  1h  +5.2%
-   vol 0.5x · $5.9M · on CB
-ENA    15m  +1.8%  1h  +0.5%
-   vol 0.3x · $10M · on CB
-PEPE   15m  +1.2%  1h  +1.2%
-   vol 0.1x · $6.7M · on CB
-SOL    15m  +1.2%  1h  +0.2%
-   vol 0.7x · $200M · on CB
-VVV    15m  +1.1%  1h  +1.9%
-   vol 1.3x · $14M · on CB
-STRK   15m  -1.0%  1h  -2.0%
-   vol 1.5x · $15M · on CB
+⚪ MOVED, NO VOLUME SPIKE (4)
+FIGHT  15m  +2.3%  1h  +6.8%
+   vol 1.0x · $6.0M · on CB
+ZEC    15m  -1.5%  1h  -1.0%
+   vol 0.9x · $433M · on CB
+ALGO   15m  -1.2%  1h  -5.8%
+   vol 0.5x · $11M · on CB
+HYPE   15m  -1.1%  1h  +0.1%
+   vol 0.9x · $105M · on CB
 
-👀 WATCH (40)
-  PAXG BIGTIME USELESS INJ
-  RARE ARB PENGU CT PUMP TAO
-  PEARL SKY XRP BTC XCN TRUMP
-  UNI AERO ZRO FET FIL
-  FARTCOIN ALGO ETH DOGE DOT
-  POL BNB ONDO AAVE CRO WLD
-  WLFI AVAX LTC HYPE DRV NEAR
-  SUI XPL
+👀 WATCH (37)
+  PAXG STABLE USELESS TRUMP
+  INJ XPL BIGTIME RARE CT PONS
+  SKY XCN FARTCOIN ARB ENA POL
+  QNT WLD CRV STX SUI MON ATOM
+  WLFI FET VVV CBETH BCH ADA
+  AVAX AAVE ONDO NEAR XLM BTC
+  BILL CRO
 
 15m/1h = price change
 vol = volume vs normal
