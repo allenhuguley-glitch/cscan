@@ -1,34 +1,25 @@
 CRYPTO SCAN
-Fri 12:45 PM CT
-29 flagged · 0 buy signals
+Fri 12:50 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (5)
-FIGHT  15m  +4.3%  1h  +8.4%
-   vol 2.1x · $4.5M · on CB
-RARE   15m  +3.9%  1h  +4.7%
-   vol 10.8x · $689K · on CB
-AMP    15m  -4.2%  1h  -1.9%
-   vol 0.1x · $788K · on CB
-BIGTIME 15m  -3.7%  1h  -3.9%
-   vol 1.2x · $1.0M · on CB
-HNT    15m  -2.4%  1h  -2.8%
-   vol 0.1x · $637K · on CB
+⚪ THIN (low volume) (2)
+RARE   15m  +2.8%  1h  +3.6%
+   vol 3.3x · $687K · on CB
+BIGTIME 15m  -2.3%  1h  -3.4%
+   vol 4.9x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  -3.0%  1h  -2.4%
-   vol 1.8x · $7.5M · on CB
-NEAR   15m  -1.4%  1h  -1.0%
-   vol 0.9x · $45M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  -4.3%  1h  -3.1%
+   vol 0.6x · $7.4M · on CB
 
-👀 WATCH (22)
-  WLFI TON INJ USELESS EIGEN
-  FARTCOIN TRUMP DRV AAVE CRO
-  APE MORPHO STABLE AERO ARB
-  SOL ZEC LIGHTER ZRO VVV ALGO
-  WIF
+👀 WATCH (18)
+  WLFI STABLE MORPHO TON FIGHT
+  INJ ZEC FARTCOIN TRUMP DOT
+  MON AMP CRO PONS SKY EIGEN
+  ATOM WIF
 
 15m/1h = price change
 vol = volume vs normal
