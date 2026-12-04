@@ -1,35 +1,34 @@
 CRYPTO SCAN
-Fri 9:10 AM CT
-61 flagged · 0 buy signals
+Fri 9:15 AM CT
+52 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-RARE   15m  +2.5%  1h  +0.5%
-   vol 4.5x · $680K · on CB
-STABLE 15m  -3.6%  1h  -5.5%
-   vol 0.4x · $1.4M · on CB
-BILL   15m  -2.2%  1h  -5.5%
-   vol 1.0x · $709K · on CB
+🔴 REAL DROPS (1)
+HYPE   15m  -1.0%  1h  -1.6%
+   vol 3.1x · $91M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  -3.1%  1h  +1.6%
-   vol 1.4x · $5.9M · on CB
-NEAR   15m  -1.0%  1h  -2.2%
-   vol 0.9x · $53M · on CB
+⚪ THIN (low volume) (2)
+BIGTIME 15m  -3.9%  1h  -8.5%
+   vol 3.5x · $1.0M · on CB
+STABLE 15m  -2.2%  1h  -6.8%
+   vol 1.1x · $1.4M · on CB
 
-👀 WATCH (56)
-  APE USELESS CRV ASTER PONS
-  MON ZRO PEARL FARTCOIN SYRUP
-  LIGHTER FIL BCH ICP SEI
-  PENGU ONDO PUMP TAO DOGE
-  PEPE WIF EIGEN WLD AAVE CRO
-  STX UNI ATOM SUI ZEC RENDER
-  AVAX AERO XPL ADA XRP SOL
-  ETH APT QNT ALGO LTC TRUMP
-  DOT BNB FET WLFI BTC ENA
-  LINK INJ STRK XCN XLM HBAR
+⚪ MOVED, NO VOLUME SPIKE (1)
+ALGO   15m  -1.7%  1h  -1.9%
+   vol 1.2x · $8.7M · on CB
+
+👀 WATCH (48)
+  APE WLFI MON BILL PONS FIL
+  CRV CRO EIGEN USELESS ATOM
+  TRUMP TON STX PENGU PEARL
+  NEAR PUMP ZRO DRV WLD WIF
+  ICP BCH XCN FARTCOIN APT DOT
+  TAO DOGE SUI XPL XLM ONDO
+  AERO BNB ADA FET BTC SEI ARB
+  RARE RENDER ZEC ETH STRK
+  HBAR KERNEL
 
 15m/1h = price change
 vol = volume vs normal
