@@ -1,37 +1,30 @@
 CRYPTO SCAN
-Fri 10:50 AM CT
-48 flagged · 0 buy signals
+Fri 10:55 AM CT
+54 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-PEARL  15m  +2.9%  1h  +1.7%
-   vol 0.4x · $1.9M · on CB
-USELESS 15m  +2.2%  1h  +0.8%
-   vol 1.0x · $3.0M · on CB
-CRV    15m  +2.0%  1h  +3.3%
-   vol 0.3x · $1.1M · on CB
+⚪ THIN (low volume) (1)
+MON    15m  +2.1%  1h  -0.4%
+   vol 0.9x · $3.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-NEAR   15m  +1.6%  1h  +0.3%
-   vol 0.2x · $48M · on CB
-VVV    15m  +1.5%  1h  +1.3%
-   vol 2.0x · $13M · on CB
-ENA    15m  +1.3%  1h  +0.9%
-   vol 0.9x · $8.5M · on CB
-ZEC    15m  +1.2%  1h  +0.7%
-   vol 0.4x · $319M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+NEAR   15m  +1.0%  1h  -0.8%
+   vol 0.4x · $47M · on CB
+STRK   15m  -1.5%  1h  -1.6%
+   vol 0.5x · $11M · on CB
 
-👀 WATCH (41)
-  MON ARB PONS EIGEN ASTER APT
-  UNI DOT PUMP PENGU FIL SUI
-  XPL BIGTIME APE CT WLD TAO
-  WLFI ZRO INJ ADA QNT STRK
-  LIGHTER SEI XCN DOGE ATOM
-  CRO ICP ALGO ONDO RENDER DRV
-  AVAX RARE HYPE FARTCOIN TON
-  BILL
+👀 WATCH (51)
+  USELESS CRV BIGTIME FIGHT
+  BILL PENGU PONS ARB APT ATOM
+  PEARL ENA HBAR DOT DRV EIGEN
+  XPL RARE CBETH SUI INJ POL
+  PUMP WIF VVV FIL AERO DOGE
+  LIGHTER SEI WLFI ONDO ICP
+  XLM ZRO ADA WLD PEPE TRUMP
+  HYPE BCH AVAX ASTER UNI TAO
+  FARTCOIN TON CRO XCN APE FLR
 
 15m/1h = price change
 vol = volume vs normal
