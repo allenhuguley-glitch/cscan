@@ -1,32 +1,46 @@
 CRYPTO SCAN
-Fri 7:30 AM CT
-51 flagged · 0 buy signals
+Fri 7:35 AM CT
+65 flagged · 4 buy signals
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (4)
+VVV    15m  +1.8%  1h  +2.5%
+   vol 2.5x · $14M · on CB
+ZEC    15m  +1.2%  1h  -0.0%
+   vol 3.3x · $443M · on CB
+HYPE   15m  +1.1%  1h  +0.8%
+   vol 5.4x · $107M · on CB
+BTC    15m  +1.1%  1h  +0.8%
+   vol 4.0x · $3.1B · on CB
+
+🟡 AGAINST TREND / FADING (3)
+ENA    15m  +2.2%  1h  +0.9%
+   vol 2.2x · $10M · on CB
+NEAR   15m  +1.3%  1h  +0.9%
+   vol 3.9x · $64M · on CB
+UNI    15m  +1.0%  1h  -0.1%
+   vol 9.3x · $8.7M · on CB
 
 ⚪ THIN (low volume) (1)
-STABLE 15m  +4.9%  1h +11.6%
-   vol 1.1x · $1.4M · on CB
+USELESS 15m  +2.4%  1h  +0.8%
+   vol 8.2x · $4.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
+⚪ MOVED, NO VOLUME SPIKE (2)
 FIGHT  15m  +5.7%  1h  +1.7%
    vol 1.0x · $5.9M · on CB
-STRK   15m  +1.5%  1h  +2.0%
-   vol 0.3x · $15M · on CB
-ALGO   15m  -1.4%  1h  -3.1%
-   vol 0.6x · $11M · on CB
+ALGO   15m  -1.1%  1h  -3.5%
+   vol 0.5x · $11M · on CB
 
-👀 WATCH (47)
-  PEARL RARE TON BILL ZEC
-  ASTER QNT EIGEN INJ PENGU
-  MON APT USELESS LINK MORPHO
-  POL PEPE WLD PONS BTC AERO
-  XPL WIF BNB PAXG ETH CRV SKY
-  SUI XLM RENDER CRO ADA
-  LIGHTER LTC TRUMP ARB
-  FARTCOIN AVAX DOGE SOL HBAR
-  ATOM TAO XRP HYPE XCN
+👀 WATCH (55)
+  PAXG APE RARE INJ ARB STABLE
+  BIGTIME CRO LIGHTER DOT
+  PENGU FET ETH SUI PEPE WLD
+  POL TAO ADA WLFI XRP BCH
+  LINK BNB AVAX ONDO DOGE XLM
+  PUMP FIL TON FARTCOIN AERO
+  AAVE ZRO SOL PONS APT SKY
+  QNT RENDER ICP CRV DRV WIF
+  LTC HBAR SEI MORPHO XPL ATOM
+  BILL ASTER MON TRUMP
 
 15m/1h = price change
 vol = volume vs normal
