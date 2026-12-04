@@ -1,32 +1,38 @@
 CRYPTO SCAN
-Fri 2:40 AM CT
-41 flagged · 0 buy signals
+Fri 2:45 AM CT
+59 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-STABLE 15m  +2.8%  1h  -3.2%
-   vol 0.4x · $1.0M · on CB
-APE    15m  -4.4%  1h  -5.2%
-   vol 2.9x · $997K · on CB
+STABLE 15m  +4.3%  1h  -0.1%
+   vol 0.2x · $1.0M · on CB
+APE    15m  +2.7%  1h  -2.1%
+   vol 0.0x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-BTC    15m  +1.1%  1h  -0.9%
-   vol 1.1x · $3.8B · on CB
-UNI    15m  +1.0%  1h  -1.6%
-   vol 0.5x · $13M · on CB
-FIGHT  15m  -3.4%  1h  -0.2%
-   vol 1.1x · $5.5M · on CB
+⚪ MOVED, NO VOLUME SPIKE (5)
+STRK   15m  +2.1%  1h  -0.1%
+   vol 0.2x · $16M · on CB
+NEAR   15m  +1.5%  1h  +0.4%
+   vol 1.0x · $75M · on CB
+UNI    15m  +1.5%  1h  -1.6%
+   vol 0.6x · $13M · on CB
+BTC    15m  +1.2%  1h  -0.8%
+   vol 0.6x · $3.8B · on CB
+FIGHT  15m  -4.1%  1h  -3.2%
+   vol 0.3x · $5.5M · on CB
 
-👀 WATCH (36)
-  EIGEN CRO SYRUP PENGU ICP
-  PYTH ARB MORPHO CBETH WLFI
-  INJ TON STX DASH STRK PUMP
-  QNT USELESS TRUMP NEAR PEPE
-  LTC ALGO FET AVAX ATOM ENA
-  XPL ETH SKY ZEC BILL XRP CT
-  PAXG PONS
+👀 WATCH (52)
+  CRO INJ PYTH ARB CBETH BCH
+  ALGO AVAX ENA QNT STX SUI
+  FIL SOL DASH SYRUP BNB PUMP
+  ZEC DOT MON PEARL LTC WIF
+  FET BILL TRUMP USELESS TIA
+  AAVE HYPE XRP ICP PEPE DOGE
+  ZRO ASTER ADA VVV ONDO TAO
+  WLFI PENGU TON XPL ETH XLM
+  CT HBAR ATOM PAXG PONS
 
 15m/1h = price change
 vol = volume vs normal
