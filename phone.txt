@@ -1,42 +1,44 @@
 CRYPTO SCAN
-Thu 8:40 PM CT
-55 flagged · 0 buy signals
+Thu 8:45 PM CT
+60 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-USELESS 15m  -1.2%  1h  -3.6%
-   vol 2.1x · $5.2M · on CB
+🟡 AGAINST TREND / FADING (1)
+UNI    15m  -1.0%  1h  -2.2%
+   vol 2.5x · $15M · on CB
 
-⚪ THIN (low volume) (2)
-WLFI   15m  +2.1%  1h  +0.3%
-   vol 1.4x · $3.7M · on CB
-APE    15m  -2.1%  1h  -0.6%
-   vol 3.3x · $1.3M · on CB
+⚪ THIN (low volume) (1)
+MON    15m  -2.1%  1h  -1.9%
+   vol 2.1x · $4.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-FIGHT  15m  +2.0%  1h  +9.3%
-   vol 0.2x · $6.5M · on CB
-ALGO   15m  -2.3%  1h  -0.8%
-   vol 1.1x · $12M · on CB
-STRK   15m  -1.2%  1h  -2.1%
-   vol 1.0x · $17M · on CB
-SUI    15m  -1.1%  1h  -1.7%
-   vol 0.6x · $31M · on CB
-NEAR   15m  -1.1%  1h  -1.7%
-   vol 1.2x · $83M · on CB
+⚪ MOVED, NO VOLUME SPIKE (7)
+FIGHT  15m  +1.2%  1h  +8.1%
+   vol 0.0x · $6.5M · on CB
+STRK   15m  -2.3%  1h  -2.5%
+   vol 1.1x · $17M · on CB
+USELESS 15m  -1.9%  1h  -4.5%
+   vol 1.1x · $5.2M · on CB
+NEAR   15m  -1.3%  1h  -2.3%
+   vol 1.3x · $83M · on CB
+LIGHTER 15m  -1.3%  1h  -1.3%
+   vol 1.4x · $5.1M · on CB
+ENA    15m  -1.1%  1h  -2.9%
+   vol 0.6x · $13M · on CB
+SUI    15m  -1.1%  1h  -1.9%
+   vol 0.5x · $31M · on CB
 
-👀 WATCH (47)
-  ZRO MON EIGEN CRV TIA PENGU
-  APT PUMP FIL FARTCOIN SOL
-  HYPE AAVE AERO WLD ENA UNI
-  PONS ATOM RITUAL HBAR ARB
-  ASTER LINK DOT DOGE PEARL
-  POL BNB RENDER TAO QNT AVAX
-  ADA CBETH ETH SEI CT PEPE
-  XRP LTC GRASS BTC FET VVV
-  DRV XPL
+👀 WATCH (51)
+  PEARL APE ASTER TON PENGU
+  ZRO EIGEN CRV PUMP ZEC FIL
+  HYPE APT FARTCOIN TIA WLFI
+  PEPE WLD HBAR ICP CRO ALGO
+  AAVE AVAX SOL DRV DASH ATOM
+  ONDO AERO DOT DOGE BTC BNB
+  ADA POL CT LINK SEI RENDER
+  ETH ARB TAO PONS CBETH LTC
+  XRP SKY XLM WIF RITUAL
 
 15m/1h = price change
 vol = volume vs normal
