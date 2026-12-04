@@ -1,32 +1,32 @@
 CRYPTO SCAN
-Fri 3:20 AM CT
-26 flagged · 0 buy signals
+Fri 3:25 AM CT
+43 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (2)
-STRK   15m  +3.1%  1h  +4.7%
-   vol 4.5x · $17M · on CB
-ALGO   15m  +3.0%  1h  +1.8%
-   vol 4.0x · $11M · on CB
-
-⚪ THIN (low volume) (1)
-BIGTIME 15m  +7.1%  1h +10.0%
-   vol 1.2x · $882K · on CB
+⚪ THIN (low volume) (3)
+BIGTIME 15m  +4.7%  1h  +8.2%
+   vol 1.3x · $897K · on CB
+BILL   15m  +3.0%  1h  +3.4%
+   vol 1.3x · $1.1M · on CB
+USELESS 15m  +2.3%  1h  +2.9%
+   vol 0.7x · $4.8M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-ZEC    15m  +1.5%  1h  +2.4%
-   vol 1.2x · $454M · on CB
-FIGHT  15m  -5.3%  1h  -6.9%
-   vol 0.6x · $5.2M · on CB
+ZEC    15m  +1.9%  1h  +2.9%
+   vol 0.2x · $454M · on CB
+FIGHT  15m  -7.9%  1h  -9.7%
+   vol 0.4x · $5.1M · on CB
 
-👀 WATCH (21)
-  BILL APE USELESS MORPHO
-  PEARL TRUMP FARTCOIN TON
-  STABLE CT ASTER PONS SEI
-  PUMP HBAR MON PAXG ARB AVAX
-  XLM WHUF
+👀 WATCH (38)
+  MON ALGO INJ WIF NEAR ENA
+  FARTCOIN PENGU WLFI TAO ARB
+  HYPE CT SUI LIGHTER LINK
+  STRK PUMP FIL WLD MORPHO ICP
+  UNI ATOM BCH ONDO SYRUP QNT
+  AAVE ADA FET DASH ASTER XPL
+  PONS WHUF SEI AERO
 
 15m/1h = price change
 vol = volume vs normal
