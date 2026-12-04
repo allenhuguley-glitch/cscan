@@ -1,28 +1,25 @@
 CRYPTO SCAN
-Fri 3:35 AM CT
-25 flagged · 0 buy signals
+Fri 3:40 AM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-FIGHT  15m  +7.5%  1h  +2.9%
-   vol 2.9x · $5.7M · on CB
-
 ⚪ THIN (low volume) (1)
 WHUF   15m  +2.7%  1h  -8.6%
-   vol 4.0x · $835K · on CB
+   vol 4.0x · $773K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  +1.0%  1h  +1.2%
-   vol 1.0x · $458M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+FIGHT  15m +10.7%  1h  +3.5%
+   vol 0.3x · $5.7M · on CB
+ZEC    15m  +1.3%  1h  +3.7%
+   vol 0.6x · $460M · on CB
 
-👀 WATCH (22)
-  SYRUP MON BIGTIME ASTER
-  STABLE CT BILL APE CRO PONS
-  USELESS TRUMP MORPHO PUMP
-  FET DASH ARB ICP TAO TIA
-  ATOM WLFI
+👀 WATCH (20)
+  RITUAL BIGTIME ASTER APE
+  ALGO CT NEAR BILL STABLE ZRO
+  WLD PEARL VVV TIA SKY CRO
+  USELESS DOT FIL BCH
 
 15m/1h = price change
 vol = volume vs normal
