@@ -1,33 +1,31 @@
 CRYPTO SCAN
-Fri 2:15 PM CT
-44 flagged · 0 buy signals
+Fri 2:20 PM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (3)
-PEARL  15m  -5.6%  1h  -5.8%
-   vol 2.9x · $1.7M · on CB
-AMP    15m  -3.3%  1h  -3.6%
-   vol 5.0x · $875K · on CB
-SKY    15m  -2.3%  1h  -3.7%
-   vol 1.9x · $2.6M · on CB
+PEARL  15m  -2.7%  1h  -6.2%
+   vol 2.1x · $1.7M · on CB
+SKY    15m  -2.2%  1h  -3.2%
+   vol 1.3x · $2.7M · on CB
+AMP    15m  -2.2%  1h  -3.0%
+   vol 0.0x · $876K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  +1.7%  1h  +0.7%
-   vol 0.2x · $6.8M · on CB
-VVV    15m  -1.3%  1h  +0.6%
-   vol 1.6x · $14M · on CB
+ZEC    15m  +1.6%  1h  -1.4%
+   vol 0.6x · $303M · on CB
+STRK   15m  +1.6%  1h  +2.2%
+   vol 0.7x · $6.8M · on CB
 
-👀 WATCH (39)
-  DRV FIGHT FET USELESS
-  LIGHTER RARE WLD CRO APE
-  PONS PUMP ENA ALGO ZRO ONDO
-  ASTER LINK SEI FIL ZEC
-  BIGTIME AAVE ETH AVAX PEPE
-  BTC ATOM DOGE SUI ICP BNB
-  LTC INJ XRP TAO POL CBETH
-  APT XPL
+👀 WATCH (28)
+  LIGHTER DRV FIGHT APE FET
+  STABLE MON RARE BIGTIME ICP
+  BTC ASTER WLFI AAVE TON
+  USELESS ALGO ARB HYPE CRV
+  ZRO BNB AVAX WIF TAO ETH BCH
+  APT
 
 15m/1h = price change
 vol = volume vs normal
