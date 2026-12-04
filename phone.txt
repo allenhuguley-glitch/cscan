@@ -1,24 +1,23 @@
 CRYPTO SCAN
-Fri 9:55 AM CT
-26 flagged · 0 buy signals
+Fri 10:00 AM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-EIGEN  15m  +2.2%  1h  -1.6%
-   vol 1.2x · $929K · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+STRK   15m  -2.3%  1h  -3.0%
+   vol 0.2x · $12M · on CB
+ALGO   15m  -1.6%  1h  -3.6%
+   vol 0.8x · $8.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  -2.5%  1h  -2.6%
-   vol 1.1x · $12M · on CB
-
-👀 WATCH (24)
-  KERNEL MON BIGTIME BILL
-  USELESS HYPE STABLE ENA RARE
-  ONDO PEPE PONS PUMP FARTCOIN
-  LTC PENGU ZEC WHUF ALGO
-  CBETH PAXG CT RENDER WLD
+👀 WATCH (30)
+  BIGTIME KERNEL MON EIGEN
+  PONS VVV ENA USELESS ZEC FET
+  RENDER WIF WLD PEPE NEAR ZRO
+  POL DOT ARB PENGU WHUF CT
+  INJ APT AERO AVAX CRV PAXG
+  PUMP SOL
 
 15m/1h = price change
 vol = volume vs normal
