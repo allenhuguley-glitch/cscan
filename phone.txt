@@ -1,42 +1,27 @@
 CRYPTO SCAN
-Fri 7:05 AM CT
-52 flagged · 0 buy signals
+Fri 7:10 AM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-SOL    15m  -1.0%  1h  -1.3%
-   vol 2.1x · $198M · on CB
-
-🟡 AGAINST TREND / FADING (1)
-ALGO   15m  -3.7%  1h  +0.7%
-   vol 2.9x · $12M · on CB
-
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (4)
+STABLE 15m  +3.1%  1h  +6.4%
+   vol 4.4x · $1.3M · on CB
+BIGTIME 15m  -3.2%  1h  -6.0%
+   vol 1.6x · $939K · on CB
+APE    15m  -2.2%  1h  -0.6%
+   vol 0.3x · $832K · on CB
 ZRO    15m  -2.2%  1h  -2.0%
    vol 17.7x · $1.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-STRK   15m  -2.2%  1h  +3.7%
-   vol 0.8x · $16M · on CB
-HBAR   15m  -1.4%  1h  +0.2%
-   vol 1.9x · $7.9M · on CB
-ZEC    15m  -1.1%  1h  +0.8%
-   vol 0.8x · $444M · on CB
-ENA    15m  -1.0%  1h  +1.1%
-   vol 0.7x · $10M · on CB
-
-👀 WATCH (45)
-  PEARL CRV USELESS WLFI MON
-  PONS FIL FARTCOIN STX WIF
-  ONDO DOT UNI ATOM FET PENGU
-  APE SEI STABLE FIGHT LTC
-  AAVE TON ASTER PUMP WLD
-  EIGEN ADA LIGHTER SUI BCH
-  MORPHO ARB LINK TAO RENDER
-  BTC XLM ETH CBETH AVAX VVV
-  BNB BILL XCN
+👀 WATCH (28)
+  AERO PONS DOT FET CRV
+  LIGHTER SEI FIGHT WIF PUMP
+  STX VVV ALGO HBAR INJ RARE
+  ATOM ZEC WLD EIGEN PENGU
+  CBETH XPL USELESS ONDO PAXG
+  MON BILL
 
 15m/1h = price change
 vol = volume vs normal
