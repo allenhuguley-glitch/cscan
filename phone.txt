@@ -1,27 +1,28 @@
 CRYPTO SCAN
-Fri 5:10 AM CT
-24 flagged · 0 buy signals
+Fri 5:15 AM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
+⚪ THIN (low volume) (3)
 WHUF   15m  +2.6%  1h  -4.5%
    vol 0.0x · $721K · on CB
 CBETH  15m  +2.2%  1h  +2.5%
    vol 0.5x · $2.1M · on CB
+BIGTIME 15m  -4.6%  1h  -4.9%
+   vol 6.7x · $926K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
 FIGHT  15m  +2.2%  1h  +7.8%
    vol 0.2x · $6.2M · on CB
-ALGO   15m  +2.2%  1h  +2.9%
-   vol 1.1x · $12M · on CB
+ALGO   15m  +2.1%  1h  +2.9%
+   vol 1.2x · $12M · on CB
 
-👀 WATCH (20)
-  PEARL CT TON BILL ZEC XPL
-  ICP WLD PUMP MORPHO BIGTIME
-  RITUAL CRV ASTER AERO TAO
-  ENA PYTH RENDER XRP
+👀 WATCH (13)
+  RITUAL BILL MON CT PEARL XCN
+  TRUMP CRV VVV ASTER TON PYTH
+  AERO
 
 15m/1h = price change
 vol = volume vs normal
