@@ -1,24 +1,32 @@
 CRYPTO SCAN
-Fri 7:25 AM CT
-16 flagged · 0 buy signals
+Fri 7:30 AM CT
+51 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-STABLE 15m  +4.2%  1h  +8.7%
-   vol 2.1x · $1.4M · on CB
+STABLE 15m  +4.9%  1h +11.6%
+   vol 1.1x · $1.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +3.9%  1h  -2.8%
-   vol 2.0x · $5.8M · on CB
-STRK   15m  +1.5%  1h  +1.7%
-   vol 0.1x · $15M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +5.7%  1h  +1.7%
+   vol 1.0x · $5.9M · on CB
+STRK   15m  +1.5%  1h  +2.0%
+   vol 0.3x · $15M · on CB
+ALGO   15m  -1.4%  1h  -3.1%
+   vol 0.6x · $11M · on CB
 
-👀 WATCH (13)
-  BIGTIME RARE ASTER BILL WLFI
-  ALGO FARTCOIN XCN ZEC APE
-  NEAR CRO LIGHTER
+👀 WATCH (47)
+  PEARL RARE TON BILL ZEC
+  ASTER QNT EIGEN INJ PENGU
+  MON APT USELESS LINK MORPHO
+  POL PEPE WLD PONS BTC AERO
+  XPL WIF BNB PAXG ETH CRV SKY
+  SUI XLM RENDER CRO ADA
+  LIGHTER LTC TRUMP ARB
+  FARTCOIN AVAX DOGE SOL HBAR
+  ATOM TAO XRP HYPE XCN
 
 15m/1h = price change
 vol = volume vs normal
