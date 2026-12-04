@@ -1,22 +1,30 @@
 CRYPTO SCAN
-Thu 8:05 PM CT
-20 flagged · 0 buy signals
+Thu 8:10 PM CT
+31 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-RITUAL 15m  -7.6%  1h -12.7%
-   vol 1.2x · $1.3M · on CB
+⚪ THIN (low volume) (2)
+RITUAL 15m  -3.7%  1h -11.3%
+   vol 3.1x · $1.3M · on CB
+WLFI   15m  -2.0%  1h  -3.9%
+   vol 0.3x · $3.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  -1.1%  1h  +0.1%
-   vol 1.9x · $464M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ALGO   15m  +1.1%  1h  -0.9%
+   vol 0.3x · $12M · on CB
+ZEC    15m  -1.4%  1h  -1.6%
+   vol 1.1x · $465M · on CB
+USELESS 15m  -1.2%  1h  -2.1%
+   vol 0.5x · $5.3M · on CB
 
-👀 WATCH (18)
-  WLFI CT ALGO HYPE BILL PENGU
-  SEI SKY VVV FET MORPHO CBETH
-  QNT ARB PEARL APE XPL ADA
+👀 WATCH (26)
+  PENGU EIGEN ZRO MON STX PONS
+  INJ PUMP CRV ENA FARTCOIN
+  SKY TIA BILL ASTER FET DASH
+  PEPE CBETH UNI ATOM MORPHO
+  TRUMP STRK VVV APE
 
 15m/1h = price change
 vol = volume vs normal
