@@ -1,30 +1,21 @@
 CRYPTO SCAN
-Fri 10:55 AM CT
-54 flagged · 0 buy signals
+Fri 11:00 AM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-MON    15m  +2.1%  1h  -0.4%
-   vol 0.9x · $3.2M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  -1.8%  1h  -1.7%
+   vol 0.2x · $11M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-NEAR   15m  +1.0%  1h  -0.8%
-   vol 0.4x · $47M · on CB
-STRK   15m  -1.5%  1h  -1.6%
-   vol 0.5x · $11M · on CB
-
-👀 WATCH (51)
-  USELESS CRV BIGTIME FIGHT
-  BILL PENGU PONS ARB APT ATOM
-  PEARL ENA HBAR DOT DRV EIGEN
-  XPL RARE CBETH SUI INJ POL
-  PUMP WIF VVV FIL AERO DOGE
-  LIGHTER SEI WLFI ONDO ICP
-  XLM ZRO ADA WLD PEPE TRUMP
-  HYPE BCH AVAX ASTER UNI TAO
-  FARTCOIN TON CRO XCN APE FLR
+👀 WATCH (28)
+  BIGTIME APE PEARL WIF APT
+  ASTER STX POL CBETH DOT
+  KERNEL CT USELESS PENGU XPL
+  PEPE RARE CRV WLFI ENA NEAR
+  SEI ICP ATOM XCN FIL EIGEN
+  TON
 
 15m/1h = price change
 vol = volume vs normal
