@@ -1,28 +1,24 @@
 CRYPTO SCAN
-Fri 6:50 AM CT
+Fri 6:55 AM CT
 27 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ALGO   15m  +1.2%  1h  +4.7%
-   vol 2.0x · $12M · on CB
-
 ⚪ THIN (low volume) (1)
-STABLE 15m  +2.8%  1h  +4.6%
-   vol 0.6x · $1.3M · on CB
+PEARL  15m  +2.7%  1h  +2.9%
+   vol 1.2x · $2.5M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +2.7%  1h  +6.4%
-   vol 0.5x · $17M · on CB
+FIGHT  15m  -3.7%  1h  -7.1%
+   vol 1.1x · $5.6M · on CB
 
-👀 WATCH (24)
-  BIGTIME USELESS AERO RENDER
-  FIGHT CT XCN RARE FARTCOIN
-  ZEC PEPE WIF DOT XPL SKY
-  MORPHO WLD VVV ADA NEAR PUMP
-  ENA HBAR APT
+👀 WATCH (25)
+  DRV RENDER STABLE WIF SOL
+  USELESS UNI STRK CT ONDO STX
+  BILL RARE ZRO FARTCOIN EIGEN
+  ZEC HYPE SKY TAO PENGU LINK
+  ICP QNT BCH
 
 15m/1h = price change
 vol = volume vs normal
