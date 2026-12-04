@@ -1,38 +1,28 @@
 CRYPTO SCAN
-Thu 7:00 PM CT
-45 flagged · 0 buy signals
+Thu 7:06 PM CT
+43 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-USELESS 15m  -1.5%  1h  -1.9%
-   vol 4.0x · $5.4M · on CB
-FIGHT  15m  -1.1%  1h  -4.6%
-   vol 5.3x · $6.0M · on CB
-
-⚪ THIN (low volume) (3)
-CT     15m  +2.4%  1h  +3.9%
-   vol 3.3x · $1.6M · on CB
-WLFI   15m  -2.4%  1h  -6.3%
-   vol 1.8x · $3.1M · on CB
-RITUAL 15m  -2.3%  1h  +2.5%
-   vol 0.4x · $1.7M · on CB
+⚪ THIN (low volume) (1)
+RITUAL 15m  -6.2%  1h  -0.1%
+   vol 1.8x · $1.6M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-ZEC    15m  -1.3%  1h  +0.3%
-   vol 0.4x · $454M · on CB
-PUMP   15m  -1.2%  1h  +0.7%
-   vol 0.6x · $6.5M · on CB
+FIGHT  15m  -3.6%  1h  -5.5%
+   vol 0.8x · $5.9M · on CB
+USELESS 15m  -1.7%  1h  -1.6%
+   vol 0.3x · $5.4M · on CB
 
-👀 WATCH (38)
-  MON BILL APE INJ PENGU ZRO
-  NEAR GRASS SKY XPL FARTCOIN
-  UNI CRV EIGEN PONS HYPE ONDO
-  MORPHO VVV ARB TRUMP AAVE
-  PYTH WIF TAO DASH PEPE WLD
-  ENA AERO BTC ETH TIA BNB
-  LIGHTER ALGO CBETH ICP
+👀 WATCH (40)
+  BILL PENGU WLFI ZRO MON SKY
+  CRV PONS ARB PEPE WLD XPL
+  DOT EIGEN GRASS INJ PUMP TIA
+  ZEC HBAR RENDER WIF ENA UNI
+  PYTH ICP POL FET AAVE SOL
+  ASTER ONDO LINK FIL AVAX
+  LIGHTER TRUMP ATOM DOGE BNB
 
 15m/1h = price change
 vol = volume vs normal
