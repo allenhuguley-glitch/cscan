@@ -1,30 +1,38 @@
 CRYPTO SCAN
-Thu 8:10 PM CT
-31 flagged · 0 buy signals
+Thu 8:15 PM CT
+54 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-RITUAL 15m  -3.7%  1h -11.3%
-   vol 3.1x · $1.3M · on CB
-WLFI   15m  -2.0%  1h  -3.9%
-   vol 0.3x · $3.4M · on CB
+🟡 AGAINST TREND / FADING (2)
+NEAR   15m  -1.4%  1h  -1.8%
+   vol 12.5x · $83M · on CB
+PUMP   15m  -1.4%  1h  -1.2%
+   vol 5.6x · $6.6M · on CB
+
+⚪ THIN (low volume) (1)
+EIGEN  15m  -2.4%  1h  -3.2%
+   vol 5.7x · $1.8M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-ALGO   15m  +1.1%  1h  -0.9%
-   vol 0.3x · $12M · on CB
-ZEC    15m  -1.4%  1h  -1.6%
-   vol 1.1x · $465M · on CB
-USELESS 15m  -1.2%  1h  -2.1%
-   vol 0.5x · $5.3M · on CB
+USELESS 15m  -2.5%  1h  -3.4%
+   vol 1.1x · $5.2M · on CB
+ENA    15m  -1.3%  1h  -2.3%
+   vol 1.4x · $13M · on CB
+ZEC    15m  -1.3%  1h  -2.7%
+   vol 1.5x · $461M · on CB
 
-👀 WATCH (26)
-  PENGU EIGEN ZRO MON STX PONS
-  INJ PUMP CRV ENA FARTCOIN
-  SKY TIA BILL ASTER FET DASH
-  PEPE CBETH UNI ATOM MORPHO
-  TRUMP STRK VVV APE
+👀 WATCH (48)
+  WLFI PENGU ASTER RITUAL
+  PEARL INJ DASH TIA WIF STX
+  PONS PYTH FET CRV QNT
+  FARTCOIN SKY WLD UNI MON
+  RENDER ATOM ARB DOT FIL PEPE
+  CT DRV HYPE TAO XLM AAVE ZRO
+  ONDO TON SUI MORPHO ICP HBAR
+  ADA BNB LINK XPL TRUMP APE
+  BCH ETH CBETH
 
 15m/1h = price change
 vol = volume vs normal
