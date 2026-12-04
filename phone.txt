@@ -1,24 +1,24 @@
 CRYPTO SCAN
-Fri 11:30 AM CT
-37 flagged · 0 buy signals
+Fri 11:35 AM CT
+40 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-FIGHT  15m  +3.0%  1h  +1.3%
-   vol 0.3x · $4.1M · on CB
-AMP    15m  -2.0%  1h  +4.4%
-   vol 4.5x · $727K · on CB
+MON    15m  +2.6%  1h  +3.0%
+   vol 4.5x · $3.3M · on CB
+AMP    15m -11.5%  1h  +4.0%
+   vol 0.8x · $713K · on CB
 
-👀 WATCH (35)
-  WLFI BIGTIME MON STABLE
-  ASTER PONS PUMP RARE DOT
-  EIGEN ARB FIL ICP ATOM ENA
-  SKY AAVE VVV SUI NEAR BCH
-  XCN POL TRUMP XLM XPL PEPE
-  ADA RENDER INJ AVAX ONDO
-  BILL XRP HYPE
+👀 WATCH (38)
+  HNT WLFI BIGTIME PONS RARE
+  EIGEN SKY FIL APE LIGHTER
+  WLD ENA NEAR DOT QNT ONDO
+  XCN PUMP STABLE WIF PEARL
+  SUI CRV ICP ADA TRUMP XRP
+  BCH PEPE TON STRK RENDER
+  ALGO FET XPL LTC XLM HYPE
 
 15m/1h = price change
 vol = volume vs normal
