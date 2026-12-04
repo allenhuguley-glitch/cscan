@@ -1,27 +1,33 @@
 CRYPTO SCAN
-Fri 6:10 AM CT
-44 flagged · 0 buy signals
+Fri 6:15 AM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-STRK   15m  +2.0%  1h  +3.7%
-   vol 3.0x · $16M · on CB
+STRK   15m  +2.8%  1h  +2.8%
+   vol 2.6x · $16M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-FIGHT  15m  +1.0%  1h  +1.5%
-   vol 0.6x · $6.3M · on CB
+⚪ THIN (low volume) (1)
+STABLE 15m  +2.6%  1h  +5.3%
+   vol 1.2x · $1.2M · on CB
 
-👀 WATCH (42)
-  RARE CT WLFI CRV TRUMP ASTER
-  PYTH BIGTIME STABLE PONS SOL
-  LIGHTER DOT MON ZEC XPL SEI
-  PEARL PUMP DRV FIL WIF PENGU
-  BNB SKY CRO POL BCH AAVE
-  EIGEN WLD TAO XLM UNI CBETH
-  MORPHO HBAR AVAX FARTCOIN
-  AERO ONDO SUI
+⚪ MOVED, NO VOLUME SPIKE (3)
+FIGHT  15m  +2.3%  1h  +2.7%
+   vol 0.4x · $6.2M · on CB
+ZEC    15m  +1.5%  1h  +1.4%
+   vol 1.1x · $449M · on CB
+ALGO   15m  +1.0%  1h  +0.1%
+   vol 0.7x · $12M · on CB
+
+👀 WATCH (34)
+  USELESS WLFI ASTER PONS APE
+  ARB NEAR FET PUMP HYPE CRO
+  DRV XCN SEI AERO DOT XPL TAO
+  POL ZRO SUI WLD PYTH TRUMP
+  ETH LIGHTER BNB PEARL UNI
+  FIL SOL PAXG BCH XLM
 
 15m/1h = price change
 vol = volume vs normal
