@@ -1,33 +1,51 @@
 CRYPTO SCAN
-Fri 3:50 AM CT
-26 flagged · 0 buy signals
+Fri 3:55 AM CT
+56 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-ALGO   15m  +1.3%  1h  +5.2%
-   vol 2.3x · $12M · on CB
+ALGO   15m  +3.1%  1h  +5.5%
+   vol 5.7x · $12M · on CB
 
-⚪ THIN (low volume) (3)
-STABLE 15m  +3.1%  1h  +1.4%
-   vol 3.8x · $1.1M · on CB
+⚪ THIN (low volume) (4)
 WHUF   15m  -6.6%  1h  -2.1%
-   vol 0.3x · $767K · on CB
+   vol 0.3x · $768K · on CB
 BIGTIME 15m  -4.8%  1h  +1.2%
-   vol 1.9x · $855K · on CB
+   vol 1.9x · $844K · on CB
+APE    15m  -2.3%  1h  -6.5%
+   vol 2.3x · $833K · on CB
+TRUMP  15m  -2.2%  1h  -0.7%
+   vol 1.3x · $3.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-FIGHT  15m  +2.8%  1h  +6.9%
-   vol 1.4x · $5.9M · on CB
-NEAR   15m  -1.6%  1h  -0.9%
-   vol 1.2x · $72M · on CB
+⚪ MOVED, NO VOLUME SPIKE (8)
+STRK   15m  +2.4%  1h  +4.7%
+   vol 0.9x · $16M · on CB
+FIGHT  15m  +1.8%  1h  +2.8%
+   vol 1.0x · $5.8M · on CB
+NEAR   15m  -1.6%  1h  -1.6%
+   vol 1.4x · $72M · on CB
+ENA    15m  -1.2%  1h  -0.0%
+   vol 0.6x · $12M · on CB
+SUI    15m  -1.1%  1h  +0.0%
+   vol 0.3x · $28M · on CB
+ONDO   15m  -1.1%  1h  -0.1%
+   vol 0.3x · $5.5M · on CB
+ZEC    15m  -1.0%  1h  +2.9%
+   vol 0.5x · $450M · on CB
+VVV    15m  -1.0%  1h  -0.2%
+   vol 0.8x · $16M · on CB
 
-👀 WATCH (20)
-  TRUMP ZRO WLFI PEARL MON APE
-  DOT ARB STRK TIA WLD CT PYTH
-  DRV XLM PUMP ENA WIF CRO
-  EIGEN
+👀 WATCH (43)
+  DOT CT WLFI PONS ARB PEARL
+  STABLE LIGHTER FARTCOIN ATOM
+  TIA RITUAL INJ PENGU DASH
+  BILL CRV MON WLD PEPE PUMP
+  XLM SEI BTC ICP ASTER UNI
+  HBAR HYPE WIF XRP ZRO AVAX
+  TAO AERO ADA SKY XPL POL SOL
+  BNB EIGEN PAXG
 
 15m/1h = price change
 vol = volume vs normal
