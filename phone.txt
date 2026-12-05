@@ -1,38 +1,30 @@
 CRYPTO SCAN
-Sat 11:50 AM CT
-52 flagged · 1 buy signal
+Sat 11:55 AM CT
+41 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-VVV    15m  +1.6%  1h  +8.1%
-   vol 2.6x · $20M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-🟡 AGAINST TREND / FADING (1)
-STRK   15m  -2.9%  1h  -3.0%
-   vol 2.3x · $18M · on CB
-
-⚪ THIN (low volume) (1)
-FIGHT  15m  -2.4%  1h  -0.5%
-   vol 0.5x · $2.7M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (4)
-ALGO   15m  +1.9%  1h  +5.0%
-   vol 1.1x · $16M · on CB
-ENA    15m  +1.5%  1h  +7.3%
-   vol 1.1x · $8.3M · on CB
-HYPE   15m  +1.4%  1h  +4.5%
-   vol 1.5x · $136M · on CB
-HBAR   15m  +1.1%  1h  +4.0%
+⚪ MOVED, NO VOLUME SPIKE (5)
+HYPE   15m  +1.8%  1h  +5.0%
+   vol 1.0x · $137M · on CB
+VVV    15m  +1.7%  1h  +7.6%
+   vol 1.8x · $20M · on CB
+ENA    15m  +1.1%  1h  +7.2%
+   vol 0.2x · $8.3M · on CB
+STRK   15m  -5.3%  1h  -5.6%
    vol 1.1x · $18M · on CB
+LIGHTER 15m  -1.4%  1h  +5.0%
+   vol 1.8x · $7.0M · on CB
 
-👀 WATCH (45)
-  PONS PEARL XPL DRV CBETH O
-  SKY ATOM MANTLE CT FET TRUMP
-  VET DASH SHIB PYTH CRV ZEC
-  ETH BTC WIF DOT TIA SUI NEAR
-  BNB SOL JASMY MON UNI ADA
-  AAVE AERO FIL ARB POL ONDO
-  AVAX BONK DOGE LINK FLR
-  MORPHO USELESS PAXG
+👀 WATCH (36)
+  EUL DRV CBETH CT ASTER TRUMP
+  O PEARL VET WLFI GRT JASMY
+  BCH SKY PONS FARTCOIN DASH
+  SHIB INJ ARB MANTLE CRV WIF
+  BONK ADA PYTH FET HBAR QNT
+  WLD COMP TIA USELESS TAO XLM
+  PAXG
 
 15m/1h = price change
 vol = volume vs normal
