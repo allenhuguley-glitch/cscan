@@ -1,25 +1,19 @@
 CRYPTO SCAN
-Sat 2:45 AM CT
-22 flagged · 0 buy signals
+Sat 2:50 AM CT
+37 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+STRK   15m  +2.6%  1h  +2.6%
+   vol 2.5x · $11M · on CB
 
-⚪ THIN (low volume) (2)
-MANTLE 15m  +2.5%  1h  +3.9%
-   vol 0.7x · $1.9M · on CB
-FIGHT  15m  -2.3%  1h  -3.5%
-   vol 5.1x · $2.8M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-ZEC    15m  -1.1%  1h  -2.3%
-   vol 1.9x · $340M · on CB
-
-👀 WATCH (19)
-  WLFI PONS ASTER STRK AMP WLD
-  EUL LTC INJ BONK LINK ONDO
-  AVAX FLR TAO TRUMP ATOM VET
-  LIGHTER
+👀 WATCH (36)
+  EUL USELESS FARTCOIN TRUMP
+  FIGHT COMP PONS WLFI AMP VVV
+  CT TAO WLD PUMP ONDO PEARL
+  FET ENA PENGU TIA WIF SKY
+  AERO SUI ICP BONK MANTLE ADA
+  DASH XPL LTC LIGHTER POL
+  ALGO MORPHO VET
 
 15m/1h = price change
 vol = volume vs normal
