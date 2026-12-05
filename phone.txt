@@ -1,25 +1,19 @@
 CRYPTO SCAN
-Sat 1:10 AM CT
-35 flagged · 0 buy signals
+Sat 1:15 AM CT
+42 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-EUL    15m  +4.3%  1h  +3.6%
-   vol 0.3x · $1.1M · on CB
-WLFI   15m  -2.4%  1h  +1.6%
-   vol 0.6x · $3.2M · on CB
-USELESS 15m  -2.2%  1h  -0.7%
-   vol 0.0x · $2.7M · on CB
-
-👀 WATCH (32)
-  MANTLE PEARL COMP WIF DASH
-  TON FARTCOIN XPL VVV HYPE
-  JASMY FIGHT PENGU PONS TRUMP
-  AERO LIGHTER DOT ASTER ETH
-  BNB ADA SOL XRP LTC ENA MON
-  AVAX AAVE UNI PEPE SHIB
+👀 WATCH (42)
+  COMP MANTLE TRUMP PONS INJ
+  ARB XPL DOT FET NEAR AMP ADA
+  USELESS ENA VVV TIA FIL UNI
+  JASMY BCH ALGO EUL ONDO HBAR
+  ICP PEARL RENDER APT HYPE
+  VET ATOM WLD FARTCOIN MON
+  ASTER XRP DOGE TAO LTC WIF
+  AAVE PEPE
 
 15m/1h = price change
 vol = volume vs normal
