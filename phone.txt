@@ -1,41 +1,52 @@
 CRYPTO SCAN
-Sat 9:25 AM CT
-44 flagged · 0 buy signals
+Sat 9:30 AM CT
+63 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🟡 AGAINST TREND / FADING (1)
+LIGHTER 15m  +1.3%  1h  -1.9%
+   vol 4.4x · $6.3M · on CB
+
 ⚪ THIN (low volume) (2)
+EUL    15m  +2.5%  1h  +1.4%
+   vol 3.0x · $1.5M · on CB
 FIGHT  15m  +2.5%  1h  -1.4%
-   vol 0.1x · $2.8M · on CB
-CBETH  15m  +2.0%  1h  -0.2%
-   vol 1.6x · $3.3M · on CB
+   vol 0.1x · $2.9M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (8)
-STRK   15m  +5.6%  1h  +3.7%
-   vol 0.5x · $15M · on CB
-ALGO   15m  +2.9%  1h  +4.3%
-   vol 1.8x · $12M · on CB
-VVV    15m  +2.0%  1h  -1.9%
-   vol 0.8x · $19M · on CB
-HYPE   15m  +1.3%  1h  -1.5%
-   vol 2.0x · $117M · on CB
-XLM    15m  +1.3%  1h  +0.1%
-   vol 1.2x · $21M · on CB
-HBAR   15m  +1.2%  1h  -1.0%
-   vol 0.5x · $18M · on CB
-LIGHTER 15m  +1.2%  1h  -2.5%
-   vol 0.6x · $6.3M · on CB
-ENA    15m  +1.0%  1h  -1.7%
-   vol 1.3x · $7.4M · on CB
+⚪ MOVED, NO VOLUME SPIKE (14)
+STRK   15m  +8.3%  1h  +8.5%
+   vol 1.8x · $16M · on CB
+ALGO   15m  +2.7%  1h  +3.1%
+   vol 0.5x · $12M · on CB
+VVV    15m  +1.9%  1h  -2.2%
+   vol 0.6x · $19M · on CB
+HBAR   15m  +1.3%  1h  -0.1%
+   vol 0.1x · $18M · on CB
+XLM    15m  +1.3%  1h  -0.3%
+   vol 0.4x · $21M · on CB
+BTC    15m  +1.2%  1h  -1.4%
+   vol 0.9x · $3.9B · on CB
+ETH    15m  +1.2%  1h  -1.7%
+   vol 0.5x · $957M · on CB
+QNT    15m  +1.2%  1h  -1.9%
+   vol 0.5x · $14M · on CB
+ENA    15m  +1.1%  1h  -1.2%
+   vol 1.6x · $7.4M · on CB
+SOL    15m  +1.1%  1h  -1.7%
+   vol 0.5x · $320M · on CB
+  +4 more
 
-👀 WATCH (34)
-  FARTCOIN EUL COMP USELESS
-  AMP ARB INJ ATOM ASTER QNT
-  PONS PUMP ONDO POL AVAX TAO
-  SOL FET ADA ZEC PEPE TIA APT
-  DOT TRUMP PEARL SUI BNB VET
-  LTC LINK XPL RENDER BONK
+👀 WATCH (46)
+  ASTER COMP FET USELESS AMP
+  PONS CBETH INJ WIF FIL SKY
+  WLD XPL TIA POL ATOM LTC BNB
+  LINK SUI NEAR DASH DOGE APT
+  TAO FARTCOIN FLR TON BCH DOT
+  PENGU ARB PEPE SHIB ONDO
+  AERO DRV BONK XRP MON UNI
+  VET MANTLE PUMP WLFI TRUMP
 
 15m/1h = price change
 vol = volume vs normal
