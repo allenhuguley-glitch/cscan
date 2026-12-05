@@ -1,44 +1,61 @@
 CRYPTO SCAN
-Fri 8:05 PM CT
-48 flagged · 0 buy signals
+Fri 8:10 PM CT
+66 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-COMP   15m  +5.6%  1h +19.4%
-   vol 1.2x · $1.2M · on CB
-WHUF   15m  +2.5%  1h -21.2%
-   vol 0.0x · $1.1M · on CB
+🟡 AGAINST TREND / FADING (2)
+TAO    15m  +1.8%  1h  -0.8%
+   vol 2.7x · $14M · on CB
+BNB    15m  +1.1%  1h  -0.7%
+   vol 2.0x · $5.5M · on CB
+
+⚪ THIN (low volume) (6)
+COMP   15m  +6.9%  1h +16.2%
+   vol 0.3x · $1.2M · on CB
+XPL    15m  +4.5%  1h  +2.3%
+   vol 0.5x · $1.8M · on CB
+FARTCOIN 15m  +2.7%  1h  +0.1%
+   vol 0.1x · $2.1M · on CB
+PUMP   15m  +2.6%  1h  -0.6%
+   vol 0.4x · $3.6M · on CB
 FIGHT  15m  -5.1%  1h  -4.6%
-   vol 1.0x · $3.4M · on CB
-STABLE 15m  -2.7%  1h  -4.5%
-   vol 1.3x · $1.2M · on CB
+   vol 1.0x · $3.5M · on CB
+STABLE 15m  -2.1%  1h  -3.8%
+   vol 0.5x · $1.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (7)
-ZEC    15m  -2.3%  1h  -6.4%
-   vol 0.8x · $333M · on CB
-NEAR   15m  -1.8%  1h  -2.4%
-   vol 1.5x · $48M · on CB
-HYPE   15m  -1.6%  1h  -2.0%
-   vol 0.7x · $106M · on CB
-LIGHTER 15m  -1.4%  1h  -2.8%
-   vol 0.2x · $5.3M · on CB
-ENA    15m  -1.2%  1h  -0.7%
-   vol 0.0x · $7.4M · on CB
-PEPE   15m  -1.1%  1h  -1.8%
-   vol 0.6x · $7.1M · on CB
-DOGE   15m  -1.0%  1h  -2.3%
-   vol 0.6x · $17M · on CB
+⚪ MOVED, NO VOLUME SPIKE (19)
+STRK   15m  +2.6%  1h  +0.8%
+   vol 0.4x · $8.0M · on CB
+ZEC    15m  +2.2%  1h  -5.6%
+   vol 1.2x · $342M · on CB
+ALGO   15m  +1.8%  1h  -0.9%
+   vol 0.4x · $10M · on CB
+UNI    15m  +1.8%  1h  -0.1%
+   vol 1.1x · $12M · on CB
+ONDO   15m  +1.7%  1h  -0.9%
+   vol 0.7x · $5.1M · on CB
+SUI    15m  +1.5%  1h  -0.8%
+   vol 0.5x · $21M · on CB
+ENA    15m  +1.5%  1h  -0.3%
+   vol 0.0x · $7.5M · on CB
+BTC    15m  +1.4%  1h  -1.4%
+   vol 0.9x · $3.3B · on CB
+AERO   15m  +1.4%  1h  -1.1%
+   vol 0.5x · $7.9M · on CB
+HBAR   15m  +1.4%  1h  -0.6%
+   vol 0.6x · $14M · on CB
+  +9 more
 
-👀 WATCH (37)
-  ARB WIF USELESS DASH AMP
-  JASMY TRUMP FIL PENGU PONS
-  ZRO WLFI XLM SUI ASTER BTC
-  XRP WLD TIA MORPHO FET VVV
-  CRV DOT STRK SHIB AVAX BNB
-  FARTCOIN TAO QNT ADA SOL INJ
-  AAVE LINK BCH
+👀 WATCH (39)
+  RENDER CT PEARL TIA CRV TON
+  DOT AMP AAVE WLD MORPHO ATOM
+  MON WLFI USELESS BONK FET
+  ARB INJ BIGTIME DASH VET
+  SHIB BCH POL SKY HYPE TRUMP
+  VVV ADA WIF FLR NEAR ZRO XLM
+  PENGU FIL ASTER DRV
 
 15m/1h = price change
 vol = volume vs normal
