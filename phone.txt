@@ -1,6 +1,6 @@
 CRYPTO SCAN
-Sat 7:50 AM CT
-70 flagged · 0 buy signals
+Sat 7:51 AM CT
+72 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
@@ -27,15 +27,15 @@ GRT    15m  +2.0%  1h  +2.4%
 WLD    15m  +2.0%  1h  +0.9%
    vol 0.1x · $1.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (26)
+⚪ MOVED, NO VOLUME SPIKE (27)
 ZEC    15m  +3.7%  1h  +3.7%
-   vol 0.9x · $345M · on CB
+   vol 0.9x · $347M · on CB
 PEPE   15m  +2.6%  1h  +3.3%
-   vol 0.7x · $7.7M · on CB
+   vol 0.7x · $7.8M · on CB
 NEAR   15m  +2.1%  1h  +2.7%
    vol 0.7x · $47M · on CB
 BCH    15m  +1.9%  1h  -0.2%
-   vol 0.9x · $5.2M · on CB
+   vol 0.9x · $5.3M · on CB
 UNI    15m  +1.9%  1h  +1.2%
    vol 0.7x · $15M · on CB
 LINK   15m  +1.7%  1h  +0.5%
@@ -44,19 +44,20 @@ TAO    15m  +1.6%  1h  +1.0%
    vol 0.4x · $17M · on CB
 AAVE   15m  +1.6%  1h  +0.9%
    vol 0.7x · $7.1M · on CB
+ENA    15m  +1.6%  1h  +1.5%
+   vol 0.7x · $7.3M · on CB
 SOL    15m  +1.5%  1h  +0.5%
-   vol 0.8x · $313M · on CB
-LTC    15m  +1.5%  1h  +0.4%
-   vol 0.5x · $15M · on CB
-  +16 more
+   vol 0.8x · $314M · on CB
+  +17 more
 
-👀 WATCH (35)
-  AMP VET DASH ARB TIA PUMP
-  FET PENGU DOT FARTCOIN ATOM
-  ASTER COMP SKY POL TRUMP FLR
-  CT PONS CRV ZRO RENDER CBETH
-  EUL ENA WIF AERO FIL MON O
-  SHIB MANTLE BONK MORPHO PAXG
+👀 WATCH (36)
+  VET DASH ARB TIA PUMP CRV
+  PENGU DOT ATOM ASTER COMP
+  SKY POL TRUMP FET FIL AMP
+  FLR DRV CT PONS SHIB ZRO
+  RENDER CBETH EUL WIF AERO
+  MON O MANTLE BONK FARTCOIN
+  MORPHO FIGHT PAXG
 
 15m/1h = price change
 vol = volume vs normal
