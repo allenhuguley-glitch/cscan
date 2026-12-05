@@ -1,60 +1,51 @@
 CRYPTO SCAN
-Fri 9:05 PM CT
-69 flagged · 0 buy signals
+Fri 9:10 PM CT
+57 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ALGO   15m  +1.6%  1h  +6.2%
-   vol 2.5x · $11M · on CB
-
 ⚪ THIN (low volume) (5)
-STABLE 15m +16.1%  1h +21.1%
-   vol 2.5x · $1.4M · on CB
-XPL    15m  +3.7%  1h  +7.5%
-   vol 1.7x · $1.9M · on CB
-CRV    15m  +2.7%  1h  +5.1%
+STABLE 15m +17.5%  1h +24.2%
+   vol 2.7x · $1.5M · on CB
+XPL    15m  +2.7%  1h  +4.5%
    vol 0.4x · $1.9M · on CB
-PUMP   15m  +2.2%  1h  +3.7%
-   vol 3.9x · $3.9M · on CB
-TON    15m  +2.0%  1h  +2.1%
-   vol 0.6x · $2.2M · on CB
+TRUMP  15m  +2.2%  1h  +3.6%
+   vol 1.3x · $2.8M · on CB
+PUMP   15m  +2.2%  1h  +2.1%
+   vol 1.0x · $3.9M · on CB
+PONS   15m  +2.1%  1h  +3.7%
+   vol 1.2x · $1.5M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (13)
-ZEC    15m  +3.7%  1h  +3.3%
-   vol 1.1x · $362M · on CB
-STRK   15m  +2.9%  1h  +4.2%
-   vol 0.3x · $8.2M · on CB
-NEAR   15m  +2.2%  1h  +1.9%
-   vol 1.0x · $48M · on CB
-LIGHTER 15m  +2.1%  1h  +1.7%
-   vol 0.2x · $5.6M · on CB
-MON    15m  +2.0%  1h  +3.6%
-   vol 1.1x · $5.2M · on CB
-VVV    15m  +1.9%  1h  +2.9%
-   vol 0.9x · $17M · on CB
-ENA    15m  +1.8%  1h  +3.6%
-   vol 0.1x · $7.6M · on CB
-AERO   15m  +1.6%  1h  +1.8%
-   vol 0.9x · $8.6M · on CB
-PEPE   15m  +1.5%  1h  +2.3%
-   vol 0.1x · $7.3M · on CB
-ICP    15m  +1.5%  1h  +2.0%
-   vol 0.5x · $6.3M · on CB
-  +3 more
+⚪ MOVED, NO VOLUME SPIKE (9)
+ZEC    15m  +3.4%  1h  +1.0%
+   vol 0.4x · $360M · on CB
+LIGHTER 15m  +2.3%  1h  +1.3%
+   vol 0.2x · $5.5M · on CB
+VVV    15m  +2.0%  1h  +1.8%
+   vol 0.7x · $17M · on CB
+ALGO   15m  +2.0%  1h  +3.8%
+   vol 1.3x · $11M · on CB
+NEAR   15m  +1.7%  1h  +0.5%
+   vol 0.6x · $48M · on CB
+STRK   15m  +1.7%  1h  +1.7%
+   vol 1.0x · $8.2M · on CB
+MON    15m  +1.2%  1h  +2.6%
+   vol 0.5x · $5.1M · on CB
+ENA    15m  +1.1%  1h  +1.5%
+   vol 0.6x · $7.5M · on CB
+HBAR   15m  +1.0%  1h  +1.6%
+   vol 0.6x · $14M · on CB
 
-👀 WATCH (50)
-  USELESS BONK SHIB PONS AMP
-  CBETH FIL TIA BIGTIME POL
-  FET TRUMP APT JASMY VET
-  FARTCOIN WIF PENGU XCN
-  RENDER DASH XLM FLR INJ ZRO
-  ETH HBAR ATOM ADA WLD CT TAO
-  AAVE ASTER PEARL DOGE SKY
-  COMP MORPHO AVAX LINK HYPE
-  BNB LTC FIGHT BTC DRV XRP
-  ARB QNT
+👀 WATCH (43)
+  CRV BONK USELESS TON CBETH
+  WIF TIA BIGTIME FET AMP FLR
+  ASTER FARTCOIN RENDER XLM
+  APT ICP ATOM UNI FIL SOL
+  JASMY TAO LTC WLFI ADA PEPE
+  ZRO AAVE ONDO SHIB HYPE
+  PENGU VET POL AVAX DASH DOGE
+  DRV BCH COMP ARB WLD
 
 15m/1h = price change
 vol = volume vs normal
