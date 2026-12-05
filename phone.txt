@@ -1,45 +1,56 @@
 CRYPTO SCAN
-Sat 9:10 AM CT
-63 flagged · 0 buy signals
+Sat 9:15 AM CT
+60 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-O      15m  +2.7%  1h  -1.6%
-   vol 3.5x · $1.3M · on CB
-FIGHT  15m  -3.5%  1h  -2.9%
-   vol 1.3x · $2.8M · on CB
-COMP   15m  -3.0%  1h  -5.3%
-   vol 1.9x · $3.3M · on CB
+⚪ THIN (low volume) (6)
+O      15m  +6.0%  1h  -1.6%
+   vol 0.7x · $1.3M · on CB
+COMP   15m  -2.7%  1h  -6.4%
+   vol 0.6x · $3.3M · on CB
 ZRO    15m  -2.4%  1h  -3.3%
    vol 0.5x · $3.0M · on CB
+FIGHT  15m  -2.3%  1h  -2.3%
+   vol 0.7x · $2.8M · on CB
+PONS   15m  -2.1%  1h  -4.8%
+   vol 1.9x · $2.0M · on CB
+AMP    15m  -2.0%  1h  -2.8%
+   vol 0.0x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-NEAR   15m  -1.9%  1h  -2.5%
-   vol 0.6x · $47M · on CB
-ALGO   15m  -1.8%  1h  +7.0%
-   vol 2.0x · $12M · on CB
-ZEC    15m  -1.8%  1h  -3.4%
-   vol 0.5x · $343M · on CB
-TAO    15m  -1.2%  1h  -1.6%
-   vol 1.5x · $18M · on CB
-ICP    15m  -1.1%  1h  -0.5%
-   vol 0.1x · $6.8M · on CB
-STRK   15m  -1.1%  1h  +4.4%
-   vol 1.1x · $14M · on CB
+⚪ MOVED, NO VOLUME SPIKE (12)
+NEAR   15m  -1.8%  1h  -3.4%
+   vol 0.7x · $47M · on CB
+BCH    15m  -1.7%  1h  -3.8%
+   vol 0.8x · $5.2M · on CB
+LTC    15m  -1.2%  1h  -3.4%
+   vol 1.7x · $14M · on CB
+TAO    15m  -1.2%  1h  -2.3%
+   vol 0.7x · $18M · on CB
+BTC    15m  -1.2%  1h  -1.4%
+   vol 1.1x · $3.9B · on CB
+SUI    15m  -1.2%  1h  -2.0%
+   vol 0.9x · $26M · on CB
+MON    15m  -1.1%  1h  -2.6%
+   vol 0.7x · $5.1M · on CB
+ZEC    15m  -1.1%  1h  -3.5%
+   vol 0.6x · $346M · on CB
+XRP    15m  -1.1%  1h  -2.7%
+   vol 0.8x · $313M · on CB
+UNI    15m  -1.1%  1h  -2.6%
+   vol 1.1x · $15M · on CB
+  +2 more
 
-👀 WATCH (53)
-  FET SKY ARB INJ TRUMP DASH
-  FIL XPL PONS WIF TIA BONK
-  WLD FARTCOIN USELESS EUL DOT
-  ATOM QNT SUI MORPHO UNI
-  RENDER LTC AAVE DOGE ONDO
-  ENA PENGU APT AMP JASMY XRP
-  CBETH FLR AVAX PEPE SOL BCH
-  LINK LIGHTER CRV HYPE ADA
-  BTC BNB MON TON PUMP WLFI
-  ETH VET PAXG
+👀 WATCH (42)
+  FARTCOIN FET WLD WIF SKY INJ
+  RENDER PEARL TIA CBETH DOT
+  USELESS XPL ARB MORPHO TRUMP
+  AAVE LINK SOL QNT FIL DOGE
+  BNB APT ADA ONDO ATOM PENGU
+  ASTER WLFI DASH LIGHTER AVAX
+  CT FLR CRV TON AERO VET POL
+  XLM PUMP
 
 15m/1h = price change
 vol = volume vs normal
