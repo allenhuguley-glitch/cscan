@@ -1,30 +1,21 @@
 CRYPTO SCAN
-Sat 12:45 AM CT
-42 flagged · 0 buy signals
+Sat 12:50 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-CBETH  15m  +2.2%  1h  -0.2%
-   vol 0.0x · $3.2M · on CB
-FARTCOIN 15m  -2.6%  1h  -2.0%
-   vol 0.9x · $2.3M · on CB
+⚪ THIN (low volume) (1)
 ASTER  15m  -2.1%  1h  -1.6%
    vol 2.8x · $971K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-LIGHTER 15m  -2.0%  1h  -3.3%
-   vol 0.1x · $5.8M · on CB
-
-👀 WATCH (38)
-  AMP USELESS FIGHT JASMY PUMP
-  INJ TON FIL BONK PONS COMP
-  XCN LTC ONDO VET BCH ZEC
-  PEPE DOT PENGU ICP CRV NEAR
-  SHIB WIF ADA XRP TRUMP DOGE
-  TAO AERO SUI MON APT XPL
-  WLFI PYTH DASH
+👀 WATCH (29)
+  COMP INJ FARTCOIN AMP BONK
+  TON FLR VVV EUL DOT ZRO
+  TRUMP MORPHO SHIB STRK
+  USELESS UNI XCN HYPE WLFI
+  BNB WLD ENA DOGE PEARL BCH
+  NEAR DASH PEPE
 
 15m/1h = price change
 vol = volume vs normal
