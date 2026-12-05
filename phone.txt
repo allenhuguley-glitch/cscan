@@ -1,21 +1,42 @@
 CRYPTO SCAN
-Sat 12:50 AM CT
-30 flagged · 0 buy signals
+Sat 12:55 AM CT
+56 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-ASTER  15m  -2.1%  1h  -1.6%
-   vol 2.8x · $971K · on CB
+🟡 AGAINST TREND / FADING (2)
+NEAR   15m  +1.6%  1h  +1.2%
+   vol 7.6x · $49M · on CB
+SUI    15m  +1.1%  1h  +1.4%
+   vol 2.1x · $23M · on CB
 
-👀 WATCH (29)
-  COMP INJ FARTCOIN AMP BONK
-  TON FLR VVV EUL DOT ZRO
-  TRUMP MORPHO SHIB STRK
-  USELESS UNI XCN HYPE WLFI
-  BNB WLD ENA DOGE PEARL BCH
-  NEAR DASH PEPE
+⚪ MOVED, NO VOLUME SPIKE (7)
+STRK   15m  +2.3%  1h  +3.0%
+   vol 1.2x · $11M · on CB
+TAO    15m  +1.4%  1h  +1.7%
+   vol 1.2x · $16M · on CB
+ALGO   15m  +1.3%  1h  +1.0%
+   vol 0.3x · $12M · on CB
+BTC    15m  +1.2%  1h  +1.9%
+   vol 1.0x · $3.5B · on CB
+HYPE   15m  +1.2%  1h  +0.8%
+   vol 1.1x · $115M · on CB
+BNB    15m  +1.2%  1h  +1.5%
+   vol 0.7x · $6.3M · on CB
+ZEC    15m  +1.1%  1h  +1.5%
+   vol 0.8x · $352M · on CB
+
+👀 WATCH (47)
+  ASTER DOT FARTCOIN XPL TRUMP
+  WLD APT EUL UNI FIL FLR AVAX
+  MORPHO INJ ENA PENGU SKY
+  COMP HBAR ADA LINK ARB
+  USELESS SOL PEARL ONDO ZRO
+  FET DOGE ATOM BCH VVV ICP
+  MON WLFI LTC QNT WIF RENDER
+  ETH XCN POL XLM TIA PUMP
+  DASH PEPE
 
 15m/1h = price change
 vol = volume vs normal
