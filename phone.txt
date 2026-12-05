@@ -1,17 +1,22 @@
 CRYPTO SCAN
-Sat 5:15 PM CT
-26 flagged · 1 buy signal
+Sat 5:20 PM CT
+23 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-XLM    15m  +1.4%  1h  +3.7%
-   vol 3.0x · $19M · on CB
+XLM    15m  +1.4%  1h  +4.2%
+   vol 2.1x · $18M · on CB
 
-👀 WATCH (25)
-  EUL FIGHT PEARL LIGHTER AERO
-  ALGO AKT FARTCOIN ENA WLFI
-  RENDER PEPE WLD WIF QNT COMP
-  CBETH ETH VVV PYTH FET JASMY
-  BTC AAVE SUPER
+⚪ MOVED, NO VOLUME SPIKE (2)
+ALGO   15m  -2.2%  1h  -4.7%
+   vol 1.0x · $18M · on CB
+STRK   15m  -1.1%  1h  +2.4%
+   vol 0.4x · $26M · on CB
+
+👀 WATCH (20)
+  WLFI PEARL FIGHT ZRO O
+  FARTCOIN ZEC XPL MANTLE INJ
+  PEPE WLD WIF CBETH SUPER
+  RENDER DOGE LINK SUI SHIB
 
 15m/1h = price change
 vol = volume vs normal
