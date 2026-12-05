@@ -1,40 +1,28 @@
 CRYPTO SCAN
-Sat 3:30 AM CT
-57 flagged · 0 buy signals
+Sat 3:35 AM CT
+40 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-FIGHT  15m  -6.2%  1h  -8.7%
-   vol 2.5x · $2.6M · on CB
+FIGHT  15m  -6.9%  1h  -9.5%
+   vol 0.3x · $2.5M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (7)
-LIGHTER 15m  -2.2%  1h  -1.6%
-   vol 0.1x · $5.8M · on CB
-ALGO   15m  -1.8%  1h  -2.4%
-   vol 0.2x · $11M · on CB
-STRK   15m  -1.6%  1h  +2.4%
-   vol 0.4x · $11M · on CB
-MON    15m  -1.5%  1h  -1.4%
-   vol 0.7x · $5.3M · on CB
-ZEC    15m  -1.3%  1h  -4.5%
-   vol 0.6x · $328M · on CB
-ONDO   15m  -1.3%  1h  -1.1%
-   vol 0.6x · $5.9M · on CB
-QNT    15m  -1.2%  1h  -0.9%
-   vol 0.6x · $13M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+ALGO   15m  -1.6%  1h  -3.0%
+   vol 0.8x · $11M · on CB
+LIGHTER 15m  -1.4%  1h  -1.4%
+   vol 0.1x · $5.9M · on CB
 
-👀 WATCH (49)
-  TON CRV FARTCOIN PONS VET
-  BONK EUL BTC ETH POL WIF SKY
-  AAVE SUI BNB AERO RENDER
-  TRUMP XLM LINK HBAR FET FIL
-  TAO PENGU XCN ZRO APT PEPE
-  AVAX AMP SHIB MANTLE ASTER
-  ADA TIA WLD DOGE NEAR PUMP
-  INJ DASH HYPE BCH ATOM DRV
-  ENA XPL JASMY
+👀 WATCH (37)
+  MANTLE TON FARTCOIN BONK WIF
+  EUL ZEC AAVE AMP RENDER WLFI
+  FET TAO CRV XRP TRUMP BTC
+  SHIB ASTER POL MON NEAR HBAR
+  QNT DASH AERO BCH LINK SOL
+  ONDO FIL INJ COMP ICP PAXG
+  UNI PONS
 
 15m/1h = price change
 vol = volume vs normal
