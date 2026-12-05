@@ -1,29 +1,42 @@
 CRYPTO SCAN
-Fri 11:40 PM CT
-37 flagged · 0 buy signals
+Fri 11:45 PM CT
+47 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-LIGHTER 15m  +1.3%  1h  +4.9%
-   vol 0.2x · $6.0M · on CB
-ALGO   15m  +1.2%  1h  +2.4%
-   vol 0.5x · $12M · on CB
-ZEC    15m  -1.1%  1h  +1.3%
-   vol 0.3x · $360M · on CB
-AAVE   15m  -1.1%  1h  +0.4%
-   vol 0.7x · $6.0M · on CB
-QNT    15m  -1.0%  1h  +1.2%
-   vol 0.1x · $13M · on CB
+⚪ THIN (low volume) (2)
+XPL    15m  -2.3%  1h  -2.3%
+   vol 0.1x · $2.1M · on CB
+FARTCOIN 15m  -2.0%  1h  -2.4%
+   vol 0.2x · $2.4M · on CB
 
-👀 WATCH (32)
-  STABLE DRV PEARL MANTLE BONK
-  TON PONS FARTCOIN FLR COMP
-  XRP XPL XCN ZRO ONDO CT MON
-  NEAR MORPHO HYPE FIGHT SHIB
-  WLFI APT UNI DASH DOT XLM
-  AVAX POL RENDER VET
+⚪ MOVED, NO VOLUME SPIKE (8)
+ONDO   15m  -1.7%  1h  +0.1%
+   vol 0.8x · $5.9M · on CB
+XRP    15m  -1.6%  1h  +0.1%
+   vol 0.5x · $281M · on CB
+LIGHTER 15m  -1.5%  1h  +4.8%
+   vol 0.2x · $6.0M · on CB
+NEAR   15m  -1.4%  1h  +1.0%
+   vol 1.7x · $50M · on CB
+BTC    15m  -1.3%  1h  -0.3%
+   vol 1.4x · $3.5B · on CB
+QNT    15m  -1.1%  1h  -0.2%
+   vol 0.1x · $13M · on CB
+ICP    15m  -1.1%  1h  +1.9%
+   vol 0.9x · $6.7M · on CB
+HYPE   15m  -1.1%  1h  -0.7%
+   vol 0.5x · $116M · on CB
+
+👀 WATCH (37)
+  CT ZRO INJ PEARL WLFI
+  USELESS MORPHO PONS COMP
+  ASTER TIA DOT ZEC FLR AVAX
+  SUI FIL HBAR XLM DOGE ADA
+  ETH FIGHT LINK UNI AERO STRK
+  BNB DASH APT SOL BONK AAVE
+  STABLE TAO LTC POL
 
 15m/1h = price change
 vol = volume vs normal
