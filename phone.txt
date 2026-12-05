@@ -1,58 +1,48 @@
 CRYPTO SCAN
-Sat 8:40 AM CT
-63 flagged · 0 buy signals
+Sat 8:45 AM CT
+69 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-PUMP   15m  -2.1%  1h  +0.9%
-   vol 4.1x · $5.1M · on CB
-LINK   15m  -1.0%  1h  +2.0%
-   vol 2.2x · $30M · on CB
+⚪ THIN (low volume) (2)
+COMP   15m  -2.7%  1h  -3.9%
+   vol 9.3x · $3.4M · on CB
+WLFI   15m  -2.4%  1h  -0.6%
+   vol 1.8x · $3.0M · on CB
 
-⚪ THIN (low volume) (5)
-O      15m  -3.8%  1h  +2.3%
-   vol 0.5x · $1.3M · on CB
-WLFI   15m  -3.6%  1h  +0.4%
-   vol 0.6x · $3.0M · on CB
-COMP   15m  -2.8%  1h  -2.8%
-   vol 0.1x · $3.4M · on CB
-FARTCOIN 15m  -2.3%  1h  +2.3%
-   vol 0.2x · $3.0M · on CB
-ZRO    15m  -2.1%  1h  +2.8%
-   vol 0.3x · $3.1M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (21)
-STRK   15m  +3.3%  1h +11.7%
-   vol 0.9x · $14M · on CB
-ALGO   15m  +1.5%  1h +11.9%
-   vol 0.5x · $12M · on CB
+⚪ MOVED, NO VOLUME SPIKE (26)
+STRK   15m  +4.0%  1h +13.6%
+   vol 1.5x · $15M · on CB
+VVV    15m  -2.6%  1h  +3.1%
+   vol 0.4x · $19M · on CB
+LTC    15m  -2.3%  1h  -0.4%
+   vol 0.4x · $15M · on CB
+DOGE   15m  -2.1%  1h  +1.1%
+   vol 1.5x · $22M · on CB
+BCH    15m  -2.1%  1h  +0.3%
+   vol 0.3x · $5.4M · on CB
 LIGHTER 15m  -2.1%  1h  +0.7%
    vol 0.1x · $6.4M · on CB
-ZEC    15m  -2.1%  1h  +3.9%
-   vol 0.6x · $354M · on CB
-BCH    15m  -2.1%  1h  +1.8%
-   vol 0.3x · $5.4M · on CB
-LTC    15m  -2.0%  1h  +1.5%
-   vol 0.3x · $15M · on CB
-BNB    15m  -1.8%  1h  +1.4%
+XRP    15m  -2.0%  1h  +1.0%
+   vol 0.5x · $320M · on CB
+PUMP   15m  -1.9%  1h  -0.3%
+   vol 1.2x · $5.1M · on CB
+BNB    15m  -1.8%  1h  +0.5%
    vol 0.6x · $7.1M · on CB
-BTC    15m  -1.7%  1h  +2.3%
-   vol 0.6x · $3.9B · on CB
-VVV    15m  -1.7%  1h  +4.2%
-   vol 0.8x · $19M · on CB
-HBAR   15m  -1.6%  1h  +2.6%
-   vol 1.1x · $17M · on CB
-  +11 more
+AAVE   15m  -1.8%  1h  +1.6%
+   vol 0.7x · $7.3M · on CB
+  +16 more
 
-👀 WATCH (35)
-  MORPHO AMP USELESS ATOM FIL
-  DASH TRUMP PENGU MANTLE SKY
-  HYPE DRV RENDER POL SUI WLD
-  ENA PONS QNT FET MON VET TIA
-  FIGHT XLM XPL DOT PEARL PYTH
-  CBETH AERO BONK TON ICP EUL
+👀 WATCH (41)
+  MORPHO O TRUMP MANTLE DRV
+  INJ FARTCOIN PENGU PONS
+  USELESS FIL RENDER ZRO XPL
+  TIA CBETH CRV FET POL DASH
+  BONK VET SKY WIF DOT SHIB
+  APT HBAR ASTER XLM NEAR QNT
+  AMP WLD ICP FLR TON ATOM
+  FIGHT ARB EUL
 
 15m/1h = price change
 vol = volume vs normal
