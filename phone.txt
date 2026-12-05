@@ -1,29 +1,30 @@
 CRYPTO SCAN
-Sat 4:20 AM CT
-47 flagged · 0 buy signals
+Sat 4:25 AM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-FIGHT  15m +22.2%  1h +18.1%
-   vol 1.5x · $3.3M · on CB
+FIGHT  15m  +2.1%  1h +11.1%
+   vol 0.6x · $3.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ALGO   15m  +1.7%  1h  -0.6%
-   vol 0.4x · $11M · on CB
-PEPE   15m  +1.1%  1h  +0.4%
-   vol 0.7x · $7.3M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ZEC    15m  -1.3%  1h  +0.4%
+   vol 0.8x · $324M · on CB
+HYPE   15m  -1.2%  1h  -0.1%
+   vol 1.0x · $104M · on CB
+ICP    15m  -1.1%  1h  -0.5%
+   vol 0.6x · $6.6M · on CB
 
-👀 WATCH (44)
-  EUL WLFI XPL ZRO ASTER SKY
-  TRUMP FARTCOIN DASH ENA
-  MANTLE VET APT ICP JASMY ETH
-  MORPHO STRK LIGHTER ARB AAVE
-  FET WIF DOT TIA ONDO SUI XLM
-  FLR LTC PENGU BNB DOGE AVAX
-  WLD ADA HBAR LINK VVV SOL
-  AERO XRP MON BONK
+👀 WATCH (32)
+  ZRO XPL ASTER CT ALGO STRK
+  APT ENA LIGHTER JASMY
+  USELESS DASH ONDO NEAR VVV
+  PEPE POL FIL ADA LTC ARB
+  PUMP SKY TIA SUI TAO AMP
+  FARTCOIN PENGU WLFI AAVE
+  AERO
 
 15m/1h = price change
 vol = volume vs normal
