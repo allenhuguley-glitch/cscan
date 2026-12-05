@@ -1,46 +1,58 @@
 CRYPTO SCAN
-Sat 8:35 AM CT
-37 flagged · 0 buy signals
+Sat 8:40 AM CT
+63 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-XRP    15m  -1.0%  1h  +3.2%
-   vol 2.0x · $323M · on CB
+🔴 REAL DROPS (2)
+PUMP   15m  -2.1%  1h  +0.9%
+   vol 4.1x · $5.1M · on CB
+LINK   15m  -1.0%  1h  +2.0%
+   vol 2.2x · $30M · on CB
 
-⚪ THIN (low volume) (3)
-PEARL  15m  +2.2%  1h  +3.5%
-   vol 0.3x · $1.9M · on CB
-WLFI   15m  -3.3%  1h  +1.5%
-   vol 1.9x · $3.0M · on CB
+⚪ THIN (low volume) (5)
+O      15m  -3.8%  1h  +2.3%
+   vol 0.5x · $1.3M · on CB
+WLFI   15m  -3.6%  1h  +0.4%
+   vol 0.6x · $3.0M · on CB
+COMP   15m  -2.8%  1h  -2.8%
+   vol 0.1x · $3.4M · on CB
+FARTCOIN 15m  -2.3%  1h  +2.3%
+   vol 0.2x · $3.0M · on CB
 ZRO    15m  -2.1%  1h  +2.8%
    vol 0.3x · $3.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (8)
-STRK   15m  +2.8%  1h +15.4%
-   vol 2.0x · $14M · on CB
-ALGO   15m  +2.4%  1h +11.6%
-   vol 0.6x · $11M · on CB
-PUMP   15m  -2.6%  1h  +2.4%
-   vol 1.7x · $5.0M · on CB
-ZEC    15m  -2.2%  1h  +5.9%
-   vol 0.8x · $358M · on CB
-VVV    15m  -1.9%  1h  +6.0%
-   vol 0.3x · $19M · on CB
-LIGHTER 15m  -1.8%  1h  +2.6%
-   vol 0.0x · $6.4M · on CB
-PEPE   15m  -1.4%  1h  +5.1%
-   vol 0.7x · $8.0M · on CB
-BCH    15m  -1.2%  1h  +3.0%
-   vol 0.1x · $5.5M · on CB
+⚪ MOVED, NO VOLUME SPIKE (21)
+STRK   15m  +3.3%  1h +11.7%
+   vol 0.9x · $14M · on CB
+ALGO   15m  +1.5%  1h +11.9%
+   vol 0.5x · $12M · on CB
+LIGHTER 15m  -2.1%  1h  +0.7%
+   vol 0.1x · $6.4M · on CB
+ZEC    15m  -2.1%  1h  +3.9%
+   vol 0.6x · $354M · on CB
+BCH    15m  -2.1%  1h  +1.8%
+   vol 0.3x · $5.4M · on CB
+LTC    15m  -2.0%  1h  +1.5%
+   vol 0.3x · $15M · on CB
+BNB    15m  -1.8%  1h  +1.4%
+   vol 0.6x · $7.1M · on CB
+BTC    15m  -1.7%  1h  +2.3%
+   vol 0.6x · $3.9B · on CB
+VVV    15m  -1.7%  1h  +4.2%
+   vol 0.8x · $19M · on CB
+HBAR   15m  -1.6%  1h  +2.6%
+   vol 1.1x · $17M · on CB
+  +11 more
 
-👀 WATCH (25)
-  USELESS O COMP FARTCOIN ENA
-  DRV SOL WLD VET HBAR HYPE
-  DASH LTC MORPHO MANTLE TAO
-  ONDO XPL CBETH EUL TIA PENGU
-  BONK UNI FIL
+👀 WATCH (35)
+  MORPHO AMP USELESS ATOM FIL
+  DASH TRUMP PENGU MANTLE SKY
+  HYPE DRV RENDER POL SUI WLD
+  ENA PONS QNT FET MON VET TIA
+  FIGHT XLM XPL DOT PEARL PYTH
+  CBETH AERO BONK TON ICP EUL
 
 15m/1h = price change
 vol = volume vs normal
