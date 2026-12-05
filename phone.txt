@@ -1,38 +1,35 @@
 CRYPTO SCAN
-Fri 10:40 PM CT
-41 flagged · 0 buy signals
+Fri 10:45 PM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-STRK   15m  +2.6%  1h  +5.1%
-   vol 5.3x · $9.5M · on CB
+🔴 REAL DROPS (1)
+VVV    15m  -1.9%  1h  +2.2%
+   vol 9.2x · $18M · on CB
 
 ⚪ THIN (low volume) (3)
 STABLE 15m  +4.1%  1h  +1.2%
    vol 0.1x · $1.4M · on CB
-XPL    15m  +3.5%  1h  +4.9%
-   vol 4.1x · $2.0M · on CB
-BIGTIME 15m  +2.7%  1h  +1.4%
-   vol 1.2x · $1.0M · on CB
+DRV    15m  +2.2%  1h  +2.4%
+   vol 0.3x · $2.1M · on CB
+INJ    15m  -2.1%  1h  -0.9%
+   vol 0.2x · $4.3M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-LIGHTER 15m  +1.8%  1h  +1.2%
-   vol 0.1x · $5.7M · on CB
-ADA    15m  +1.3%  1h  +1.2%
-   vol 1.1x · $20M · on CB
-ZEC    15m  -2.6%  1h  -2.9%
-   vol 0.4x · $359M · on CB
+STRK   15m  +1.7%  1h  +5.9%
+   vol 0.4x · $9.7M · on CB
+ZEC    15m  -2.4%  1h  -2.9%
+   vol 0.7x · $361M · on CB
+ALGO   15m  -1.5%  1h  -1.2%
+   vol 0.6x · $11M · on CB
 
-👀 WATCH (34)
-  DRV WIF PONS FET TIA COMP
-  TRUMP FIGHT ZRO TON MON XRP
-  ASTER VVV PEARL MORPHO JASMY
-  XCN PENGU ARB VET PEPE AERO
-  DOT HYPE SKY QNT BNB
-  FARTCOIN DOGE RENDER BTC ENA
-  CT
+👀 WATCH (19)
+  XPL BIGTIME WIF ASTER ARB
+  FIGHT WLD USELESS ENA ICP
+  BCH NEAR SKY TAO BONK PUMP
+  PENGU ZRO FET
 
 15m/1h = price change
 vol = volume vs normal
