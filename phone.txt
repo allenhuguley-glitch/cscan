@@ -1,35 +1,34 @@
 CRYPTO SCAN
-Sat 12:05 PM CT
-47 flagged · 0 buy signals
+Sat 12:10 PM CT
+41 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-O      15m  -2.5%  1h  -3.5%
-   vol 0.4x · $1.4M · on CB
-ASTER  15m  -2.0%  1h  +1.1%
-   vol 0.1x · $1.1M · on CB
+⚪ THIN (low volume) (4)
+COMP   15m  -3.2%  1h  -0.9%
+   vol 1.5x · $3.3M · on CB
+XPL    15m  -2.9%  1h  +2.4%
+   vol 1.3x · $2.3M · on CB
+O      15m  -2.6%  1h  -3.1%
+   vol 0.0x · $1.3M · on CB
+PONS   15m  -2.4%  1h  +3.5%
+   vol 1.9x · $2.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-ALGO   15m  -2.2%  1h  +2.6%
-   vol 0.1x · $16M · on CB
-LIGHTER 15m  -1.5%  1h  +1.3%
-   vol 0.1x · $6.9M · on CB
-STRK   15m  -1.3%  1h  -6.4%
-   vol 0.3x · $18M · on CB
-ETH    15m  -1.1%  1h  +2.9%
-   vol 0.3x · $1.0B · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+STRK   15m  +1.8%  1h  -5.6%
+   vol 0.4x · $18M · on CB
+ENA    15m  -1.3%  1h  +3.7%
+   vol 0.9x · $8.1M · on CB
 
-👀 WATCH (41)
-  PONS FARTCOIN TRUMP MANTLE
-  JASMY EUL ATOM SKY SHIB BCH
-  APT GRT PENGU BTC USELESS
-  DOGE MON ARB COMP LTC HBAR
-  WIF PEPE AAVE TAO FLR VVV
-  PEARL FET BONK LINK HYPE XRP
-  VET CT ONDO AERO WLD TIA XPL
-  FIGHT
+👀 WATCH (35)
+  CBETH ASTER USELESS ATOM
+  SHIB CT GRT LIGHTER LTC DASH
+  BCH DOGE PENGU WLFI JASMY
+  FIGHT HYPE PUMP TAO VET SKY
+  ADA FARTCOIN ARB WIF BONK
+  LINK AAVE UNI ETH XRP TON
+  DRV WLD ALGO
 
 15m/1h = price change
 vol = volume vs normal
