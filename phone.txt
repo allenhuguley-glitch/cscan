@@ -1,47 +1,38 @@
 CRYPTO SCAN
-Sat 11:45 AM CT
-53 flagged · 0 buy signals
+Sat 11:50 AM CT
+52 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+VVV    15m  +1.6%  1h  +8.1%
+   vol 2.6x · $20M · on CB
 
 🟡 AGAINST TREND / FADING (1)
-NEAR   15m  +1.9%  1h  +7.5%
-   vol 2.3x · $51M · on CB
+STRK   15m  -2.9%  1h  -3.0%
+   vol 2.3x · $18M · on CB
 
-⚪ THIN (low volume) (4)
-PYTH   15m  +3.9%  1h  +8.7%
-   vol 0.4x · $1.1M · on CB
-XPL    15m  +3.6%  1h  +8.2%
-   vol 0.5x · $2.3M · on CB
-PEARL  15m  +2.8%  1h  +4.4%
-   vol 2.1x · $1.6M · on CB
+⚪ THIN (low volume) (1)
 FIGHT  15m  -2.4%  1h  -0.5%
    vol 0.5x · $2.7M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-STRK   15m  +3.1%  1h  +3.8%
-   vol 0.7x · $19M · on CB
-ALGO   15m  +3.1%  1h  +9.5%
-   vol 1.0x · $16M · on CB
-HYPE   15m  +1.2%  1h  +4.4%
-   vol 1.4x · $135M · on CB
-ENA    15m  +1.2%  1h  +8.0%
-   vol 0.9x · $8.2M · on CB
-HBAR   15m  +1.0%  1h  +5.0%
+⚪ MOVED, NO VOLUME SPIKE (4)
+ALGO   15m  +1.9%  1h  +5.0%
+   vol 1.1x · $16M · on CB
+ENA    15m  +1.5%  1h  +7.3%
+   vol 1.1x · $8.3M · on CB
+HYPE   15m  +1.4%  1h  +4.5%
+   vol 1.5x · $136M · on CB
+HBAR   15m  +1.1%  1h  +4.0%
    vol 1.1x · $18M · on CB
-PEPE   15m  +1.0%  1h  +6.7%
-   vol 0.5x · $9.3M · on CB
 
-👀 WATCH (42)
-  PONS EUL WLFI TIA ARB JASMY
-  SKY FARTCOIN DRV CT SHIB
-  COMP CRV SUI ZEC DASH MON
-  INJ WIF DOGE DOT ADA VET
-  LINK ETH BTC TRUMP VVV QNT
-  AERO WLD PUMP LTC BONK AVAX
-  CBETH BNB PENGU ONDO ZRO ICP
-  MANTLE
+👀 WATCH (45)
+  PONS PEARL XPL DRV CBETH O
+  SKY ATOM MANTLE CT FET TRUMP
+  VET DASH SHIB PYTH CRV ZEC
+  ETH BTC WIF DOT TIA SUI NEAR
+  BNB SOL JASMY MON UNI ADA
+  AAVE AERO FIL ARB POL ONDO
+  AVAX BONK DOGE LINK FLR
+  MORPHO USELESS PAXG
 
 15m/1h = price change
 vol = volume vs normal
