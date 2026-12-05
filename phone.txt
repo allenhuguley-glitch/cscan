@@ -1,40 +1,26 @@
 CRYPTO SCAN
-Sat 1:20 AM CT
-55 flagged · 0 buy signals
+Sat 1:25 AM CT
+30 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-NEAR   15m  +2.3%  1h  +1.5%
-   vol 4.2x · $49M · on CB
+⚪ THIN (low volume) (1)
+PEARL  15m  +2.2%  1h  +0.6%
+   vol 0.4x · $2.0M · on CB
 
-⚪ THIN (low volume) (2)
-ARB    15m  +2.2%  1h  -0.5%
-   vol 1.5x · $1.7M · on CB
-EUL    15m  -3.0%  1h  -1.2%
-   vol 1.0x · $1.0M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+NEAR   15m  +1.1%  1h  +1.4%
+   vol 0.9x · $49M · on CB
+STRK   15m  -1.3%  1h  +0.1%
+   vol 1.0x · $10M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-VVV    15m  +1.4%  1h  +0.9%
-   vol 0.5x · $19M · on CB
-ENA    15m  +1.3%  1h  +0.4%
-   vol 1.0x · $7.5M · on CB
-HYPE   15m  +1.2%  1h  +1.4%
-   vol 0.9x · $117M · on CB
-UNI    15m  +1.2%  1h  +1.1%
-   vol 0.6x · $14M · on CB
-
-👀 WATCH (48)
-  PEARL AMP XPL FET PONS TIA
-  INJ TRUMP WLFI ASTER SHIB
-  ADA ICP WLD SUI USELESS DASH
-  PENGU DOT CT FIGHT DOGE
-  MANTLE ZEC ATOM XRP PEPE APT
-  LINK PUMP TAO BCH LIGHTER
-  FARTCOIN LTC RENDER FIL FLR
-  ONDO AAVE POL XCN SOL BONK
-  COMP MON AERO ETH
+👀 WATCH (27)
+  EUL INJ AMP ARB USELESS
+  JASMY FET CRV DASH TIA ASTER
+  BONK ICP TRUMP FIGHT HBAR
+  QNT CT WIF XLM DOGE PONS APT
+  XCN ATOM XRP BCH
 
 15m/1h = price change
 vol = volume vs normal
