@@ -1,69 +1,31 @@
 CRYPTO SCAN
-Fri 6:45 PM CT
-63 flagged · 0 buy signals
+Fri 6:50 PM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-LIGHTER 15m  -2.4%  1h  +3.2%
-   vol 2.4x · $5.5M · on CB
-
-🟡 AGAINST TREND / FADING (1)
-STRK   15m  -2.3%  1h  +8.2%
-   vol 3.7x · $7.7M · on CB
-
-⚪ THIN (low volume) (9)
-BIGTIME 15m  +3.6%  1h +10.0%
-   vol 1.0x · $1.3M · on CB
-WHUF   15m  -4.2%  1h -12.1%
-   vol 0.7x · $1.2M · on CB
+⚪ THIN (low volume) (4)
+WHUF   15m +10.1%  1h +19.7%
+   vol 2.1x · $1.4M · on CB
 STABLE 15m  -3.8%  1h  -8.3%
    vol 7.0x · $1.2M · on CB
-XPL    15m  -3.8%  1h  -9.1%
-   vol 0.1x · $1.8M · on CB
-ARB    15m  -3.2%  1h  -5.7%
-   vol 0.8x · $1.8M · on CB
-FET    15m  -2.9%  1h  -6.1%
-   vol 0.5x · $2.3M · on CB
+XPL    15m  -3.3%  1h -10.4%
+   vol 0.6x · $1.7M · on CB
 FARTCOIN 15m  -2.6%  1h  -3.3%
    vol 0.1x · $1.7M · on CB
-PONS   15m  -2.4%  1h  -2.9%
-   vol 0.1x · $1.4M · on CB
-WLD    15m  -2.2%  1h  -3.3%
-   vol 0.9x · $1.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (15)
-NEAR   15m  -3.7%  1h  -6.0%
-   vol 0.7x · $46M · on CB
-VVV    15m  -2.3%  1h  -2.2%
-   vol 1.4x · $17M · on CB
-AERO   15m  -2.2%  1h  -2.4%
-   vol 1.5x · $7.3M · on CB
-PEPE   15m  -2.2%  1h  -3.2%
-   vol 0.7x · $7.0M · on CB
-ICP    15m  -2.0%  1h  -3.9%
-   vol 0.2x · $6.0M · on CB
-HYPE   15m  -1.8%  1h  -2.8%
-   vol 0.6x · $100M · on CB
-ZEC    15m  -1.6%  1h  -3.6%
-   vol 0.5x · $335M · on CB
-TAO    15m  -1.6%  1h  -2.2%
-   vol 0.3x · $13M · on CB
-HBAR   15m  -1.6%  1h  -2.0%
-   vol 0.4x · $13M · on CB
-BTC    15m  -1.4%  1h  -2.8%
-   vol 0.5x · $3.2B · on CB
-  +5 more
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  -1.6%  1h  +9.0%
+   vol 0.9x · $7.8M · on CB
 
-👀 WATCH (37)
-  JASMY PEARL WIF PUMP XCN APT
-  ZRO BONK WLFI ONDO MON
-  USELESS FIGHT BCH ATOM
-  RENDER ASTER PENGU TIA SHIB
-  INJ DOT FIL ETH DASH AAVE
-  QNT DRV XLM MORPHO CRV POL
-  FLR XRP AVAX ENA VET
+👀 WATCH (34)
+  BIGTIME PONS AMP WLFI DASH
+  FET INJ SKY PEARL XCN POL
+  ARB ENA LTC ALGO FIL MON FLR
+  ICP XRP NEAR CRV HBAR TRUMP
+  SOL TON APT ZEC WIF ZRO ATOM
+  XLM FIGHT BNB
 
 15m/1h = price change
 vol = volume vs normal
