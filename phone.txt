@@ -1,21 +1,48 @@
 CRYPTO SCAN
-Fri 11:00 PM CT
-30 flagged · 0 buy signals
+Fri 11:05 PM CT
+53 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+ALGO   15m  +1.7%  1h  +1.9%
+   vol 3.8x · $11M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-ALGO   15m  +1.5%  1h  +1.8%
-   vol 0.8x · $11M · on CB
+🟡 AGAINST TREND / FADING (1)
+PEPE   15m  +1.8%  1h  +2.2%
+   vol 4.5x · $7.5M · on CB
 
-👀 WATCH (29)
-  FARTCOIN XCN INJ STRK
-  BIGTIME UNI AERO NEAR
-  LIGHTER CT JASMY HYPE ARB
-  DOT MORPHO FIGHT VET WIF
-  PENGU BONK PUMP XPL VVV DOGE
-  BCH USELESS SKY ENA WLD
+⚪ THIN (low volume) (2)
+COMP   15m  +2.2%  1h  +2.5%
+   vol 0.1x · $2.2M · on CB
+STABLE 15m  -3.0%  1h  -1.9%
+   vol 0.2x · $1.3M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (8)
+STRK   15m  +2.7%  1h  +9.7%
+   vol 1.1x · $10M · on CB
+ZEC    15m  +1.8%  1h  -1.4%
+   vol 1.0x · $365M · on CB
+NEAR   15m  +1.7%  1h  +1.7%
+   vol 0.7x · $50M · on CB
+ICP    15m  +1.7%  1h  +2.1%
+   vol 0.7x · $6.6M · on CB
+BNB    15m  +1.1%  1h  +1.7%
+   vol 0.4x · $6.3M · on CB
+ONDO   15m  +1.1%  1h  +2.1%
+   vol 0.4x · $5.9M · on CB
+XRP    15m  +1.1%  1h  +2.3%
+   vol 1.4x · $279M · on CB
+SUI    15m  +1.0%  1h  +2.0%
+   vol 1.8x · $22M · on CB
+
+👀 WATCH (41)
+  FIGHT WIF MANTLE PENGU ARB
+  SHIB FET FIL BTC VVV POL WLD
+  TAO FARTCOIN XLM AAVE TRUMP
+  INJ ATOM AERO CT SOL QNT
+  LINK TIA ENA LTC BCH HYPE
+  VET ASTER AVAX PEARL ZRO CRV
+  LIGHTER RENDER SKY ETH XPL
+  BONK
 
 15m/1h = price change
 vol = volume vs normal
