@@ -1,34 +1,28 @@
 CRYPTO SCAN
-Sat 5:25 PM CT
-44 flagged · 0 buy signals
+Sat 5:30 PM CT
+50 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-BTC    15m  -1.2%  1h  -2.4%
-   vol 2.3x · $2.8B · on CB
+🟡 AGAINST TREND / FADING (1)
+ZEC    15m  -1.6%  1h  -3.4%
+   vol 2.2x · $291M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-ZEC    15m  -1.6%  1h  -2.8%
-   vol 1.6x · $293M · on CB
-ALGO   15m  -1.3%  1h  -6.0%
-   vol 0.6x · $17M · on CB
-NEAR   15m  -1.1%  1h  -1.9%
-   vol 0.7x · $39M · on CB
-TAO    15m  -1.1%  1h  -2.1%
-   vol 0.7x · $16M · on CB
-HYPE   15m  -1.0%  1h  -1.6%
-   vol 1.0x · $117M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  +1.8%  1h  +2.1%
+   vol 1.3x · $27M · on CB
 
-👀 WATCH (38)
-  FIGHT ZRO PEARL INJ MON O
-  MORPHO XPL DOGE FIL BNB ONDO
-  UNI CT XLM QNT LINK APE ETH
-  LIGHTER LTC ADA PEPE MANTLE
-  ENA DOT AVAX PYTH SUI PONS
-  AAVE SOL CBETH SUPER VVV
-  DASH ATOM SHIB
+👀 WATCH (48)
+  FIGHT ZRO WLFI USELESS INJ O
+  XPL MON SUPER BTC MORPHO TAO
+  HYPE JASMY CT ETH BNB PONS
+  AERO FARTCOIN WIF LIGHTER
+  SHIB PEPE HBAR PEARL MANTLE
+  PYTH NEAR LINK CRV XLM PENGU
+  EUL XRP CVX APE DOT AVAX SUI
+  LTC RENDER PUMP ATOM ONDO
+  AAVE POL FLR
 
 15m/1h = price change
 vol = volume vs normal
