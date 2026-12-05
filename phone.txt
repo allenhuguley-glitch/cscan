@@ -1,58 +1,35 @@
 CRYPTO SCAN
-Fri 7:45 PM CT
-64 flagged · 0 buy signals
+Fri 7:50 PM CT
+52 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (2)
-ICP    15m  -1.5%  1h  -2.3%
-   vol 2.1x · $6.0M · on CB
-TAO    15m  -1.2%  1h  -2.6%
-   vol 2.3x · $14M · on CB
-
-⚪ THIN (low volume) (7)
-BIGTIME 15m  +3.3%  1h  -1.8%
-   vol 0.5x · $1.3M · on CB
-STABLE 15m  +2.7%  1h  -5.8%
-   vol 0.9x · $1.2M · on CB
-CT     15m  +2.2%  1h  -0.3%
-   vol 0.3x · $1.2M · on CB
-COMP   15m  +2.2%  1h -11.8%
-   vol 0.5x · $1.1M · on CB
+⚪ THIN (low volume) (3)
+STABLE 15m  +3.5%  1h  -5.6%
+   vol 0.7x · $1.2M · on CB
+XPL    15m  -2.5%  1h  -2.6%
+   vol 0.4x · $1.8M · on CB
 JASMY  15m  -2.4%  1h  -0.8%
-   vol 0.2x · $937K · on CB
-ARB    15m  -2.1%  1h  -2.6%
-   vol 1.1x · $1.8M · on CB
-PEARL  15m  -2.0%  1h  -2.0%
-   vol 6.3x · $2.0M · on CB
+   vol 0.2x · $943K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (7)
-ALGO   15m  +1.9%  1h  -4.5%
-   vol 0.3x · $10M · on CB
-STRK   15m  -1.9%  1h  -0.1%
-   vol 0.5x · $7.9M · on CB
-SUI    15m  -1.3%  1h  -2.0%
-   vol 1.3x · $20M · on CB
-DOGE   15m  -1.2%  1h  -2.4%
-   vol 1.0x · $16M · on CB
-AERO   15m  -1.1%  1h  -1.8%
-   vol 1.5x · $7.6M · on CB
-ENA    15m  -1.1%  1h  -2.4%
-   vol 0.1x · $7.5M · on CB
-LINK   15m  -1.1%  1h  -2.3%
-   vol 0.6x · $23M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ALGO   15m  +1.6%  1h  -4.6%
+   vol 0.4x · $10M · on CB
+AERO   15m  -1.4%  1h  -2.9%
+   vol 0.5x · $7.6M · on CB
+ZEC    15m  -1.0%  1h  -7.0%
+   vol 1.1x · $338M · on CB
 
-👀 WATCH (48)
-  SKY MORPHO WLFI ZRO TIA FET
-  FIL AMP WLD INJ BONK PONS
-  PENGU CBETH WHUF PUMP WIF
-  FLR AAVE ONDO BTC QNT HBAR
-  VET DRV ASTER ADA XRP XLM
-  TON HYPE RENDER NEAR SHIB
-  XPL MON USELESS TRUMP BNB
-  SOL ATOM LTC ZEC UNI BCH
-  LIGHTER VVV ETH
+👀 WATCH (46)
+  CT AMP BIGTIME ZRO MORPHO
+  PEARL ARB WIF WLFI BONK PUMP
+  CBETH SKY USELESS NEAR COMP
+  TAO PONS FIL SUI VVV ATOM
+  LINK TON FET UNI ASTER ONDO
+  SHIB ADA WLD DOGE SOL ENA
+  INJ ETH BTC HBAR TIA BNB MON
+  ICP AAVE DOT PAXG BCH
 
 15m/1h = price change
 vol = volume vs normal
