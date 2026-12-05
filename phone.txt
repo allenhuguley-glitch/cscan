@@ -1,39 +1,54 @@
 CRYPTO SCAN
-Fri 6:00 PM CT
-46 flagged · 1 buy signal
+Fri 6:05 PM CT
+42 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-ALGO   15m  +2.9%  1h +13.3%
-   vol 2.1x · $10M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (3)
-PEARL  15m  +4.3%  1h  +9.1%
-   vol 0.9x · $2.1M · on CB
-CT     15m  +2.2%  1h  +8.8%
-   vol 0.0x · $1.3M · on CB
-FET    15m  -4.1%  1h  +0.1%
-   vol 0.4x · $2.3M · on CB
+🔴 REAL DROPS (1)
+NEAR   15m  -1.1%  1h  -0.1%
+   vol 2.0x · $46M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-STRK   15m  +1.5%  1h  +5.7%
-   vol 1.0x · $6.8M · on CB
-XLM    15m  -1.8%  1h  +1.4%
-   vol 0.2x · $16M · on CB
-ICP    15m  -1.5%  1h  -0.9%
-   vol 0.2x · $5.8M · on CB
-VVV    15m  -1.4%  1h  +2.1%
-   vol 0.3x · $16M · on CB
-TAO    15m  -1.2%  1h  -2.1%
+🟡 AGAINST TREND / FADING (2)
+STRK   15m  +2.3%  1h  +7.8%
+   vol 2.2x · $6.9M · on CB
+ALGO   15m  +1.5%  1h +11.6%
+   vol 2.2x · $10M · on CB
+
+⚪ THIN (low volume) (10)
+LIGHTER 15m  +2.5%  1h  +3.6%
+   vol 0.9x · $4.1M · on CB
+ZRO    15m  +2.2%  1h  +3.6%
+   vol 0.1x · $2.2M · on CB
+FIL    15m  +2.1%  1h  +3.1%
+   vol 0.9x · $1.6M · on CB
+WHUF   15m  -6.9%  1h  -2.5%
+   vol 0.0x · $940K · on CB
+STABLE 15m  -4.7%  1h  -7.9%
+   vol 1.9x · $1.2M · on CB
+FIGHT  15m  -4.0%  1h  -3.1%
+   vol 1.5x · $4.3M · on CB
+INJ    15m  -3.0%  1h  -3.0%
+   vol 2.7x · $3.9M · on CB
+XPL    15m  -2.6%  1h  -3.6%
+   vol 1.0x · $1.7M · on CB
+WIF    15m  -2.3%  1h  -3.0%
+   vol 0.6x · $839K · on CB
+ARB    15m  -2.1%  1h  -4.6%
+   vol 0.7x · $1.8M · on CB
+
+⚪ MOVED, NO VOLUME SPIKE (2)
+LTC    15m  -1.2%  1h  -1.7%
    vol 0.4x · $13M · on CB
+SOL    15m  -1.2%  1h  +1.1%
+   vol 0.8x · $244M · on CB
 
-👀 WATCH (37)
-  AMP ASTER FIGHT DASH LIGHTER
-  MORPHO BIGTIME ZRO INJ CRO
-  XCN XPL TIA WLFI CBETH
-  USELESS FARTCOIN ARB SHIB
-  ETH DOT WIF LTC BTC ONDO
-  NEAR BNB ENA AAVE ZEC SOL
-  BONK WLD DRV DOGE BCH PONS
+👀 WATCH (27)
+  MON PEARL AMP ENA TRUMP DRV
+  TIA CRV SKY ONDO SUI CBETH
+  PENGU MORPHO UNI ETH ADA VVV
+  WLD SEI WLFI BONK XRP DOGE
+  POL LINK FARTCOIN
 
 15m/1h = price change
 vol = volume vs normal
