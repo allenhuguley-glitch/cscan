@@ -1,45 +1,29 @@
 CRYPTO SCAN
-Sat 4:45 PM CT
-54 flagged · 0 buy signals
+Sat 4:50 PM CT
+46 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-UNI    15m  -1.3%  1h  -1.7%
-   vol 5.0x · $15M · on CB
+⚪ THIN (low volume) (1)
+FIGHT  15m  -2.7%  1h  -9.4%
+   vol 0.6x · $2.7M · on CB
 
-⚪ THIN (low volume) (2)
-EUL    15m  -2.5%  1h  -1.5%
-   vol 2.4x · $1.5M · on CB
-FIGHT  15m  -2.4%  1h -11.4%
-   vol 1.6x · $2.8M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+HBAR   15m  +1.4%  1h  +5.7%
+   vol 0.7x · $18M · on CB
+LTC    15m  -1.4%  1h  -1.8%
+   vol 0.8x · $10M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (7)
-STRK   15m  +1.5%  1h  +9.4%
-   vol 1.5x · $27M · on CB
-HBAR   15m  +1.0%  1h  +6.0%
-   vol 0.8x · $19M · on CB
-ALGO   15m  -2.4%  1h  -2.4%
-   vol 0.7x · $19M · on CB
-LTC    15m  -1.6%  1h  -1.1%
-   vol 0.8x · $11M · on CB
-PEPE   15m  -1.3%  1h  -1.0%
-   vol 0.2x · $7.8M · on CB
-QNT    15m  -1.2%  1h  -1.5%
-   vol 0.8x · $12M · on CB
-ONDO   15m  -1.0%  1h  -1.5%
-   vol 0.0x · $6.2M · on CB
-
-👀 WATCH (44)
-  MORPHO PENGU COMP CVX XPL
-  DOT ARB POL BCH TRUMP FIL
-  DOGE AAVE XLM INJ JASMY
-  RENDER AKT TON SUI XRP BTC
-  TAO BNB SOL PONS CRV ETH
-  DASH PUMP MON LINK DRV WIF
-  AVAX AERO WLFI ZRO ENA WLD
-  ATOM PEARL FLR FARTCOIN
+👀 WATCH (43)
+  EUL ZRO TRUMP XPL O BONK GRT
+  USELESS DOT INJ WLFI UNI VVV
+  ZEC MORPHO JASMY ARB AKT QNT
+  COMP XLM FLR PUMP DASH POL
+  TON SUPER DOGE CVX DRV WIF
+  PONS PENGU RENDER ADA FET
+  STRK MON FIL NEAR CRV PEARL
+  FARTCOIN
 
 15m/1h = price change
 vol = volume vs normal
