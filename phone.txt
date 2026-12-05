@@ -1,27 +1,25 @@
 CRYPTO SCAN
-Sat 1:10 PM CT
-25 flagged · 0 buy signals
+Sat 1:15 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-WHUF   15m  -6.1%  1h  +8.2%
-   vol 1.7x · $1.1M · on CB
+⚪ THIN (low volume) (2)
+FARTCOIN 15m  +2.2%  1h  +1.2%
+   vol 0.8x · $3.2M · on CB
+WHUF   15m  -2.5%  1h  +6.9%
+   vol 1.8x · $1.1M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +2.3%  1h  +5.5%
-   vol 0.7x · $19M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
 LIGHTER 15m  -1.5%  1h  -1.0%
-   vol 0.1x · $6.5M · on CB
-BCH    15m  -1.1%  1h  -2.3%
-   vol 0.9x · $5.7M · on CB
+   vol 0.1x · $6.4M · on CB
 
-👀 WATCH (21)
-  XPL CBETH FARTCOIN COMP SKY
-  FLR ZRO MANTLE ALGO ZEC
-  USELESS FET WLFI O DOGE
-  MORPHO ASTER ARB EUL INJ ICP
+👀 WATCH (20)
+  XPL TRUMP CBETH PONS COMP O
+  VVV FET WLFI HYPE ALGO
+  MORPHO VET USELESS BCH DASH
+  EUL STRK ASTER WIF
 
 15m/1h = price change
 vol = volume vs normal
