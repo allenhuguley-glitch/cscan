@@ -1,41 +1,56 @@
 CRYPTO SCAN
-Fri 11:15 PM CT
-54 flagged · 0 buy signals
+Fri 11:20 PM CT
+62 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+🟡 AGAINST TREND / FADING (2)
+LIGHTER 15m  +3.9%  1h  +4.4%
+   vol 5.0x · $5.9M · on CB
+ENA    15m  +1.8%  1h  +2.3%
+   vol 2.7x · $7.7M · on CB
+
 ⚪ THIN (low volume) (3)
-MANTLE 15m  +4.5%  1h  +4.6%
-   vol 4.1x · $1.1M · on CB
-STABLE 15m  -3.2%  1h  -6.9%
-   vol 2.3x · $1.2M · on CB
-FIGHT  15m  -2.2%  1h  -0.6%
-   vol 1.2x · $3.3M · on CB
+MANTLE 15m  +5.1%  1h  +6.6%
+   vol 10.9x · $1.1M · on CB
+FET    15m  +2.2%  1h  +2.7%
+   vol 2.7x · $2.8M · on CB
+STABLE 15m  -5.4%  1h  -9.1%
+   vol 0.1x · $1.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (6)
-STRK   15m  +2.9%  1h  +7.5%
+⚪ MOVED, NO VOLUME SPIKE (11)
+ICP    15m  +2.1%  1h  +4.2%
+   vol 0.3x · $6.8M · on CB
+DOGE   15m  +1.8%  1h  +2.6%
+   vol 1.0x · $20M · on CB
+MON    15m  +1.4%  1h  +2.9%
+   vol 0.4x · $5.6M · on CB
+STRK   15m  +1.4%  1h  +8.5%
    vol 0.5x · $10M · on CB
-ICP    15m  +2.3%  1h  +2.5%
-   vol 0.4x · $6.7M · on CB
-ENA    15m  +1.4%  1h  +0.5%
-   vol 0.1x · $7.6M · on CB
-ZEC    15m  +1.3%  1h  -2.5%
-   vol 1.0x · $366M · on CB
-DOGE   15m  +1.2%  1h  +1.2%
-   vol 0.3x · $19M · on CB
-VVV    15m  +1.1%  1h  +1.0%
-   vol 0.5x · $18M · on CB
+ADA    15m  +1.3%  1h  +2.9%
+   vol 0.8x · $20M · on CB
+NEAR   15m  +1.3%  1h  +2.9%
+   vol 0.3x · $51M · on CB
+XRP    15m  +1.2%  1h  +3.2%
+   vol 1.8x · $284M · on CB
+XLM    15m  +1.2%  1h  +2.5%
+   vol 0.7x · $20M · on CB
+AVAX   15m  +1.1%  1h  +2.1%
+   vol 0.4x · $12M · on CB
+SUI    15m  +1.0%  1h  +2.2%
+   vol 0.7x · $23M · on CB
+  +1 more
 
-👀 WATCH (45)
-  XPL FARTCOIN INJ XCN PONS
-  PENGU BONK POL FET ATOM PUMP
-  SHIB TRUMP XLM NEAR XRP
-  LIGHTER TIA SKY CRV ONDO VET
-  WLD ADA AERO DASH WIF ARB
-  RENDER PEPE BNB CBETH AVAX
-  FLR DOT ALGO AAVE FIL ASTER
-  SUI SOL TAO HBAR PEARL PAXG
+👀 WATCH (46)
+  TIA XPL PENGU XCN TRUMP TON
+  INJ DOT ATOM FARTCOIN RENDER
+  BONK ARB DASH PUMP FIL AAVE
+  MORPHO WIF ONDO ZRO TAO FLR
+  CRV UNI VVV WLD QNT COMP
+  LINK PEPE VET SKY HBAR APT
+  SHIB LTC PONS BNB CT ASTER
+  AERO FIGHT POL SOL ETH
 
 15m/1h = price change
 vol = volume vs normal
