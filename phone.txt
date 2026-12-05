@@ -1,20 +1,29 @@
 CRYPTO SCAN
-Sat 4:05 PM CT
-21 flagged · 1 buy signal
+Sat 4:10 PM CT
+42 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-HBAR   15m  +2.5%  1h  +6.6%
-   vol 4.0x · $18M · on CB
+HBAR   15m  +2.4%  1h  +7.6%
+   vol 4.3x · $18M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +1.8%  1h +12.4%
-   vol 1.0x · $24M · on CB
+🟡 AGAINST TREND / FADING (1)
+BCH    15m  +1.0%  1h  +1.6%
+   vol 3.7x · $5.9M · on CB
 
-👀 WATCH (19)
-  COMP FIGHT INJ ZEC SHIB WLFI
-  PUMP CRV ATOM ENA DASH DOT
-  ONDO FARTCOIN AERO RENDER
-  FET GRT BONK
+⚪ MOVED, NO VOLUME SPIKE (2)
+STRK   15m  +2.6%  1h +12.1%
+   vol 1.1x · $24M · on CB
+ALGO   15m  -1.0%  1h  +1.8%
+   vol 0.8x · $18M · on CB
+
+👀 WATCH (38)
+  MANTLE FARTCOIN INJ GRT CT
+  WLFI JASMY NEAR ZEC DOT APT
+  USELESS RENDER MORPHO TRUMP
+  AERO XPL ONDO CRV QNT AVAX
+  BNB ENA PUMP SUI WIF ARB
+  PONS TAO LINK PENGU SOL WLD
+  VVV ADA XRP SHIB BONK
 
 15m/1h = price change
 vol = volume vs normal
