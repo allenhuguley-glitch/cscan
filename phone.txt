@@ -1,21 +1,20 @@
 CRYPTO SCAN
-Sat 3:55 AM CT
-13 flagged · 0 buy signals
+Sat 4:00 AM CT
+18 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-FIGHT  15m  +6.9%  1h  -7.5%
-   vol 2.1x · $2.5M · on CB
-MANTLE 15m  -2.6%  1h  -4.6%
-   vol 6.5x · $2.1M · on CB
-COMP   15m  -2.2%  1h  +1.2%
-   vol 2.7x · $3.1M · on CB
+⚪ THIN (low volume) (2)
+FIGHT  15m  +6.6%  1h  -3.9%
+   vol 0.9x · $2.6M · on CB
+MANTLE 15m  -3.9%  1h  -5.4%
+   vol 1.7x · $2.1M · on CB
 
-👀 WATCH (10)
-  WLFI ZEC BCH HBAR FET ONDO
-  VET QNT POL ATOM
+👀 WATCH (16)
+  TON SKY ATOM EUL COMP AMP
+  WLFI POL XPL ALGO INJ HBAR
+  BTC CT PAXG JASMY
 
 15m/1h = price change
 vol = volume vs normal
