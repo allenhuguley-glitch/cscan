@@ -1,61 +1,39 @@
 CRYPTO SCAN
-Fri 5:55 PM CT
-55 flagged · 0 buy signals
+Fri 6:00 PM CT
+46 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+ALGO   15m  +2.9%  1h +13.3%
+   vol 2.1x · $10M · on CB
 
-⚪ THIN (low volume) (9)
-CT     15m  +4.1%  1h  +7.4%
-   vol 0.1x · $1.3M · on CB
-FIGHT  15m  +2.9%  1h  -2.2%
-   vol 0.4x · $4.4M · on CB
-PEARL  15m  +2.8%  1h  +8.4%
-   vol 3.5x · $2.0M · on CB
-DRV    15m  +2.6%  1h  +8.8%
-   vol 0.2x · $1.7M · on CB
-AMP    15m  +2.1%  1h  -3.7%
-   vol 0.5x · $1.1M · on CB
-FIL    15m  -2.6%  1h  +0.9%
-   vol 0.5x · $1.6M · on CB
-FET    15m  -2.6%  1h  +2.5%
-   vol 1.9x · $2.3M · on CB
-ARB    15m  -2.5%  1h  -3.8%
-   vol 0.6x · $1.8M · on CB
-DASH   15m  -2.1%  1h  -3.6%
-   vol 0.9x · $1.0M · on CB
+⚪ THIN (low volume) (3)
+PEARL  15m  +4.3%  1h  +9.1%
+   vol 0.9x · $2.1M · on CB
+CT     15m  +2.2%  1h  +8.8%
+   vol 0.0x · $1.3M · on CB
+FET    15m  -4.1%  1h  +0.1%
+   vol 0.4x · $2.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (12)
-ALGO   15m  +1.6%  1h +14.1%
-   vol 1.1x · $10M · on CB
-ICP    15m  -4.7%  1h  -0.7%
-   vol 0.3x · $5.7M · on CB
-VVV    15m  -2.0%  1h  +2.4%
-   vol 0.5x · $16M · on CB
-BTC    15m  -2.0%  1h  -1.0%
-   vol 0.5x · $3.1B · on CB
-ZEC    15m  -1.6%  1h  -1.4%
-   vol 0.3x · $332M · on CB
-DOGE   15m  -1.6%  1h  -0.2%
+⚪ MOVED, NO VOLUME SPIKE (5)
+STRK   15m  +1.5%  1h  +5.7%
+   vol 1.0x · $6.8M · on CB
+XLM    15m  -1.8%  1h  +1.4%
    vol 0.2x · $16M · on CB
-HYPE   15m  -1.5%  1h  +1.5%
-   vol 1.2x · $96M · on CB
-QNT    15m  -1.4%  1h  +0.4%
-   vol 0.4x · $9.9M · on CB
-ADA    15m  -1.4%  1h  -0.6%
-   vol 0.2x · $18M · on CB
-XLM    15m  -1.3%  1h  +0.9%
-   vol 0.5x · $16M · on CB
-  +2 more
+ICP    15m  -1.5%  1h  -0.9%
+   vol 0.2x · $5.8M · on CB
+VVV    15m  -1.4%  1h  +2.1%
+   vol 0.3x · $16M · on CB
+TAO    15m  -1.2%  1h  -2.1%
+   vol 0.4x · $13M · on CB
 
-👀 WATCH (34)
-  ASTER FARTCOIN XPL USELESS
-  BIGTIME TIA PENGU WLD BCH
-  BNB INJ LIGHTER APT ONDO CRV
-  AAVE ZRO ENA SEI TON WIF SUI
-  STABLE LTC CBETH NEAR UNI
-  LINK AVAX SHIB PONS SKY BONK
-  PUMP
+👀 WATCH (37)
+  AMP ASTER FIGHT DASH LIGHTER
+  MORPHO BIGTIME ZRO INJ CRO
+  XCN XPL TIA WLFI CBETH
+  USELESS FARTCOIN ARB SHIB
+  ETH DOT WIF LTC BTC ONDO
+  NEAR BNB ENA AAVE ZEC SOL
+  BONK WLD DRV DOGE BCH PONS
 
 15m/1h = price change
 vol = volume vs normal
