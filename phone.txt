@@ -1,28 +1,24 @@
 CRYPTO SCAN
-Sat 3:35 AM CT
-40 flagged · 0 buy signals
+Sat 3:40 AM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-FIGHT  15m  -6.9%  1h  -9.5%
-   vol 0.3x · $2.5M · on CB
+FIGHT  15m -11.1%  1h -13.6%
+   vol 2.6x · $2.4M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ALGO   15m  -1.6%  1h  -3.0%
-   vol 0.8x · $11M · on CB
-LIGHTER 15m  -1.4%  1h  -1.4%
-   vol 0.1x · $5.9M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+VVV    15m  +1.0%  1h  -0.3%
+   vol 0.5x · $18M · on CB
 
-👀 WATCH (37)
-  MANTLE TON FARTCOIN BONK WIF
-  EUL ZEC AAVE AMP RENDER WLFI
-  FET TAO CRV XRP TRUMP BTC
-  SHIB ASTER POL MON NEAR HBAR
-  QNT DASH AERO BCH LINK SOL
-  ONDO FIL INJ COMP ICP PAXG
-  UNI PONS
+👀 WATCH (27)
+  EUL FARTCOIN MANTLE COMP
+  ALGO TON CT XPL AMP WLFI
+  MORPHO POL TIA DRV DOT ARB
+  DASH BCH ICP SUI INJ HYPE
+  FIL PAXG ONDO BTC PONS
 
 15m/1h = price change
 vol = volume vs normal
