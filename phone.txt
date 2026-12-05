@@ -1,29 +1,24 @@
 CRYPTO SCAN
-Sat 12:25 AM CT
+Sat 12:30 AM CT
 35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-MANTLE 15m  +3.2%  1h  -0.3%
-   vol 0.9x · $1.2M · on CB
-WLFI   15m  +3.2%  1h  +2.2%
-   vol 3.0x · $3.2M · on CB
-USELESS 15m  +2.6%  1h  +1.1%
-   vol 0.6x · $2.8M · on CB
+⚪ THIN (low volume) (2)
+MANTLE 15m  +6.1%  1h  +3.8%
+   vol 1.9x · $1.3M · on CB
+AMP    15m  +2.1%  1h  +0.8%
+   vol 0.3x · $1.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-VVV    15m  -1.8%  1h  +1.2%
-   vol 0.4x · $19M · on CB
-
-👀 WATCH (31)
-  XCN TIA FARTCOIN FLR COMP
-  STABLE DRV ZEC ZRO ASTER
-  ALGO PEARL RENDER VET AMP
-  XRP PENGU XPL HBAR MON FIGHT
-  BONK LIGHTER ENA SOL SUI
-  AVAX FIL XLM ARB POL
+👀 WATCH (33)
+  WLFI USELESS FET TRUMP
+  STABLE VVV XCN CRV POL XPL
+  ASTER STRK PEPE DASH TON FIL
+  CT ZRO FLR BCH APT ICP
+  FARTCOIN FIGHT DOGE PEARL
+  PUMP ETH TIA INJ ARB XLM
+  BONK
 
 15m/1h = price change
 vol = volume vs normal
