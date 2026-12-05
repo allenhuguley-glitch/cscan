@@ -1,29 +1,33 @@
 CRYPTO SCAN
-Sat 4:15 PM CT
-33 flagged · 0 buy signals
+Sat 4:20 PM CT
+33 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+STRK   15m  +5.2%  1h +14.7%
+   vol 2.0x · $26M · on CB
 
-⚪ THIN (low volume) (1)
+⚪ THIN (low volume) (3)
 FARTCOIN 15m  +2.0%  1h  +3.2%
    vol 0.8x · $3.1M · on CB
+O      15m  -5.3%  1h -10.5%
+   vol 1.3x · $1.4M · on CB
+FIGHT  15m  -2.1%  1h  -6.8%
+   vol 0.8x · $2.8M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +3.4%  1h +11.3%
-   vol 1.0x · $24M · on CB
-HBAR   15m  +1.5%  1h  +7.2%
-   vol 0.9x · $18M · on CB
-BCH    15m  +1.0%  1h  +1.7%
-   vol 0.9x · $5.9M · on CB
+ALGO   15m  -1.7%  1h  -1.2%
+   vol 0.3x · $18M · on CB
+HYPE   15m  -1.1%  1h  +0.3%
+   vol 0.7x · $134M · on CB
+VVV    15m  -1.0%  1h  +0.7%
+   vol 0.4x · $18M · on CB
 
-👀 WATCH (29)
-  WLFI MANTLE FIGHT CT XPL
-  BONK COMP EUL GRT XLM JASMY
-  CBETH MORPHO TON ALGO RENDER
-  ZRO USELESS TRUMP AERO DASH
-  INJ WIF ARB SUPER PENGU WLD
-  VVV SHIB
+👀 WATCH (26)
+  MANTLE USELESS NEAR ZRO XRP
+  XPL EUL ICP SOL ZEC COMP BTC
+  LINK ADA BCH PEPE WIF TON
+  BONK ENA FIL DASH ARB UNI
+  JASMY WLD
 
 15m/1h = price change
 vol = volume vs normal
