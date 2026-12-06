@@ -1,23 +1,27 @@
 CRYPTO SCAN
-Sat 9:40 PM CT
-21 flagged · 0 buy signals
+Sat 9:45 PM CT
+34 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-O      15m  +9.7%  1h  +1.6%
-   vol 1.5x · $1.0M · on CB
+ZK     15m  -2.6%  1h  -1.8%
+   vol 0.5x · $983K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  -4.8%  1h  -3.3%
-   vol 0.4x · $34M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+STRK   15m  -9.4%  1h  -3.5%
+   vol 0.5x · $34M · on CB
+ALGO   15m  -1.3%  1h  -0.8%
+   vol 0.7x · $15M · on CB
 
-👀 WATCH (19)
-  COMP EUL TRAC XCN DRV CBETH
-  PONS FET WLFI ZK BCH AKT
-  AAVE MANTLE SUI SHIB RENDER
-  LINK BNB
+👀 WATCH (31)
+  EUL PONS COMP XCN WLFI XPL
+  TRAC TRUMP FET PUMP NEAR
+  MANTLE ENA MORPHO USELESS
+  DRV QNT HBAR WIF TON SHIB
+  PEPE FIL ATOM AKT FIGHT MON
+  UNI AAVE SUPER RENDER
 
 15m/1h = price change
 vol = volume vs normal
