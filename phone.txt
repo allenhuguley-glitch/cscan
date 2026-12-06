@@ -1,33 +1,28 @@
 CRYPTO SCAN
-Sat 7:45 PM CT
-27 flagged · 0 buy signals
+Sat 7:50 PM CT
+29 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (5)
-APE    15m +18.8%  1h +20.3%
-   vol 1.2x · $868K · on CB
-EUL    15m  +7.4%  1h  +7.3%
-   vol 0.8x · $1.7M · on CB
-ZK     15m  +6.4%  1h  +9.6%
-   vol 5.3x · $1.0M · on CB
-XCN    15m  -6.7%  1h -10.9%
-   vol 0.5x · $1.6M · on CB
+⚪ THIN (low volume) (3)
+EUL    15m  +2.2%  1h  +8.3%
+   vol 1.0x · $1.7M · on CB
 FIGHT  15m  -5.0%  1h  -7.6%
    vol 0.7x · $2.5M · on CB
+XCN    15m  -4.2%  1h  -8.9%
+   vol 0.5x · $1.6M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-ALGO   15m  -1.8%  1h  -1.5%
-   vol 1.4x · $16M · on CB
-HBAR   15m  -1.1%  1h  -5.9%
-   vol 0.2x · $17M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ALGO   15m  -1.0%  1h  -2.3%
+   vol 1.6x · $16M · on CB
 
-👀 WATCH (20)
-  PONS WLFI CVX MANTLE ARB ZEC
-  PEPE FARTCOIN O STRK CRV BNB
-  COMP VVV PYTH TIA HYPE FLR
-  ZRO XRP
+👀 WATCH (25)
+  WLFI FARTCOIN CRV MON ZK
+  TRUMP MORPHO ZRO WIF APT BCH
+  ARB PEPE O AERO PUMP ONDO
+  QNT BTC HYPE PENGU LINK LTC
+  APE DOGE
 
 15m/1h = price change
 vol = volume vs normal
