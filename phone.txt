@@ -1,5 +1,5 @@
 CRYPTO SCAN
-Sat 8:48 PM CT
+Sat 8:50 PM CT
 22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
@@ -7,23 +7,21 @@ Sat 8:48 PM CT
 
 ⚪ THIN (low volume) (2)
 APE    15m  +2.4%  1h  +4.6%
-   vol 0.0x · $721K · on CB
-EUL    15m  -2.5%  1h  +3.5%
+   vol 0.0x · $710K · on CB
+EUL    15m  -2.0%  1h  +3.2%
    vol 1.2x · $1.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-HYPE   15m  +1.3%  1h  +3.0%
-   vol 0.7x · $94M · on CB
-STRK   15m  +1.3%  1h  -8.4%
-   vol 0.2x · $33M · on CB
-HBAR   15m  +1.2%  1h  +0.0%
-   vol 0.2x · $18M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+SOL    15m  +1.1%  1h  +2.5%
+   vol 1.4x · $250M · on CB
+STRK   15m  -3.4%  1h -11.5%
+   vol 0.4x · $33M · on CB
 
-👀 WATCH (17)
-  PONS FARTCOIN FIGHT USELESS
-  PUMP PEPE FLR ZEC CBETH UNI
-  WIF ALGO ICP ENA DOT PAXG
-  SHIB
+👀 WATCH (18)
+  FIGHT ALGO USELESS ARB PUMP
+  FARTCOIN COMP FLR CBETH ZRO
+  PONS HYPE ETH LTC AVAX ZK
+  PAXG MON
 
 15m/1h = price change
 vol = volume vs normal
