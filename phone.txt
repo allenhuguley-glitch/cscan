@@ -1,35 +1,40 @@
 CRYPTO SCAN
-Sat 8:15 PM CT
-36 flagged · 0 buy signals
+Sat 8:20 PM CT
+45 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-STRK   15m -16.3%  1h  -9.6%
-   vol 2.3x · $28M · on CB
+🟡 AGAINST TREND / FADING (3)
+STRK   15m  -8.9%  1h -12.6%
+   vol 4.8x · $31M · on CB
+NEAR   15m  -2.2%  1h  -1.3%
+   vol 3.9x · $31M · on CB
+ZEC    15m  -2.1%  1h  -3.8%
+   vol 2.4x · $235M · on CB
 
-⚪ THIN (low volume) (3)
-APE    15m  +3.2%  1h  +5.7%
-   vol 1.2x · $760K · on CB
-ZK     15m  -4.1%  1h  +1.1%
+⚪ THIN (low volume) (4)
+EUL    15m  +7.2%  1h +15.1%
+   vol 1.4x · $1.8M · on CB
+FIGHT  15m  +3.5%  1h  -2.7%
+   vol 0.0x · $2.6M · on CB
+APE    15m  +2.0%  1h  +5.8%
+   vol 1.8x · $747K · on CB
+ZK     15m  -3.3%  1h  -1.4%
    vol 0.3x · $967K · on CB
-O      15m  -2.2%  1h  -2.5%
-   vol 1.5x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-HBAR   15m  -1.8%  1h  -3.6%
-   vol 0.8x · $18M · on CB
-ZEC    15m  -1.4%  1h  -2.3%
-   vol 1.1x · $237M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+HBAR   15m  -2.5%  1h  -3.4%
+   vol 0.5x · $18M · on CB
 
-👀 WATCH (30)
-  WLFI EUL BCH ARB FIGHT XCN
-  ENA WIF CT MON CVX NEAR COMP
-  CBETH FET ETH TON ALGO ICP
-  USELESS MANTLE CRV FLR SHIB
-  SUPER ONDO APT ATOM DOGE
-  TRUMP
+👀 WATCH (37)
+  WLFI APT FET ARB ENA XCN
+  ATOM PONS USELESS PEPE INJ
+  RENDER CVX LIGHTER QNT PUMP
+  CBETH POL TAO ZRO SUI AKT
+  FIL TON LTC XLM WLD TRUMP
+  UNI HYPE BNB GRT DRV FLR
+  MANTLE CT PAXG
 
 15m/1h = price change
 vol = volume vs normal
