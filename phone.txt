@@ -1,25 +1,24 @@
 CRYPTO SCAN
-Sun 1:25 AM CT
-21 flagged · 0 buy signals
+Sun 1:30 AM CT
+22 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+HYPE   15m  +1.9%  1h  +1.5%
+   vol 4.7x · $90M · on CB
 
 ⚪ THIN (low volume) (1)
-MANTLE 15m  -2.6%  1h  +0.1%
-   vol 2.1x · $2.2M · on CB
+MANTLE 15m  -2.4%  1h  +1.7%
+   vol 1.0x · $2.2M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-HYPE   15m  +1.5%  1h  +0.9%
-   vol 0.4x · $89M · on CB
-ALGO   15m  -1.4%  1h  +0.6%
-   vol 0.1x · $16M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  +4.5%  1h  +1.4%
+   vol 0.3x · $36M · on CB
 
-👀 WATCH (18)
-  ZRO XCN USELESS APE ZK STRK
-  XPL EUL DRV HBAR VVV
-  FARTCOIN PEPE DOGE ARB TAO
-  RENDER GRT
+👀 WATCH (19)
+  EUL ZRO BCH XCN LIGHTER ZK
+  FARTCOIN FIGHT COMP APE QNT
+  HBAR USELESS ICP WLFI ARB
+  PUMP AAVE POL
 
 15m/1h = price change
 vol = volume vs normal
