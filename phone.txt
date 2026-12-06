@@ -1,24 +1,32 @@
 CRYPTO SCAN
-Sun 1:35 AM CT
-34 flagged · 1 buy signal
+Sun 1:40 AM CT
+39 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-HYPE   15m  +1.5%  1h  +2.0%
-   vol 4.6x · $91M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  +2.5%  1h  +0.9%
-   vol 0.3x · $36M · on CB
-ZEC    15m  +1.3%  1h  +1.9%
-   vol 1.4x · $213M · on CB
+⚪ THIN (low volume) (1)
+O      15m  +2.0%  1h  +1.4%
+   vol 0.1x · $983K · on CB
 
-👀 WATCH (31)
-  O ZRO FIGHT EUL MANTLE INJ
-  XCN LIGHTER ARB FARTCOIN BCH
-  ALGO FET XRP QNT COMP NEAR
-  ZK TAO USELESS MON PUMP ENA
-  APE XLM AVAX AAVE AKT PAXG
-  POL ATOM
+⚪ MOVED, NO VOLUME SPIKE (4)
+STRK   15m  +4.3%  1h  +1.8%
+   vol 0.4x · $37M · on CB
+ZEC    15m  +1.4%  1h  +2.9%
+   vol 0.2x · $212M · on CB
+HYPE   15m  +1.1%  1h  +2.5%
+   vol 1.0x · $91M · on CB
+QNT    15m  +1.1%  1h  +2.1%
+   vol 0.1x · $7.0M · on CB
+
+👀 WATCH (34)
+  FIGHT ZRO INJ TRUMP XPL
+  LIGHTER ZK POL MANTLE ICP
+  FET XRP XLM MORPHO BTC ARB
+  SHIB UNI USELESS ETH PEPE
+  ALGO SUI MON PUMP BCH EUL
+  TAO SOL NEAR ENA AKT APE
+  PAXG
 
 15m/1h = price change
 vol = volume vs normal
