@@ -1,24 +1,22 @@
 CRYPTO SCAN
-Sun 2:35 AM CT
-29 flagged · 0 buy signals
+Sun 2:40 AM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-NEAR   15m  +1.2%  1h  +1.0%
-   vol 0.4x · $29M · on CB
-ZEC    15m  +1.0%  1h  -0.8%
-   vol 1.6x · $208M · on CB
-ALGO   15m  +1.0%  1h  -0.4%
-   vol 0.2x · $16M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  -2.8%  1h  +0.2%
+   vol 0.4x · $37M · on CB
 
-👀 WATCH (26)
-  FIGHT XPL TRAC APE ZK XCN
-  MON STRK FET CT HBAR BCH
-  FARTCOIN PONS AERO MANTLE O
-  SUPER ARB SHIB WLD RENDER
-  TRUMP PAXG AKT APT
+👀 WATCH (38)
+  FIGHT ZK TRAC MANTLE USELESS
+  EUL PONS MON AERO CT BCH SKY
+  PUMP SHIB PEPE PENGU O NEAR
+  ONDO ADA LTC ENA COMP SUPER
+  SUI DOT AVAX WLD XCN LINK
+  ATOM ETH RENDER WIF FIL PAXG
+  UNI APT
 
 15m/1h = price change
 vol = volume vs normal
