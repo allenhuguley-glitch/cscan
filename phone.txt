@@ -1,35 +1,26 @@
 CRYPTO SCAN
-Sat 9:30 PM CT
-59 flagged · 2 buy signals
+Sat 9:35 PM CT
+37 flagged · 1 buy signal
 
-🟢 BUY SIGNALS (2)
-ETH    15m  +1.5%  1h  +3.0%
-   vol 4.2x · $648M · on CB
-VVV    15m  +1.4%  1h  +1.9%
-   vol 3.5x · $13M · on CB
+🟢 BUY SIGNALS (1)
+ALGO   15m  +1.9%  1h  +1.4%
+   vol 3.7x · $16M · on CB
 
 ⚪ THIN (low volume) (1)
-O      15m +10.1%  1h  +2.3%
-   vol 0.2x · $1.1M · on CB
+O      15m  +9.7%  1h  +1.6%
+   vol 1.5x · $1.0M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +2.9%  1h  +7.9%
-   vol 0.8x · $36M · on CB
-NEAR   15m  +1.2%  1h  +1.8%
-   vol 1.1x · $31M · on CB
-ZEC    15m  +1.1%  1h  +1.6%
-   vol 1.5x · $225M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ZEC    15m  +1.2%  1h  +0.9%
+   vol 1.6x · $223M · on CB
 
-👀 WATCH (53)
-  PONS CT APE EUL ZK CVX DRV
-  APT ZRO ENA TAO HYPE BNB MON
-  ALGO BCH AERO FARTCOIN BTC
-  UNI MORPHO CBETH WLFI COMP
-  SKY XRP AAVE USELESS XPL LTC
-  CRV DOGE LINK LIGHTER XCN
-  SOL INJ ONDO AVAX ADA PENGU
-  POL HBAR FLR WHUF WIF RENDER
-  PUMP DOT XLM QNT PEPE AKT
+👀 WATCH (34)
+  EUL CT DRV APT APE WLFI ETH
+  ZK VVV FARTCOIN CBETH HYPE
+  SKY XPL CRV SOL ENA LIGHTER
+  HBAR PONS XCN MANTLE FLR WIF
+  DOT NEAR AVAX ONDO TAO LINK
+  AAVE BCH FET UNI
 
 15m/1h = price change
 vol = volume vs normal
