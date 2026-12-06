@@ -1,32 +1,41 @@
 CRYPTO SCAN
-Sun 4:20 AM CT
-48 flagged · 2 buy signals
+Sun 4:25 AM CT
+60 flagged · 2 buy signals
 
 🟢 BUY SIGNALS (2)
-STRK   15m  +3.0%  1h  +6.5%
-   vol 3.1x · $41M · on CB
-AERO   15m  +1.1%  1h  +1.8%
-   vol 5.1x · $7.2M · on CB
+STRK   15m  +4.4%  1h  +5.9%
+   vol 2.3x · $41M · on CB
+LINK   15m  +1.1%  1h  +1.7%
+   vol 7.2x · $15M · on CB
 
-⚪ THIN (low volume) (2)
-O      15m  +2.5%  1h  +1.4%
-   vol 0.5x · $1.0M · on CB
-APT    15m  +2.3%  1h  +5.7%
-   vol 1.5x · $738K · on CB
+⚪ THIN (low volume) (1)
+APT    15m  +3.4%  1h  +5.1%
+   vol 9.5x · $784K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-VVV    15m  +1.2%  1h  +1.4%
+⚪ MOVED, NO VOLUME SPIKE (6)
+BCH    15m  +1.6%  1h  +2.2%
+   vol 1.5x · $5.0M · on CB
+PEPE   15m  +1.3%  1h  +1.6%
+   vol 0.8x · $7.1M · on CB
+NEAR   15m  +1.3%  1h  +2.0%
+   vol 1.3x · $30M · on CB
+ZEC    15m  +1.2%  1h  +0.6%
+   vol 1.1x · $203M · on CB
+VVV    15m  +1.1%  1h  +1.1%
    vol 0.8x · $9.5M · on CB
+SOL    15m  +1.1%  1h  +1.9%
+   vol 1.6x · $236M · on CB
 
-👀 WATCH (43)
-  MON ATOM XPL USELESS EUL
-  FIGHT XCN ALGO WIF TRAC AAVE
-  MORPHO AKT PEPE HYPE
-  FARTCOIN RENDER HBAR NEAR
-  PONS LIGHTER SOL BTC ZRO TAO
-  UNI LINK AVAX CRV ENA CT POL
-  PENGU PUMP BNB FIL ETH XRP
-  DOT SUI ZEC SHIB WLD
+👀 WATCH (51)
+  USELESS O FIGHT MON WIF AAVE
+  RENDER CRV DRV FET COMP XPL
+  WLD ARB ATOM SKY GRT ADA DOT
+  EUL UNI LTC ICP XCN PENGU
+  AERO PUMP TRAC SUI TAO ENA
+  XLM ONDO AVAX ALGO FARTCOIN
+  HBAR PONS LIGHTER POL QNT
+  HYPE DOGE BTC XRP ZRO ETH
+  AKT CT FIL SHIB
 
 15m/1h = price change
 vol = volume vs normal
