@@ -1,19 +1,18 @@
 CRYPTO SCAN
-Sat 11:20 PM CT
-19 flagged · 0 buy signals
+Sat 11:25 PM CT
+34 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+STRK   15m  +2.8%  1h  -0.3%
+   vol 2.3x · $33M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +1.5%  1h  -1.1%
-   vol 0.8x · $33M · on CB
-
-👀 WATCH (18)
-  FIGHT O FARTCOIN PEPE EUL
-  TON MON WLFI ZRO COMP HBAR
-  TRUMP AKT USELESS HYPE
-  LIGHTER CVX BCH
+👀 WATCH (33)
+  O FARTCOIN TRAC ICP APE WLFI
+  CT FIGHT TRUMP PEPE ADA ZEC
+  HYPE COMP AKT XCN PUMP SOL
+  NEAR MORPHO TON ALGO AAVE
+  XRP MON LINK SUI ETH PENGU
+  PAXG ATOM BCH AVAX
 
 15m/1h = price change
 vol = volume vs normal
