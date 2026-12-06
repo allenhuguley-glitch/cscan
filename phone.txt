@@ -1,34 +1,35 @@
 CRYPTO SCAN
-Sun 8:45 AM CT
-43 flagged · 0 buy signals
+Sun 8:50 AM CT
+49 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 🟡 AGAINST TREND / FADING (1)
-PEPE   15m  +1.1%  1h  +1.7%
-   vol 2.4x · $8.4M · on CB
+ALGO   15m  +2.1%  1h  +2.4%
+   vol 6.1x · $16M · on CB
 
-⚪ THIN (low volume) (1)
-FARTCOIN 15m  +2.2%  1h  +1.7%
-   vol 4.7x · $1.0M · on CB
+⚪ THIN (low volume) (2)
+WELL   15m +23.8%  1h +61.9%
+   vol 3.1x · $650K · on CB
+NCT    15m  -4.1%  1h  -0.9%
+   vol 0.6x · $579K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +1.8%  1h  -2.2%
-   vol 0.8x · $44M · on CB
-ALGO   15m  +1.3%  1h  +1.0%
-   vol 0.3x · $16M · on CB
-HYPE   15m  +1.0%  1h  +1.5%
-   vol 0.4x · $75M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+STRK   15m  -3.5%  1h  -5.2%
+   vol 1.4x · $43M · on CB
+ZEC    15m  -1.2%  1h  +4.6%
+   vol 0.6x · $185M · on CB
 
-👀 WATCH (38)
-  MORPHO ZK ICP MON TRAC ZRO
-  WLD ZEC DRV SHIB WLFI COMP
-  DOT BTC PUMP INJ CBETH XRP
-  BNB AVAX SOL ONDO DOGE PYTH
-  XLM PENGU POL LTC AAVE ETH
-  PONS PEARL XAN WIF HBAR VVV
-  CRV ATOM
+👀 WATCH (44)
+  MORPHO USELESS ZK LIGHTER
+  TRUMP WLD NEAR XPL WLFI ENA
+  COMP PONS DASH QNT CBETH FET
+  MET LINK UNI XLM DRV ADA
+  HBAR SUI ICP APT LTC AERO
+  PEPE PEARL O BTC ETH POL WIF
+  EUL ATOM CRV AVAX SHIB BNB
+  ONDO SOL PUMP
 
 15m/1h = price change
 vol = volume vs normal
