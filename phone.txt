@@ -1,34 +1,33 @@
 CRYPTO SCAN
-Sun 8:55 AM CT
-41 flagged · 0 buy signals
+Sun 9:00 AM CT
+35 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-ALGO   15m  +2.9%  1h  +3.1%
-   vol 8.5x · $16M · on CB
+🟡 AGAINST TREND / FADING (2)
+ZEC    15m  -2.4%  1h  +1.6%
+   vol 2.1x · $184M · on CB
+ALGO   15m  +2.2%  1h  +3.2%
+   vol 4.5x · $16M · on CB
 
 ⚪ THIN (low volume) (2)
-WELL   15m +32.7%  1h +86.0%
-   vol 8.6x · $874K · on CB
+WELL   15m +18.7%  1h +70.6%
+   vol 4.7x · $895K · on CB
 NCT    15m  -4.1%  1h  -0.9%
    vol 0.6x · $578K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  -3.3%  1h  -4.5%
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  -2.8%  1h  -6.5%
    vol 0.3x · $43M · on CB
-ZEC    15m  -1.9%  1h  +2.2%
-   vol 1.4x · $183M · on CB
 
-👀 WATCH (36)
-  USELESS MORPHO LIGHTER APE
-  INJ ZK PEARL NEAR LTC MON
-  ICP QNT MET UNI DRV BCH XCN
-  BTC DASH VVV PONS XRP ADA
-  WIF FIGHT RENDER O XPL SEI
-  WLFI ETH HYPE SUI FIL PUMP
-  FET
+👀 WATCH (30)
+  LIGHTER WIF APE PEARL BCH
+  MET HYPE HBAR PONS APT LTC
+  BTC ETH MORPHO O MON ZRO ICP
+  INJ UNI XLM TRUMP FARTCOIN
+  ADA ENA AERO USELESS DOGE
+  ATOM PUMP
 
 15m/1h = price change
 vol = volume vs normal
