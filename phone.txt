@@ -1,25 +1,27 @@
 CRYPTO SCAN
-Sun 5:25 AM CT
-24 flagged · 0 buy signals
+Sun 5:30 AM CT
+42 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+PEPE   15m  +1.6%  1h  +1.6%
+   vol 2.6x · $7.0M · on CB
 
-⚪ THIN (low volume) (2)
-ARB    15m  +2.6%  1h  +6.7%
-   vol 1.6x · $1.2M · on CB
-WLFI   15m  -2.4%  1h  +4.3%
-   vol 1.3x · $2.7M · on CB
+⚪ THIN (low volume) (1)
+ARB    15m  +2.5%  1h  +5.6%
+   vol 1.3x · $1.2M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +1.6%  1h  -8.6%
-   vol 0.2x · $38M · on CB
+STRK   15m  +3.3%  1h  -5.8%
+   vol 1.7x · $39M · on CB
 
-👀 WATCH (21)
-  APT DRV FARTCOIN TRUMP PONS
-  FET XPL CRV INJ PEPE MORPHO
-  BCH DOT CT O PUMP AERO HBAR
-  AAVE VVV XCN
+👀 WATCH (39)
+  WLFI PONS XPL APT FIGHT WIF
+  MON DRV MANTLE INJ WLD ATOM
+  NEAR ENA TRUMP HBAR AERO
+  PUMP FARTCOIN ZK LIGHTER CRV
+  PENGU BCH ICP XLM FIL GRT
+  MORPHO RENDER ONDO AAVE TON
+  O AVAX VVV FET LTC XCN
 
 15m/1h = price change
 vol = volume vs normal
