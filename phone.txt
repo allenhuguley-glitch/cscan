@@ -1,37 +1,29 @@
 CRYPTO SCAN
-Sun 2:20 AM CT
-53 flagged · 0 buy signals
+Sun 2:25 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-FIGHT  15m  -3.0%  1h  -3.9%
-   vol 2.6x · $2.3M · on CB
-O      15m  -2.6%  1h  +3.1%
-   vol 0.1x · $1.0M · on CB
+⚪ THIN (low volume) (3)
+USELESS 15m  +2.3%  1h  +3.5%
+   vol 0.2x · $1.8M · on CB
+FIGHT  15m  -4.2%  1h  -2.6%
+   vol 0.6x · $2.3M · on CB
+EUL    15m  -2.2%  1h  -0.5%
+   vol 3.1x · $1.3M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (5)
-STRK   15m  -3.5%  1h  +3.2%
-   vol 0.4x · $37M · on CB
-ZEC    15m  -1.4%  1h  -0.5%
-   vol 1.2x · $208M · on CB
+⚪ MOVED, NO VOLUME SPIKE (2)
+ALGO   15m  +2.1%  1h  +0.8%
+   vol 0.5x · $16M · on CB
 PEPE   15m  -1.3%  1h  -2.2%
    vol 0.7x · $6.6M · on CB
-DOGE   15m  -1.1%  1h  -0.2%
-   vol 0.2x · $12M · on CB
-VVV    15m  -1.0%  1h  -0.7%
-   vol 0.4x · $9.8M · on CB
 
-👀 WATCH (46)
-  APE XCN USELESS WIF ENA UNI
-  EUL SOL ICP ADA SUI AERO ETH
-  CRV ZK APT TAO MON COMP TON
-  ONDO XPL TRUMP XLM BCH AVAX
-  XRP QNT NEAR AKT DRV FET
-  LINK HYPE LIGHTER LTC ARB
-  FIL BTC PUMP DOT INJ PENGU
-  SHIB CT SKY
+👀 WATCH (21)
+  XCN INJ APE AERO STRK TRAC O
+  BCH HBAR QNT ARB GRT LIGHTER
+  DOGE MANTLE TAO POL SUPER
+  COMP AKT PAXG
 
 15m/1h = price change
 vol = volume vs normal
