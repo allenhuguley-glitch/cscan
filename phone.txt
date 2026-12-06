@@ -1,23 +1,21 @@
 CRYPTO SCAN
-Sat 10:05 PM CT
-30 flagged · 0 buy signals
+Sat 10:10 PM CT
+21 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  -2.6%  1h  -8.7%
-   vol 0.6x · $33M · on CB
-XLM    15m  -1.1%  1h  -0.5%
-   vol 0.8x · $14M · on CB
+⚪ THIN (low volume) (2)
+APE    15m  +3.1%  1h  +4.2%
+   vol 7.2x · $763K · on CB
+EUL    15m  +2.7%  1h  -3.5%
+   vol 1.5x · $1.7M · on CB
 
-👀 WATCH (28)
-  MANTLE TRUMP MORPHO CBETH
-  ARB PUMP APE POL CT XPL
-  RENDER WIF FARTCOIN AAVE GRT
-  VVV ENA ICP FIGHT BCH LINK
-  FIL LIGHTER UNI ADA O PONS
-  ATOM
+👀 WATCH (19)
+  WHUF WLFI O MANTLE XLM
+  USELESS FIGHT CBETH LIGHTER
+  PONS POL WIF XCN GRT
+  FARTCOIN UNI ONDO LTC FIL
 
 15m/1h = price change
 vol = volume vs normal
