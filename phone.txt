@@ -1,41 +1,34 @@
 CRYPTO SCAN
-Sun 7:55 AM CT
-57 flagged · 1 buy signal
+Sun 8:00 AM CT
+31 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (1)
-HBAR   15m  +1.4%  1h  +0.3%
-   vol 2.2x · $18M · on CB
+🟢 BUY SIGNALS
+  none right now
 
 ⚪ THIN (low volume) (4)
 MANTLE 15m  +2.2%  1h  +1.1%
-   vol 1.0x · $780K · on CB
-TRUMP  15m  +2.2%  1h  +1.9%
-   vol 1.2x · $1.8M · on CB
-FIGHT  15m  -3.9%  1h  -0.7%
-   vol 0.9x · $1.7M · on CB
-O      15m  -3.2%  1h  +0.8%
-   vol 0.1x · $809K · on CB
+   vol 1.0x · $769K · on CB
+FIGHT  15m  -4.1%  1h  +0.2%
+   vol 0.3x · $1.7M · on CB
+O      15m  -2.7%  1h  -0.7%
+   vol 1.0x · $802K · on CB
+PEARL  15m  -2.3%  1h  -1.6%
+   vol 2.3x · $745K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (4)
-ZEC    15m  +1.6%  1h  -2.9%
-   vol 0.9x · $182M · on CB
-UNI    15m  +1.1%  1h  -0.8%
-   vol 0.2x · $6.6M · on CB
-SUI    15m  +1.0%  1h  -0.2%
-   vol 0.5x · $13M · on CB
-TAO    15m  +1.0%  1h  -0.9%
-   vol 0.7x · $11M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+ZEC    15m  +1.9%  1h  -0.3%
+   vol 0.5x · $181M · on CB
+STRK   15m  +1.7%  1h +10.2%
+   vol 0.8x · $46M · on CB
+VVV    15m  +1.2%  1h  +0.2%
+   vol 0.1x · $7.6M · on CB
 
-👀 WATCH (48)
-  PONS TRAC PYTH WIF PUMP
-  PEARL USELESS ENA CBETH COMP
-  APE WLD CRV DRV LIGHTER ONDO
-  INJ XPL ADA SHIB XLM LTC
-  NEAR ALGO VVV XRP LINK PENGU
-  AVAX SOL QNT MORPHO POL
-  FARTCOIN STRK MON RENDER ICP
-  BTC TON XCN DOT FIL ETH ZRO
-  HYPE SEI ARB
+👀 WATCH (24)
+  PONS TRAC PUMP USELESS CBETH
+  ARB APE MORPHO LIGHTER APT
+  QNT ZRO MON SOL SHIB CRV FET
+  LINK BCH XPL ZK SEI TRUMP
+  ATOM
 
 15m/1h = price change
 vol = volume vs normal
