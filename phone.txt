@@ -1,28 +1,26 @@
 CRYPTO SCAN
-Sat 8:35 PM CT
-29 flagged · 2 buy signals
+Sat 8:40 PM CT
+22 flagged · 0 buy signals
 
-🟢 BUY SIGNALS (2)
-HYPE   15m  +2.1%  1h  +1.9%
-   vol 5.7x · $96M · on CB
-ZEC    15m  +1.2%  1h  -1.3%
-   vol 4.8x · $233M · on CB
+🟢 BUY SIGNALS
+  none right now
 
-⚪ THIN (low volume) (2)
-FIGHT  15m  +2.8%  1h  +6.5%
-   vol 0.3x · $2.6M · on CB
+⚪ THIN (low volume) (1)
 EUL    15m  -2.7%  1h  +7.6%
    vol 0.8x · $1.8M · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-STRK   15m  +5.5%  1h  -8.6%
-   vol 1.1x · $33M · on CB
+⚪ MOVED, NO VOLUME SPIKE (3)
+STRK   15m  +5.4%  1h  -9.8%
+   vol 0.7x · $33M · on CB
+HYPE   15m  +2.0%  1h  +2.5%
+   vol 1.9x · $95M · on CB
+HBAR   15m  +1.1%  1h  -0.7%
+   vol 0.8x · $19M · on CB
 
-👀 WATCH (24)
-  PONS MANTLE WLFI O COMP VVV
-  PUMP NEAR AERO WIF GRT ZRO
-  LTC HBAR ADA INJ ZK TIA CRV
-  AVAX FET MON PAXG DOT
+👀 WATCH (18)
+  ZK XPL WLFI PONS O COMP ZEC
+  VVV PUMP WIF USELESS GRT
+  MANTLE INJ UNI AKT QNT AERO
 
 15m/1h = price change
 vol = volume vs normal
