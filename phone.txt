@@ -1,20 +1,21 @@
 CRYPTO SCAN
-Sat 10:20 PM CT
-26 flagged · 0 buy signals
+Sat 10:25 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-O      15m  -5.5%  1h  +5.4%
-   vol 0.2x · $1.0M · on CB
+⚪ THIN (low volume) (2)
+O      15m  -4.8%  1h  -7.6%
+   vol 0.1x · $975K · on CB
+FIGHT  15m  -3.2%  1h  -0.8%
+   vol 3.3x · $2.5M · on CB
 
-👀 WATCH (25)
-  WHUF APE EUL ZK TRAC WIF CT
-  FIGHT APT CVX ICP PEPE POL
-  WLD XCN STRK RENDER FARTCOIN
-  ALGO MANTLE TAO INJ AKT SUI
-  SOL
+👀 WATCH (18)
+  EUL FARTCOIN TRAC STRK HYPE
+  BTC BCH RENDER ETH MON ARB
+  APE PEPE MANTLE UNI VVV FET
+  AVAX
 
 15m/1h = price change
 vol = volume vs normal
