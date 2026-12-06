@@ -1,18 +1,22 @@
 CRYPTO SCAN
-Sat 11:45 PM CT
-14 flagged · 0 buy signals
+Sat 11:50 PM CT
+16 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-O      15m  -2.2%  1h  +5.0%
-   vol 0.4x · $1.0M · on CB
+MANTLE 15m  -2.0%  1h  -2.5%
+   vol 4.8x · $2.4M · on CB
 
-👀 WATCH (13)
-  XPL ATOM HYPE STRK APE TRUMP
-  WIF EUL APT PUMP WLD ALGO
-  PAXG
+⚪ MOVED, NO VOLUME SPIKE (1)
+STRK   15m  +1.4%  1h  +6.3%
+   vol 0.2x · $33M · on CB
+
+👀 WATCH (14)
+  O XPL USELESS ZK HYPE
+  LIGHTER PEPE NEAR ZEC APT
+  ICP UNI GRT ALGO
 
 15m/1h = price change
 vol = volume vs normal
