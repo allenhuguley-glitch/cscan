@@ -1,30 +1,38 @@
 CRYPTO SCAN
-Sat 8:00 PM CT
-27 flagged · 1 buy signal
+Sat 8:05 PM CT
+53 flagged · 1 buy signal
 
 🟢 BUY SIGNALS (1)
-SOL    15m  +1.2%  1h  +2.7%
-   vol 2.9x · $241M · on CB
+SOL    15m  +1.3%  1h  +2.8%
+   vol 3.0x · $243M · on CB
+
+🟡 AGAINST TREND / FADING (1)
+ALGO   15m  -1.6%  1h  -4.7%
+   vol 2.3x · $16M · on CB
 
 ⚪ THIN (low volume) (3)
+COMP   15m  +2.2%  1h  +0.5%
+   vol 0.8x · $2.4M · on CB
 APE    15m -14.2%  1h  +3.3%
-   vol 0.3x · $769K · on CB
+   vol 0.3x · $775K · on CB
 O      15m  -4.5%  1h  -1.4%
-   vol 0.3x · $1.0M · on CB
-ZK     15m  -4.0%  1h  +5.3%
-   vol 0.7x · $1.0M · on CB
+   vol 0.3x · $1.1M · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (2)
-STRK   15m  +2.1%  1h  +8.9%
-   vol 1.1x · $34M · on CB
-VVV    15m  -1.2%  1h  +0.7%
-   vol 1.6x · $13M · on CB
+STRK   15m  -4.7%  1h  +2.0%
+   vol 1.9x · $32M · on CB
+VVV    15m  -1.0%  1h  +0.4%
+   vol 1.0x · $13M · on CB
 
-👀 WATCH (21)
-  EUL XCN COMP TRUMP LTC ALGO
-  CT HBAR FET INJ ARB NEAR
-  PEPE WLFI BCH APT MON SUI
-  ADA DOGE CBETH
+👀 WATCH (46)
+  ZK PONS CT FET MON WIF APT
+  LTC ATOM ETH EUL INJ TAO SUI
+  LINK GRT CVX HYPE BTC MORPHO
+  AVAX WLD NEAR ONDO FIL UNI
+  AKT BNB WLFI POL XCN SHIB
+  FARTCOIN DOGE AERO CBETH
+  LIGHTER XRP PUMP AAVE BCH
+  FIGHT PENGU ARB SUPER TRUMP
 
 15m/1h = price change
 vol = volume vs normal
