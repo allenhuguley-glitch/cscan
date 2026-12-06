@@ -1,30 +1,32 @@
 CRYPTO SCAN
-Sat 9:05 PM CT
-38 flagged · 0 buy signals
+Sat 9:10 PM CT
+50 flagged · 2 buy signals
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (2)
+VVV    15m  +1.2%  1h  +1.5%
+   vol 2.5x · $13M · on CB
+ETH    15m  +1.1%  1h  +2.1%
+   vol 2.4x · $637M · on CB
 
-⚪ THIN (low volume) (1)
-O      15m  -5.3%  1h  -4.2%
-   vol 2.2x · $949K · on CB
+⚪ THIN (low volume) (2)
+COMP   15m  +2.2%  1h  +1.3%
+   vol 2.5x · $2.2M · on CB
+O      15m  -6.4%  1h  -7.2%
+   vol 1.2x · $937K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (3)
-STRK   15m  +5.4%  1h  -2.2%
-   vol 0.4x · $35M · on CB
-SOL    15m  -1.4%  1h  -0.2%
-   vol 0.3x · $246M · on CB
-NEAR   15m  -1.1%  1h  -2.0%
-   vol 0.8x · $30M · on CB
+⚪ MOVED, NO VOLUME SPIKE (1)
+ZEC    15m  +1.1%  1h  -0.3%
+   vol 0.9x · $226M · on CB
 
-👀 WATCH (34)
-  USELESS FIGHT EUL ZK CT HBAR
-  PEPE WIF ONDO ZRO POL XCN
-  MORPHO XPL XRP ZEC ALGO
-  TRUMP QNT WLD ICP SUI
-  FARTCOIN HYPE CRV LINK PUMP
-  MANTLE ADA UNI FET RENDER
-  DRV WLFI
+👀 WATCH (45)
+  WLFI EUL PONS BCH XCN TON
+  MON ICP PEPE USELESS APT BTC
+  LIGHTER BNB DOGE LTC ZRO POL
+  MORPHO RENDER HYPE AERO SHIB
+  XPL AAVE ENA GRT ARB DOT FLR
+  LINK CRV AVAX SUI INJ WHUF
+  QNT UNI CT MANTLE FET AKT
+  FIL SUPER BONK
 
 15m/1h = price change
 vol = volume vs normal
