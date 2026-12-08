@@ -1,24 +1,23 @@
 CRYPTO SCAN
-Tue 4:17 AM CT
-28 flagged · 0 buy signals
+Tue 3:59 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-NMR    15m  -2.5%  1h  +0.4%
-   vol 0.1x · $1.0M · on CB
+AZTEC  15m  +2.0%  1h  +1.5%
+   vol 0.8x · $477K · on CB
 
 ⚪ MOVED, NO VOLUME SPIKE (1)
-ZETA   15m  +3.1%  1h  -0.5%
-   vol 1.0x · $16M · on CB
+ZETA   15m  +1.2%  1h  -3.1%
+   vol 0.4x · $11M · on CB
 
-👀 WATCH (26)
-  USELESS AZTEC APE PONS PUMP
-  ZK ESP FIGHT RAVE PEPE GRVT
-  WELL DRV FARTCOIN STRK WLFI
-  VVV MORPHO XAN COMP APT TAO
-  TRUMP ONDO QNT PAXG
+👀 WATCH (22)
+  PEARL ESP ICNT PEPE GRVT
+  STRK NMR APR NEAR APE TRUST
+  WLFI UNI ALGO SYRUP BNB
+  LIGHTER FIL DRV ZRO PAXG POL
 
 15m/1h = price change
 vol = volume vs normal
