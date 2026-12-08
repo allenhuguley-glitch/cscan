@@ -1,23 +1,24 @@
 CRYPTO SCAN
-Mon 5:53 PM CT
-41 flagged · 0 buy signals
+Tue 4:17 AM CT
+28 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🔴 REAL DROPS (1)
-ZEC    15m  -1.5%  1h  -0.9%
-   vol 3.1x · $132M · on CB
+⚪ THIN (low volume) (1)
+NMR    15m  -2.5%  1h  +0.4%
+   vol 0.1x · $1.0M · on CB
 
-👀 WATCH (40)
-  O WELL RITUAL XLM STRK GODS
-  INJ MON CBETH AAVE ZRO ALGO
-  FIGHT VVV LIGHTER ENA XPL
-  PEPE PEARL ZK DRV HYPE
-  USELESS FET UNI CRV LINK
-  AVAX QNT ARB ATOM ETH AERO
-  SUI NEAR BNB ADA DOGE DOT
-  WIF
+⚪ MOVED, NO VOLUME SPIKE (1)
+ZETA   15m  +3.1%  1h  -0.5%
+   vol 1.0x · $16M · on CB
+
+👀 WATCH (26)
+  USELESS AZTEC APE PONS PUMP
+  ZK ESP FIGHT RAVE PEPE GRVT
+  WELL DRV FARTCOIN STRK WLFI
+  VVV MORPHO XAN COMP APT TAO
+  TRUMP ONDO QNT PAXG
 
 15m/1h = price change
 vol = volume vs normal
