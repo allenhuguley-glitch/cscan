@@ -1,21 +1,21 @@
 CRYPTO SCAN
-Fri 1:57 PM CT
-25 flagged · 0 buy signals
+Sat 4:30 AM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-CAP    15m  +7.6%  1h  -4.2%
-   vol 0.7x · $2.1M · on CB
-L3     15m  -9.7%  1h  +9.8%
-   vol 0.3x · $853K · on CB
+00     15m  +7.8%  1h  -4.8%
+   vol 0.9x · $1.1M · on CB
+FIGHT  15m  -2.0%  1h  -1.7%
+   vol 1.1x · $1.3M · on CB
 
-👀 WATCH (23)
-  ZKC NOICE BARD LCX ZETA
-  PEARL BCH FET ARB AERO ALLO
-  SQD XLM MON STRK PONS SENT
-  HBAR WLD QNT AVAX TIA PEPE
+👀 WATCH (20)
+  PROS KITE BARD APE STRK
+  TRUST VVV XPL FARTCOIN DOOD
+  SIGN AAVE ZEC SOL ATOM AVAX
+  DOGE LINK DOT XLM
 
 15m/1h = price change
 vol = volume vs normal
