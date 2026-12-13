@@ -1,21 +1,27 @@
 CRYPTO SCAN
-Sat 4:30 AM CT
-22 flagged · 0 buy signals
+Sat 8:16 PM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-00     15m  +7.8%  1h  -4.8%
-   vol 0.9x · $1.1M · on CB
-FIGHT  15m  -2.0%  1h  -1.7%
-   vol 1.1x · $1.3M · on CB
+⚪ THIN (low volume) (5)
+WHUF   15m  +4.6%  1h  +3.9%
+   vol 0.0x · $360K · on CB
+RITUAL 15m  +2.7%  1h  +4.1%
+   vol 2.0x · $429K · on CB
+DATA   15m  +2.7%  1h  +4.4%
+   vol 0.5x · $473K · on CB
+BARD   15m  -2.7%  1h  -2.0%
+   vol 0.0x · $681K · on CB
+LRDS   15m  -2.3%  1h  -9.0%
+   vol 0.8x · $397K · on CB
 
-👀 WATCH (20)
-  PROS KITE BARD APE STRK
-  TRUST VVV XPL FARTCOIN DOOD
-  SIGN AAVE ZEC SOL ATOM AVAX
-  DOGE LINK DOT XLM
+👀 WATCH (19)
+  DOOD KITE GIGA ICNT ALLO UNI
+  FARTCOIN QNT SQD NMR TRUST
+  FIGHT USELESS PROS PEPE ZRO
+  MON PONS FET
 
 15m/1h = price change
 vol = volume vs normal
