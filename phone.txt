@@ -1,24 +1,24 @@
 CRYPTO SCAN
-Sun 10:15 AM CT
-26 flagged · 0 buy signals
+Mon 12:34 AM CT
+37 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (3)
-PROMPT 15m +12.6%  1h +15.1%
-   vol 0.5x · $444K · on CB
-00     15m -13.1%  1h  -9.7%
-   vol 1.0x · $249K · on CB
-EUL    15m  -2.3%  1h  -0.8%
-   vol 0.0x · $1.1M · on CB
+⚪ THIN (low volume) (2)
+SAPIEN 15m  +5.8%  1h  +7.0%
+   vol 23.7x · $419K · on CB
+RITUAL 15m  +3.0%  1h  +1.8%
+   vol 0.1x · $508K · on CB
 
-👀 WATCH (23)
-  PONS ICNT ALLO MON ALGO
-  MORPHO ETC SQD WLFI
-  CORECHAIN NMR ZRO SENT FIL
-  XLM AERO HBAR RITUAL AAVE
-  ALEO STRK ATOM PEPE
+👀 WATCH (35)
+  00 TRUMP STRK ENA PROMPT
+  CLANKER BIRB LINEA HBAR ALGO
+  USELESS GIGA INJ FET ZEC
+  NEAR FIGHT TIA PUMP VVV
+  RENDER ETC TRAC PONS PEPE
+  WLD LIGHTER ONDO FIL TAO MON
+  UNI QNT O MORPHO
 
 15m/1h = price change
 vol = volume vs normal
