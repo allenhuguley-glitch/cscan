@@ -1,24 +1,20 @@
 CRYPTO SCAN
-Mon 12:34 AM CT
-37 flagged · 0 buy signals
+Mon 8:42 PM CT
+25 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-SAPIEN 15m  +5.8%  1h  +7.0%
-   vol 23.7x · $419K · on CB
-RITUAL 15m  +3.0%  1h  +1.8%
-   vol 0.1x · $508K · on CB
+⚪ THIN (low volume) (1)
+00     15m  +6.3%  1h  +9.9%
+   vol 1.7x · $2.0M · on CB
 
-👀 WATCH (35)
-  00 TRUMP STRK ENA PROMPT
-  CLANKER BIRB LINEA HBAR ALGO
-  USELESS GIGA INJ FET ZEC
-  NEAR FIGHT TIA PUMP VVV
-  RENDER ETC TRAC PONS PEPE
-  WLD LIGHTER ONDO FIL TAO MON
-  UNI QNT O MORPHO
+👀 WATCH (24)
+  O MON SAPIEN EDGE CLANKER
+  BIRB TIA STRK VVV FIL INJ
+  ICP PONS TRUST CRV HYPE FET
+  PROMPT AERO XRP TON HBAR
+  FARTCOIN BNB
 
 15m/1h = price change
 vol = volume vs normal
