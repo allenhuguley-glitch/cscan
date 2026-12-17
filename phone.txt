@@ -1,20 +1,19 @@
 CRYPTO SCAN
-Thu 1:25 AM CT
-24 flagged · 0 buy signals
+Thu 8:34 AM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (1)
-FIGHT  15m  +5.0%  1h  +0.7%
-   vol 1.8x · $890K · on CB
+FIGHT  15m  +2.7%  1h  +2.4%
+   vol 0.5x · $858K · on CB
 
-👀 WATCH (23)
-  TRAC O TRUST LIGHTER TON
-  SENT BCH ZRO TRUMP AAVE LINK
-  LTC PUMP BASED1 QNT XRP BNB
-  SPK SUI FARTCOIN AVAX DOGE
-  ATOM
+👀 WATCH (19)
+  CAP WIF TRUMP MON RENDER SPK
+  FARTCOIN DRV CBETH O ETH NMR
+  TRUST BTC PUMP CFG XLM NEAR
+  HBAR
 
 15m/1h = price change
 vol = volume vs normal
