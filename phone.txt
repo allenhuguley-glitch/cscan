@@ -1,19 +1,23 @@
 CRYPTO SCAN
-Thu 8:34 AM CT
-20 flagged · 0 buy signals
+Thu 1:18 PM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-FIGHT  15m  +2.7%  1h  +2.4%
-   vol 0.5x · $858K · on CB
+⚪ THIN (low volume) (3)
+O      15m  +5.5%  1h  +9.6%
+   vol 0.4x · $1.5M · on CB
+AERO   15m  +2.4%  1h  +1.9%
+   vol 161.0x · $4.0M · on CB
+PNUT   15m  -2.8%  1h  -2.5%
+   vol 0.8x · $645K · on CB
 
 👀 WATCH (19)
-  CAP WIF TRUMP MON RENDER SPK
-  FARTCOIN DRV CBETH O ETH NMR
-  TRUST BTC PUMP CFG XLM NEAR
-  HBAR
+  STRK CAP ALGO WLD MANTLE
+  GRVT ZEC BASED1 USELESS VVV
+  TAO PONS WIF FIGHT PEPE CRV
+  NMR ICP JTO
 
 15m/1h = price change
 vol = volume vs normal
