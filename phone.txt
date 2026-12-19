@@ -1,14 +1,9 @@
 CRYPTO SCAN
-Sat 8:15 AM CT
-17 flagged · 0 buy signals
+Sat 12:36 PM CT
+0 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
-
-👀 WATCH (17)
-  LIGHTER FET LTC DATA ICP VVV
-  VIRTUAL XLM PNUT ENA USELESS
-  FIL BIRB DOT ZEC UNI ZRO
 
 15m/1h = price change
 vol = volume vs normal
