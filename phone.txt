@@ -1,26 +1,14 @@
 CRYPTO SCAN
-Sat 2:09 AM CT
-25 flagged · 0 buy signals
+Sat 8:15 AM CT
+17 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-PNUT   15m  +2.8%  1h  +2.5%
-   vol 0.1x · $688K · on CB
-WLD    15m  -2.3%  1h  -1.3%
-   vol 1.0x · $3.1M · on CB
-
-⚪ MOVED, NO VOLUME SPIKE (1)
-PEPE   15m  +1.2%  1h  +1.7%
-   vol 1.0x · $5.3M · on CB
-
-👀 WATCH (22)
-  MANTLE MAMO CAP STRK PONS
-  ARX BONK FIGHT JTO ICNT
-  PEARL TAO FIL ENA CBETH ALGO
-  HYPE TRUMP QNT CRV PENGU
-  AVAX
+👀 WATCH (17)
+  LIGHTER FET LTC DATA ICP VVV
+  VIRTUAL XLM PNUT ENA USELESS
+  FIL BIRB DOT ZEC UNI ZRO
 
 15m/1h = price change
 vol = volume vs normal
