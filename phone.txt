@@ -1,9 +1,21 @@
 CRYPTO SCAN
-Sat 12:36 PM CT
-0 flagged · 0 buy signals
+Sat 3:42 PM CT
+23 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
+
+⚪ THIN (low volume) (2)
+MAMO   15m  -4.9%  1h +11.3%
+   vol 1.2x · $1.0M · on CB
+ALEO   15m  -2.4%  1h  -2.6%
+   vol 0.0x · $360K · on CB
+
+👀 WATCH (21)
+  INJ WLD ENA ICNT PONS ZEC
+  PNUT DATA MON QNT PEARL TON
+  XLM CRV ALGO PENGU HYPE VVV
+  TRUMP ETC ETH
 
 15m/1h = price change
 vol = volume vs normal
