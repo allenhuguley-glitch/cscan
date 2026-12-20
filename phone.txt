@@ -1,14 +1,15 @@
 CRYPTO SCAN
-Sat 11:03 PM CT
-16 flagged · 0 buy signals
+Sun 4:46 AM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-👀 WATCH (16)
-  PROMPT MAMO ARB PROS BIRB O
-  VTHO USELESS PNUT VET FET
-  MON AERO PUMP FIGHT BTC
+👀 WATCH (19)
+  ALGO EIGEN ICNT MORPHO VET
+  PROS TRUST O PEARL PNUT ATOM
+  NEAR XLM XRP PROMPT BNB WLFI
+  AVAX HBAR
 
 15m/1h = price change
 vol = volume vs normal
