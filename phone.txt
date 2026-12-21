@@ -1,17 +1,30 @@
 CRYPTO SCAN
-Mon 2:45 AM CT
-27 flagged · 0 buy signals
+Mon 12:17 PM CT
+33 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
+⚪ THIN (low volume) (6)
+AST    15m +14.4%  1h  +6.8%
+   vol 2.0x · $934K · on CB
+NOICE  15m  +5.9%  1h +112.9%
+   vol 0.8x · $981K · on CB
+KAT    15m  +2.1%  1h  -2.9%
+   vol 0.2x · $807K · on CB
+MAMO   15m  -6.1%  1h  +1.9%
+   vol 0.8x · $427K · on CB
+PNUT   15m  -4.7%  1h  -3.2%
+   vol 0.6x · $1.1M · on CB
+FIGHT  15m  -2.0%  1h  +3.0%
+   vol 0.3x · $420K · on CB
+
 👀 WATCH (27)
-  RITUAL O AIOZ AST PROS TRUST
-  FUN1 FIGHT FARTCOIN PNUT
-  USELESS FET GRVT VET LTC
-  NEAR BTC HONEY VVV AAVE
-  ASTER DOGE BNB SUI XRP XLM
-  SOL
+  USELESS SYRUP TRUST ALEO
+  GWEI HOME DRIFT LDO RITUAL
+  PROS SKY MON PEARL VET ICP
+  TRUMP AAVE FET ONDO LINK LTC
+  XRP SUI ARB DOGE STRK SHIB
 
 15m/1h = price change
 vol = volume vs normal
