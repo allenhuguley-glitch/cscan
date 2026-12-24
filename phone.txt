@@ -1,19 +1,22 @@
 CRYPTO SCAN
-Thu 12:56 AM CT
-22 flagged · 0 buy signals
+Thu 8:46 AM CT
+26 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+STRK   15m  +1.9%  1h  +4.1%
+   vol 4.6x · $6.1M · on CB
 
-⚪ THIN (low volume) (1)
-FIGHT  15m  +2.1%  1h  +6.6%
-   vol 0.6x · $508K · on CB
+⚪ THIN (low volume) (2)
+BIRB   15m  +4.0%  1h  +3.2%
+   vol 0.3x · $627K · on CB
+PNUT   15m  -2.0%  1h  +0.8%
+   vol 0.5x · $475K · on CB
 
-👀 WATCH (21)
-  ALEO O PNUT PONS HIGH TOSHI
-  FLR AERO AVAX QNT VVV HBAR
-  DOGE MORPHO ONDO BTC ADA
-  PEPE PEARL USELESS CBETH
+👀 WATCH (23)
+  XCN WLD HOME MON PEARL O SD
+  VVV LDO WLFI TOSHI UNI SPK
+  XLM HIGH NEAR DOGE PONS SUI
+  BNB USELESS ZEC LTC
 
 15m/1h = price change
 vol = volume vs normal
