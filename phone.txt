@@ -1,19 +1,23 @@
 CRYPTO SCAN
-Wed 2:35 PM CT
-23 flagged · 0 buy signals
+Wed 6:49 PM CT
+36 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-DIA    15m  +3.1%  1h  +3.6%
-   vol 0.4x · $3.3M · on CB
+⚪ THIN (low volume) (2)
+DIA    15m  +2.7%  1h  +2.9%
+   vol 0.3x · $3.7M · on CB
+PNUT   15m  +2.6%  1h  +2.9%
+   vol 2.5x · $625K · on CB
 
-👀 WATCH (22)
-  PUMP TOWNS MORPHO CAP ALEO
-  STRK ZEC RENDER O WLD PROS
-  MON HOME VVV UNI AAVE DOT
-  JTO LINK BTC TRUMP SEI
+👀 WATCH (34)
+  JTO FIGHT O AVAX HOME WLFI
+  HBAR VVV ATOM SUI SOL DOGE
+  ENA ETH ZRO AERO ASTER BCH
+  AAVE USELESS RENDER LINK XPL
+  BNB ALGO PEPE BTC POL CRV
+  MORPHO SPX DASH WLD DOT
 
 15m/1h = price change
 vol = volume vs normal
