@@ -1,23 +1,19 @@
 CRYPTO SCAN
-Wed 6:49 PM CT
-36 flagged · 0 buy signals
+Thu 12:56 AM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-DIA    15m  +2.7%  1h  +2.9%
-   vol 0.3x · $3.7M · on CB
-PNUT   15m  +2.6%  1h  +2.9%
-   vol 2.5x · $625K · on CB
+⚪ THIN (low volume) (1)
+FIGHT  15m  +2.1%  1h  +6.6%
+   vol 0.6x · $508K · on CB
 
-👀 WATCH (34)
-  JTO FIGHT O AVAX HOME WLFI
-  HBAR VVV ATOM SUI SOL DOGE
-  ENA ETH ZRO AERO ASTER BCH
-  AAVE USELESS RENDER LINK XPL
-  BNB ALGO PEPE BTC POL CRV
-  MORPHO SPX DASH WLD DOT
+👀 WATCH (21)
+  ALEO O PNUT PONS HIGH TOSHI
+  FLR AERO AVAX QNT VVV HBAR
+  DOGE MORPHO ONDO BTC ADA
+  PEPE PEARL USELESS CBETH
 
 15m/1h = price change
 vol = volume vs normal
