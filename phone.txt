@@ -1,19 +1,22 @@
 CRYPTO SCAN
-Fri 12:55 AM CT
-23 flagged · 0 buy signals
+Fri 8:38 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-SUPER  15m  +2.3%  1h  +8.7%
-   vol 1.3x · $879K · on CB
+⚪ THIN (low volume) (2)
+UP     15m  +3.0%  1h  -0.4%
+   vol 4.1x · $1.3M · on CB
+GWEI   15m  -2.2%  1h  +0.3%
+   vol 2.8x · $479K · on CB
 
-👀 WATCH (22)
-  DIA BIRB O POWR TRUMP
-  FARTCOIN MON ALGO WLD MORPHO
-  UP ADA ARB VVV TRUST SPX DRV
-  LINK CAP AVAX ETH ENA
+👀 WATCH (24)
+  CAP POWR HOME ZEC USELESS
+  TOSHI BIRB MORPHO HYPE ALLO
+  ENA O UNI PEARL BNB XCN LTC
+  DOGE CRV DOT WLFI JTO POL
+  LDO
 
 15m/1h = price change
 vol = volume vs normal
