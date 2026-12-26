@@ -1,21 +1,23 @@
 CRYPTO SCAN
-Sat 12:19 PM CT
-20 flagged · 0 buy signals
+Sat 4:13 PM CT
+32 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-NOICE  15m  +2.8%  1h  -1.5%
-   vol 1.3x · $1.2M · on CB
-MLN    15m  -2.4%  1h  -9.4%
-   vol 0.0x · $324K · on CB
+AERGO  15m +13.7%  1h +12.0%
+   vol 0.8x · $614K · on CB
+RLS    15m  -3.0%  1h  -2.3%
+   vol 4.1x · $246K · on CB
 
-👀 WATCH (18)
-  UP DIA O CORECHAIN ICNT ORCA
-  COW GWEI XCN FIGHT HOME
-  PEARL PRL VVV DOT UNI LINK
-  ENA
+👀 WATCH (30)
+  NOICE LIGHTER TAO MLN O HOME
+  BIRB AERO PENGU MON ICNT DOT
+  PEARL PONS GWEI USELESS NEAR
+  ME ONDO STRK CORECHAIN ENA
+  BONK UNI XCN AVAX QNT ETH
+  BTC FET
 
 15m/1h = price change
 vol = volume vs normal
