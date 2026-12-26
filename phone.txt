@@ -1,24 +1,21 @@
 CRYPTO SCAN
-Sat 12:16 AM CT
-17 flagged · 0 buy signals
+Sat 7:29 AM CT
+24 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (4)
-ME     15m  +6.2%  1h  +7.9%
-   vol 1.0x · $284K · on CB
-CORECHAIN 15m  +2.4%  1h  +1.4%
-   vol 0.4x · $718K · on CB
-NOICE  15m  +2.4%  1h  +3.1%
-   vol 0.1x · $889K · on CB
-HONEY  15m  -5.5%  1h  -3.9%
-   vol 0.1x · $369K · on CB
+⚪ THIN (low volume) (2)
+NOICE  15m  +5.2%  1h +25.0%
+   vol 2.0x · $1.2M · on CB
+HOME   15m  -2.3%  1h  -2.6%
+   vol 0.2x · $464K · on CB
 
-👀 WATCH (13)
-  UP GWEI JTO USELESS ICNT DIA
-  AVAX HOME AERO ETH SOL FET
-  PEPE
+👀 WATCH (22)
+  FIGHT PRL LIGHTER CRV ME UP
+  CORECHAIN PEARL ALGO USELESS
+  STRK SUPER DIA ZRO HBAR AERO
+  CAP FUN1 SOL DOT WIF ICP
 
 15m/1h = price change
 vol = volume vs normal
