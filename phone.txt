@@ -1,21 +1,21 @@
 CRYPTO SCAN
-Sat 7:29 AM CT
-24 flagged · 0 buy signals
+Sat 12:19 PM CT
+20 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (2)
-NOICE  15m  +5.2%  1h +25.0%
-   vol 2.0x · $1.2M · on CB
-HOME   15m  -2.3%  1h  -2.6%
-   vol 0.2x · $464K · on CB
+NOICE  15m  +2.8%  1h  -1.5%
+   vol 1.3x · $1.2M · on CB
+MLN    15m  -2.4%  1h  -9.4%
+   vol 0.0x · $324K · on CB
 
-👀 WATCH (22)
-  FIGHT PRL LIGHTER CRV ME UP
-  CORECHAIN PEARL ALGO USELESS
-  STRK SUPER DIA ZRO HBAR AERO
-  CAP FUN1 SOL DOT WIF ICP
+👀 WATCH (18)
+  UP DIA O CORECHAIN ICNT ORCA
+  COW GWEI XCN FIGHT HOME
+  PEARL PRL VVV DOT UNI LINK
+  ENA
 
 15m/1h = price change
 vol = volume vs normal
