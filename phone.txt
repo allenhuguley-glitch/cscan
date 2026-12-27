@@ -1,18 +1,22 @@
 CRYPTO SCAN
-Sat 7:41 PM CT
-18 flagged · 0 buy signals
+Sun 1:50 AM CT
+22 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (1)
-NOICE  15m  +5.5%  1h +10.8%
-   vol 2.2x · $936K · on CB
+⚪ THIN (low volume) (2)
+AERGO  15m  +8.3%  1h +11.1%
+   vol 0.4x · $1.6M · on CB
+NOICE  15m  +4.1%  1h  +3.9%
+   vol 4.9x · $857K · on CB
 
-👀 WATCH (17)
-  MLN TRAC GWEI PONS ICNT FUN1
-  WLD ORCA FET WLFI DIA PEARL
-  HOME COW LIGHTER ADA PEPE
+👀 WATCH (20)
+  CORECHAIN MON EUL DIA GWEI
+  HOME BIGTIME O USELESS
+  LIGHTER WIF ICP AERO VVV
+  ORCA RENDER PENGU TRUMP XCN
+  LTC
 
 15m/1h = price change
 vol = volume vs normal
