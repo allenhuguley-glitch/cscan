@@ -1,21 +1,27 @@
 CRYPTO SCAN
-Sun 1:38 PM CT
-22 flagged · 0 buy signals
+Sun 5:17 PM CT
+49 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-FAI    15m  +4.1%  1h  +6.0%
-   vol 1.6x · $756K · on CB
-AERGO  15m  -2.8%  1h  -5.5%
-   vol 1.6x · $1.8M · on CB
+⚪ THIN (low volume) (3)
+MDT    15m  +2.0%  1h  +5.4%
+   vol 1.0x · $236K · on CB
+CORECHAIN 15m  -3.9%  1h  -5.4%
+   vol 0.1x · $693K · on CB
+BIGTIME 15m  -2.4%  1h  -2.7%
+   vol 15.5x · $1.0M · on CB
 
-👀 WATCH (20)
-  GFI NOICE BIGTIME MAMO
-  FARTCOIN ICNT CORECHAIN FET
-  ENA BNKR STRK PONS ZRO DOT
-  CAP SPX PUMP ORCA HBAR HYPE
+👀 WATCH (46)
+  AERGO NOICE ICNT DIA HOME
+  WLFI HBAR UNI ALGO CBETH ZEC
+  SPX ONDO AERO ENA LINK WLD
+  BTC SYRUP ZRO ETH NEAR AAVE
+  CRV XRP SUI MAMO SOL USELESS
+  FARTCOIN AVAX RENDER ADA
+  PONS DOGE VVV BNB PENGU BCH
+  SHIB PEPE TON QNT INJ POL CT
 
 15m/1h = price change
 vol = volume vs normal
