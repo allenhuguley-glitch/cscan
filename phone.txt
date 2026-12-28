@@ -1,26 +1,20 @@
 CRYPTO SCAN
-Sun 8:59 PM CT
-35 flagged · 0 buy signals
+Mon 5:12 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-VVV    15m  +1.1%  1h  +2.7%
-   vol 2.3x · $6.4M · on CB
-
 ⚪ THIN (low volume) (1)
-AERGO  15m  -3.0%  1h  -0.2%
-   vol 0.1x · $605K · on CB
+AERGO  15m  +2.3%  1h  +7.1%
+   vol 0.1x · $455K · on CB
 
-👀 WATCH (33)
-  BIGTIME ZRO WLFI ICNT FAI
-  MON CORECHAIN CRV ALGO FET
-  EUL FUN1 TRUMP TROLL BNKR
-  MORPHO ORCA FARTCOIN RENDER
-  HBAR WLD STRK AERO DOT BNB
-  SUI XRP QNT UNI SPX LINK
-  PAXG FLR
+👀 WATCH (25)
+  CORECHAIN TRUST ICNT TROLL
+  HOME PONS PEPE INJ RENDER
+  NEAR TRUMP ETH MAMO BTC VVV
+  PENGU ADA FIL XLM UNI DOT
+  WLD LINK XRP WLFI
 
 15m/1h = price change
 vol = volume vs normal
