@@ -1,24 +1,19 @@
 CRYPTO SCAN
-Tue 6:20 AM CT
-26 flagged · 0 buy signals
+Tue 2:17 PM CT
+19 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-🟡 AGAINST TREND / FADING (1)
-PUMP   15m  -1.4%  1h  -1.4%
-   vol 5.0x · $5.2M · on CB
+🔴 REAL DROPS (1)
+PUMP   15m  -1.0%  1h  -1.7%
+   vol 2.8x · $5.6M · on CB
 
-⚪ THIN (low volume) (1)
-TRUST  15m  +2.0%  1h  +6.1%
-   vol 0.5x · $678K · on CB
-
-👀 WATCH (24)
-  FIGHT HOME ZRX ICNT TROLL
-  AERGO O KMNO ALGO STRK PENGU
-  NMR BONK USELESS AAVE PEPE
-  VVV LINK WLFI DOGE PEARL
-  MAMO WIF AVAX
+👀 WATCH (18)
+  HOME WLD PEARL DRV WLFI FIL
+  NMR CRV ICNT ZRX ALGO MAMO
+  FIGHT ZEC USELESS QNT KMNO
+  SOL
 
 15m/1h = price change
 vol = volume vs normal
