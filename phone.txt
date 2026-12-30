@@ -1,25 +1,68 @@
 CRYPTO SCAN
-Wed 11:41 AM CT
-26 flagged · 0 buy signals
+Wed 4:24 PM CT
+69 flagged · 1 buy signal
 
-🟢 BUY SIGNALS
-  none right now
+🟢 BUY SIGNALS (1)
+HYPE   15m  +1.2%  1h  +2.4%
+   vol 2.9x · $25M · on CB
 
-⚪ THIN (low volume) (4)
-YB     15m  +8.2%  1h  +9.5%
-   vol 16.9x · $541K · on CB
-FIGHT  15m  +4.4%  1h  +8.9%
-   vol 0.6x · $1.2M · on CB
-TRUST  15m  -3.9%  1h  +0.5%
-   vol 0.1x · $378K · on CB
-MAGIC  15m  -2.4%  1h  +3.2%
-   vol 1.7x · $367K · on CB
+🟡 AGAINST TREND / FADING (1)
+BTC    15m  +1.4%  1h  +2.6%
+   vol 2.6x · $556M · on CB
 
-👀 WATCH (22)
-  RED APR HOME ZAMA PEARL STRK
-  PENGU WLFI DASH ZRO USELESS
-  AVNT TON TROLL WIF COW PUMP
-  POL XCN DOT BTC XRP
+⚪ THIN (low volume) (20)
+XPL    15m  +3.5%  1h  +5.5%
+   vol 6.2x · $417K · on CB
+ENA    15m  +3.3%  1h  +5.7%
+   vol 2.9x · $3.4M · on CB
+USELESS 15m  +3.0%  1h  +4.8%
+   vol 5.3x · $1.6M · on CB
+FARTCOIN 15m  +3.0%  1h  +4.2%
+   vol 16.6x · $583K · on CB
+ONDO   15m  +2.8%  1h  +4.1%
+   vol 0.5x · $3.2M · on CB
+WIF    15m  +2.4%  1h  +2.8%
+   vol 0.9x · $1.4M · on CB
+MON    15m  +2.4%  1h  +2.6%
+   vol 5.2x · $3.2M · on CB
+ZRO    15m  +2.3%  1h  +4.0%
+   vol 1.0x · $948K · on CB
+WLD    15m  +2.2%  1h  +3.5%
+   vol 8.7x · $1.3M · on CB
+CRV    15m  +2.2%  1h  +2.8%
+   vol 0.6x · $611K · on CB
+  +10 more
+
+⚪ MOVED, NO VOLUME SPIKE (13)
+VVV    15m  +2.6%  1h  +2.2%
+   vol 1.5x · $13M · on CB
+ZEC    15m  +2.5%  1h  +4.3%
+   vol 1.7x · $211M · on CB
+AAVE   15m  +2.1%  1h  +3.6%
+   vol 0.8x · $5.4M · on CB
+SUI    15m  +1.8%  1h  +3.1%
+   vol 1.5x · $13M · on CB
+NEAR   15m  +1.7%  1h  +1.9%
+   vol 1.7x · $37M · on CB
+UNI    15m  +1.6%  1h  +3.7%
+   vol 0.3x · $6.8M · on CB
+ADA    15m  +1.5%  1h  +2.4%
+   vol 1.4x · $16M · on CB
+TAO    15m  +1.4%  1h  +3.3%
+   vol 0.6x · $14M · on CB
+STRK   15m  +1.4%  1h  +2.1%
+   vol 0.1x · $14M · on CB
+SOL    15m  +1.4%  1h  +1.9%
+   vol 1.0x · $80M · on CB
+  +3 more
+
+👀 WATCH (34)
+  INJ RENDER DOT PONS DASH
+  PENGU LIGHTER LINK GRASS COW
+  APR SEI AVAX ATOM DOGE PNUT
+  PEPE CBETH ICP FET APT QNT
+  BCH LTC WLFI ZAMA MAGIC ALGO
+  MORPHO AVNT POL BNB PEARL YB
 
 15m/1h = price change
 vol = volume vs normal
