@@ -1,32 +1,25 @@
 CRYPTO SCAN
-Wed 2:27 AM CT
-40 flagged · 0 buy signals
+Wed 11:41 AM CT
+26 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
 ⚪ THIN (low volume) (4)
-AVNT   15m  +2.5%  1h  +1.7%
-   vol 1.2x · $834K · on CB
-ICNT   15m  +2.3%  1h  +2.1%
-   vol 2.2x · $1.7M · on CB
-EDGE   15m  -8.4%  1h +22.3%
-   vol 1.8x · $402K · on CB
-YB     15m  -3.8%  1h  -3.6%
-   vol 1.0x · $413K · on CB
+YB     15m  +8.2%  1h  +9.5%
+   vol 16.9x · $541K · on CB
+FIGHT  15m  +4.4%  1h  +8.9%
+   vol 0.6x · $1.2M · on CB
+TRUST  15m  -3.9%  1h  +0.5%
+   vol 0.1x · $378K · on CB
+MAGIC  15m  -2.4%  1h  +3.2%
+   vol 1.7x · $367K · on CB
 
-⚪ MOVED, NO VOLUME SPIKE (1)
-NEAR   15m  +1.2%  1h  +3.2%
-   vol 0.9x · $25M · on CB
-
-👀 WATCH (35)
-  TRUST KMNO O NMR USELESS ZRO
-  WLD TAO LIGHTER VVV ZRX CRV
-  ZEC UNI PENGU ALGO MAMO PONS
-  ENA HOME TON XCN SOL LINK
-  MON AVAX ONDO APT GRASS
-  FARTCOIN RENDER BCH LTC ATOM
-  INJ
+👀 WATCH (22)
+  RED APR HOME ZAMA PEARL STRK
+  PENGU WLFI DASH ZRO USELESS
+  AVNT TON TROLL WIF COW PUMP
+  POL XCN DOT BTC XRP
 
 15m/1h = price change
 vol = volume vs normal
