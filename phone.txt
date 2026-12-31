@@ -1,21 +1,37 @@
 CRYPTO SCAN
-Thu 4:35 AM CT
-21 flagged · 0 buy signals
+Thu 12:12 PM CT
+46 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-PNUT   15m  +3.9%  1h  -3.3%
-   vol 7.3x · $1.0M · on CB
-TURBO  15m  -2.6%  1h  +0.8%
-   vol 0.3x · $651K · on CB
+🟡 AGAINST TREND / FADING (1)
+PUMP   15m  +1.8%  1h  +2.8%
+   vol 2.6x · $6.8M · on CB
 
-👀 WATCH (19)
-  FLR FARTCOIN LIGHTER TON
-  HOME PYTH VVV USELESS NEAR
-  PEARL ZAMA QNT ENA FIGHT WLD
-  MORPHO DOT WIF SUPER
+⚪ THIN (low volume) (6)
+PNUT   15m  +6.0%  1h  +6.0%
+   vol 0.1x · $1.1M · on CB
+TURBO  15m  +4.3%  1h +11.7%
+   vol 4.3x · $997K · on CB
+TRIA   15m  +2.6%  1h +12.6%
+   vol 0.3x · $966K · on CB
+RED    15m  +2.4%  1h  +3.0%
+   vol 4.4x · $917K · on CB
+HOME   15m  +2.2%  1h  -1.1%
+   vol 0.7x · $3.2M · on CB
+AMP    15m  -6.3%  1h  -4.0%
+   vol 0.4x · $1.2M · on CB
+
+👀 WATCH (39)
+  USELESS FARTCOIN POPCAT
+  FLUID GRASS O MON PENGU ZRO
+  BONK TRUMP VET PONS SUI AVAX
+  APT PROVE QNT STRK WLD
+  RENDER ZAMA BCH LINK DOT
+  DOGE ONDO ADA ICNT XLM INJ
+  TAO WIF ATOM LIGHTER JTO
+  PAXG HYPE AVNT
 
 15m/1h = price change
 vol = volume vs normal
