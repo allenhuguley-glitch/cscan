@@ -1,21 +1,26 @@
 CRYPTO SCAN
-Fri 6:47 AM CT
-23 flagged · 0 buy signals
+Fri 2:35 PM CT
+39 flagged · 0 buy signals
 
 🟢 BUY SIGNALS
   none right now
 
-⚪ THIN (low volume) (2)
-FLUID  15m  +2.5%  1h  +4.2%
-   vol 3.8x · $582K · on CB
-BICO   15m  -2.3%  1h -10.8%
-   vol 0.6x · $1.1M · on CB
+⚪ THIN (low volume) (3)
+GROVE  15m  +2.8%  1h  +3.1%
+   vol 0.1x · $802K · on CB
+BICO   15m  +2.6%  1h  +3.3%
+   vol 4.7x · $1.5M · on CB
+HNT    15m  +2.0%  1h  -0.6%
+   vol 0.4x · $621K · on CB
 
-👀 WATCH (21)
-  USELESS POPCAT TURBO GROVE
-  C98 GRASS LIGHTER STRK PUMP
-  ZRO WLD DRIFT RITUAL AIOZ
-  FET O UNI POL CBETH XRP LINK
+👀 WATCH (36)
+  POPCAT TROLL TURBO TAO FIL
+  PENGU STRK HOME AMP ONDO
+  RITUAL APT INJ PONS HBAR
+  DASH VVV PEPE ZEC ALGO SUI
+  ZRO DRIFT AVAX DOGE POL DOT
+  ICNT FARTCOIN ENA BNB WLFI
+  C98 TON TRIA PAXG
 
 15m/1h = price change
 vol = volume vs normal
